@@ -1,0 +1,59 @@
+============================================================
+ PUBLIC HEALTH OUTREACH TREND ANALYSIS  |  Group G02 | P4
+============================================================
+
+[1/4] Loaded raw data: 990 rows x 13 columns
+
+[2/4] Cleaning report (regex + pandas):
+  raw_rows                        : 990
+  record_ids_repaired             : 42
+  record_ids_invalid_dropped      : 0
+  duplicates_removed              : 28
+  unparseable_dates_dropped       : 0
+  unknown_district_labels         : 0
+  budget_symbols_stripped         : 770
+  invalid_phone_numbers           : 77
+  impossible_values_flagged       : 5
+  reach_recovered_from_notes      : 33
+  missing_numeric_before_median   : 38
+  clean_rows                      : 962
+
+[3/4] Key metrics:
+  records                   : 962
+  total_people_reached      : 373,063
+  total_vaccinations        : 87,812
+  total_budget_inr          : 26,322,542
+  avg_coverage_pct          : 78.8
+  median_cost_per_person    : 80.8
+  trend_people_per_month    : 235.9
+  sessions_reach_corr       : 0.58
+  yoy_growth_pct            : 14.0
+  peak_month                : Dec 2025
+  top_district              : Nagpur
+  top_campaign              : Immunization Drive
+  cheapest_campaign         : Immunization Drive
+  costliest_campaign        : Screening Camp
+  urban_cov                 : 87.6
+  rural_cov                 : 77.2
+  tribal_cov                : 71.2
+  district_cov_min          : 76.6
+  district_cov_max          : 80.7
+
+  Reach by campaign:
+                    people_reached  avg_coverage  cost_per_person
+campaign_type                                                    
+Health Awareness             77910          79.5             74.7
+Immunization Drive          125305          85.9             44.0
+Maternal Care Camp           56822          76.1             94.2
+Nutrition Program            67639          76.8             85.9
+Screening Camp               45387          75.6            109.8
+
+[4/4] Saved 6 charts to outputs/charts/:
+   - 1_monthly_trend.png
+   - 2_reach_by_campaign.png
+   - 3_district_comparison.png
+   - 4_seasonality_heatmap.png
+   - 5_coverage_by_area.png
+   - 6_sessions_vs_reach.png
+
+Done.
