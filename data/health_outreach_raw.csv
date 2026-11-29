@@ -1,0 +1,991 @@
+record_id,date,district,area_type,campaign_type,sessions_held,health_workers,target_population,people_reached,vaccinations_given,budget_inr,worker_contact,notes
+OUT00169,2024-05-10,Pune,,Health Awareness,5,7.0,526,337.0,0,24475,77446 31805,Health Awareness at PHC sector 2. 337 people reached over 5 sessions. Follow-up in 3 weeks.
+OUT00942,2025-12-10,Aurangabad,Urban,Nutrition Program,2,11.0,169,144.0,0,13740/-,+91 9883471559,Nutrition Program at PHC sector 5. 144 children reached over 2 sessions. Follow-up in 3 weeks.
+OUT00147,2024-04-12,Nagpur,Tribal,Maternal Care Camp,5,8.0,260,161.0,0,19230/-,09234877288,Maternal Care Camp at PHC sector 6. 161 women reached over 5 sessions. Follow-up in 1 weeks.
+OUT00485,2025-01-11,Nashik,Rural,Nutrition Program,7,9.0,622,468.0,0,"INR 27,188",72457 41508,Nutrition Program at PHC sector 8. 468 children reached over 7 sessions. Follow-up in 4 weeks.
+OUT00026,12 Jan 2024,Aurangabad,Rural,Health Awareness,3,10.0,258,171.0,0,13290/-,+91 7353734316,Health Awareness at PHC sector 3. 171 people reached over 3 sessions. Follow-up in 1 weeks.
+OUT00787,2025-08-24,Solapur,Urban,Health Awareness,3,,370,272.0,0,Rs. 18783,06004377343,Health Awareness at PHC sector 6. 272 people reached over 3 sessions. Follow-up in 1 weeks.
+OUT00659,2025-05-07,SOLAPUR,Urban,Screening Camp,3,,264,263.0,0,"INR 13,005",8936980199,Screening Camp at PHC sector 2. 263 adults reached over 3 sessions. Follow-up in 1 weeks.
+OUT00025,2024-01-22,Aurangabad,Rural,Immunization Drive,3,11.0,512,,282,"INR 12,114",09535988473,Immunization Drive at PHC sector 8. 381 children reached over 3 sessions. Follow-up in 3 weeks.
+OUT00322,2024-09-07,Pune,Tribal,Nutrition Program,5,12.0,360,249.0,0,"INR 26,555",9037829143,Nutrition Program at PHC sector 1. 249 children reached over 5 sessions. Follow-up in 3 weeks.
+OUT00206,2024-06-15,PUNE,Urban,Nutrition Program,5,5.0,472,300.0,0,Rs. 27485,66793 25690,Nutrition Program at PHC sector 2. 300 children reached over 5 sessions. Follow-up in 3 weeks.
+OUT00154,2024-04-01,Aurangabad,Tribal,Immunization Drive,8,14.0,888,623.0,446,38120,6126826000,Immunization Drive at PHC sector 4. 623 children reached over 8 sessions. Follow-up in 1 weeks.
+OUT00192,07/05/2024,Kolhapur,Rural,  immunization drive ,3,8.0,400,305.0,245,12306,+91 8010271920,Immunization Drive at PHC sector 5. 305 children reached over 3 sessions. Follow-up in 1 weeks.
+OUT00572,2025-03-20,Kolhapur,Urban,Health Awareness,3,4.0,291,304.0,0,"₹14,571",7737362507,Health Awareness at PHC sector 7. 304 people reached over 3 sessions. Follow-up in 3 weeks.
+OUT00532,2025-02-03,Aurangabad,Tribal,Health Awareness,6,3.0,447,341.0,0,"₹22,722",+91-70991-37659,Health Awareness at PHC sector 2. 341 people reached over 6 sessions. Follow-up in 1 weeks.
+OUT00272,2024-07-26,Solapur,Rural,Maternal Care Camp,3,13.0,191,129.0,0,"₹11,397",+91-81064-68058,Maternal Care Camp at PHC sector 8. 129 women reached over 3 sessions. Follow-up in 4 weeks.
+OUT00793,2025-09-07,Pune,Urban,Health Awareness,6,11.0,602,726.0,0,Rs. 23940,abcd,Health Awareness at PHC sector 7. 726 people reached over 6 sessions. Follow-up in 4 weeks.
+OUT00464,19 Dec 2024,Kolhapur,Tribal,Nutrition Program,7,7.0,486,388.0,0,28203,+91 6187166569,Nutrition Program at PHC sector 7. 388 children reached over 7 sessions. Follow-up in 1 weeks.
+OUT00753,2025-08-23,Pune,Urban,Screening Camp,2,5.0,152,145.0,0,Rs. 8916,09036482512,Screening Camp at PHC sector 4. 145 adults reached over 2 sessions. Follow-up in 2 weeks.
+OUT00284,2024-08-09,Nashik,Urban,Screening Camp,7,10.0,605,384.0,0,"INR 37,681",+91-74991-12848,Screening Camp at PHC sector 5. 384 adults reached over 7 sessions. Follow-up in 1 weeks.
+OUT00592,2025-04-27,Nashik,Rural,Immunization Drive,8,5.0,1410,1103.0,712,"INR 52,616",9532137525,"Immunization Drive at PHC sector 7. 1,103 children reached over 8 sessions. Follow-up in 3 weeks."
+OUT00718,2025-07-07,Nashik,Tribal,Maternal Care Camp,7,14.0,353,242.0,0,35000/-,7745631195,Maternal Care Camp at PHC sector 6. 242 women reached over 7 sessions. Follow-up in 2 weeks.
+OUT00351,2024-09-25,Solapur,Urban,  screening camp ,3,5.0,246,183.0,0,10812/-,09573222418,Screening Camp at PHC sector 2. 183 adults reached over 3 sessions. Follow-up in 3 weeks.
+OUT00674,2025-06-08,Nashik,Rural,Immunization Drive,6,6.0,986,702.0,520,"INR 23,130",7869981300,Immunization Drive at PHC sector 6. 702 children reached over 6 sessions. Follow-up in 3 weeks.
+ OUT00697 ,2025-06-14,Kolhapur,Urban,Maternal Care Camp,7,9.0,514,470.0,0,Rs. 33642,6060175421,Maternal Care Camp at PHC sector 3. 470 women reached over 7 sessions. Follow-up in 4 weeks.
+OUT00791,2025-08-03,Solapur,,Health Awareness,6,14.0,416,232.0,0,36816/-,66351 51155,Health Awareness at PHC sector 3. 232 people reached over 6 sessions. Follow-up in 3 weeks.
+OUT00171,2024-05-05,Pune,Rural,Screening Camp,4,4.0,311,206.0,0,"₹22,304",9571463009,Screening Camp at PHC sector 6. 206 adults reached over 4 sessions. Follow-up in 3 weeks.
+OUT00014,2024-01-08,Nagpur,Urban,Nutrition Program,5,10.0,472,424.0,0,27800,+91-92991-15024,Nutrition Program at PHC sector 7. 424 children reached over 5 sessions. Follow-up in 3 weeks.
+OUT00782,16/08/2025,Kolhapur,Urban,Screening Camp,3,14.0,228,180.0,0,Rs. 18219,8807269848,Screening Camp at PHC sector 6. 180 adults reached over 3 sessions. Follow-up in 1 weeks.
+OUT00126,2024-03-12,Solapur,Tribal,Screening Camp,3,11.0,145,77.0,0,14133/-,09392570934,Screening Camp at PHC sector 3. 77 adults reached over 3 sessions. Follow-up in 1 weeks.
+OUT00526,2025-02-14,Nagpur,Rural,Screening Camp,6,10.0,423,347.0,0,"₹35,796",09826058626,Screening Camp at PHC sector 4. 347 adults reached over 6 sessions. Follow-up in 4 weeks.
+OUT00958,2025-12-17,Solapur,Rural,Health Awareness,3,6.0,330,284.0,0,"₹21,222",+91-68391-23978,Health Awareness at PHC sector 5. 284 people reached over 3 sessions. Follow-up in 1 weeks.
+OUT00573,2025-03-24,Kolhapur,Urban,Maternal Care Camp,7,13.0,689,694.0,0,"₹51,226",7111953415,Maternal Care Camp at PHC sector 5. 694 women reached over 7 sessions. Follow-up in 2 weeks.
+OUT00420,2024-11-23,Kolhapur,Rural,Nutrition Program,2,4.0,156,100.0,0,Rs. 10834,08032084758,Nutrition Program at PHC sector 5. 100 children reached over 2 sessions. Follow-up in 3 weeks.
+OUT00205,2024-05-17,Solapur,Rural,Nutrition Program,2,10.0,197,147.0,0,12112,+91-86500-99517,Nutrition Program at PHC sector 8. 147 children reached over 2 sessions. Follow-up in 3 weeks.
+OUT00099,2024-03-08,Nashik,,Screening Camp,2,4.0,134,88.0,0,Rs. 11174,63456 68030,Screening Camp at PHC sector 7. 88 adults reached over 2 sessions. Follow-up in 4 weeks.
+OUT00897,06/11/2025,Nagpur,,Screening Camp,3,5.0,140,102.0,0,19134,07289588580,Screening Camp at PHC sector 8. 102 adults reached over 3 sessions. Follow-up in 4 weeks.
+OUT00656,2025-05-19,Kolhapur,Tribal,Immunization Drive,8,14.0,954,753.0,595,55200,6169891576,Immunization Drive at PHC sector 3. 753 children reached over 8 sessions. Follow-up in 1 weeks.
+OUT00486,2025-01-11,Nashik,Tribal,Nutrition Program,3,6.0,240,181.0,0,12354/-,94839 83472,Nutrition Program at PHC sector 7. 181 children reached over 3 sessions. Follow-up in 4 weeks.
+ OUT00786 ,02/08/2025,Kolhapur,Tribal,  screening camp ,6,9.0,273,147.0,0,"₹25,596",66801 29014,Screening Camp at PHC sector 2. 147 adults reached over 6 sessions. Follow-up in 4 weeks.
+OUT00819,2025-09-01,Kolhapur,Tribal,Maternal Care Camp,3,6.0,188,159.0,0,"₹11,211",6648276687,Maternal Care Camp at PHC sector 6. 159 women reached over 3 sessions. Follow-up in 3 weeks.
+OUT00675,2025-06-15,Nashik,Rural,Maternal Care Camp,5,9.0,450,300.0,0,"₹33,300",N/A,Maternal Care Camp at PHC sector 6. 300 women reached over 5 sessions. Follow-up in 2 weeks.
+OUT00362,2024-10-04,Pune,Tribal,Nutrition Program,7,5.0,560,,0,Rs. 32907,8482679270,Nutrition Program at PHC sector 5. 327 children reached over 7 sessions. Follow-up in 3 weeks.
+OUT00427,2024-11-10,Solapur,Rural,Maternal Care Camp,3,6.0,209,138.0,0,Rs. 19806,7676282283,Maternal Care Camp at PHC sector 6. 138 women reached over 3 sessions. Follow-up in 2 weeks.
+OUT00564,2025-03-06,Nagpur,Rural,Nutrition Program,3,7.0,304,261.0,0,Rs. 11523,07209991333,Nutrition Program at PHC sector 8. 261 children reached over 3 sessions. Follow-up in 1 weeks.
+OUT00601,2025-04-16,Nagpur,Rural,Screening Camp,4,4.0,297,254.0,0,"₹23,648",8530664775,Screening Camp at PHC sector 8. 254 adults reached over 4 sessions. Follow-up in 1 weeks.
+OUT-00568,2025-03-08,Aurangabad,Rural,  maternal care camp ,5,10.0,422,365.0,0,Rs. 27075,+91-73027-08382,Maternal Care Camp at PHC sector 7. 365 women reached over 5 sessions. Follow-up in 1 weeks.
+OUT00597,2025-04-22,Nashik,Tribal,Nutrition Program,7,13.0,499,405.0,0,"INR 27,678",+91 7654157059,Nutrition Program at PHC sector 8. 405 children reached over 7 sessions. Follow-up in 3 weeks.
+OUT00061,2024-02-01,Nagpur,Urban,Immunization Drive,5,6.0,821,607.0,409,"₹19,740",+91-78101-52403,Immunization Drive at PHC sector 2. 607 children reached over 5 sessions. Follow-up in 1 weeks.
+OUT00035,2024-01-06,Kolhapur,Rural,Immunization Drive,8,3.0,1115,640.0,501,Rs. 57136,+91 7690001086,Immunization Drive at PHC sector 1. 640 children reached over 8 sessions. Follow-up in 4 weeks.
+OUT00054,2024-02-07,Nashik,Urban,Immunization Drive,5,7.0,853,763.0,573,34555/-,98-76,Immunization Drive at PHC sector 1. 763 children reached over 5 sessions. Follow-up in 2 weeks.
+OUT00732,2025-07-26,Aurangabad,Urban,Nutrition Program,7,11.0,669,626.0,0,31696/-,7632260007,Nutrition Program at PHC sector 7. 626 children reached over 7 sessions. Follow-up in 2 weeks.
+OUT00849,2025-10-12,Aurangabad,Urban,Health Awareness,8,6.0,913,899.0,0,"₹49,880",6619619560,Health Awareness at PHC sector 4. 899 people reached over 8 sessions. Follow-up in 1 weeks.
+OUT00242,2024-06-27,Solapur,Rural,  screening camp ,2,12.0,139,75.0,0,"₹7,784",8865422700,Screening Camp at PHC sector 4. 75 adults reached over 2 sessions. Follow-up in 4 weeks.
+OUT00606,2025-04-07,Aurangabad,Tribal,Screening Camp,6,11.0,261,183.0,0,"INR 41,322",+91-81974-59301,Screening Camp at PHC sector 1. 183 adults reached over 6 sessions. Follow-up in 1 weeks.
+OUT00714,2025-07-22,Nashik,Urban,Immunization Drive,6,13.0,1235,906.0,608,Rs. 31626,+91 8283252674,Immunization Drive at PHC sector 3. 906 children reached over 6 sessions. Follow-up in 1 weeks.
+OUT00109,2024-03-24,Aurangabad,Urban,Maternal Care Camp,7,9.0,549,446.0,0,Rs. 34979,61385 42569,Maternal Care Camp at PHC sector 7. 446 women reached over 7 sessions. Follow-up in 4 weeks.
+OUT00508,2025-01-26,Solapur,Tribal,Screening Camp,4,8.0,194,-50.0,0,"₹25,632",8476976917,Screening Camp at PHC sector 4. 146 adults reached over 4 sessions. Follow-up in 4 weeks.
+OUT00710,2025-07-11,Pune,Tribal,Immunization Drive,2,14.0,224,129.0,79,Rs. 13824,N/A,Immunization Drive at PHC sector 8. 129 children reached over 2 sessions. Follow-up in 4 weeks.
+OUT00676,2025-06-12,Nashik,Rural,Nutrition Program,5,7.0,482,382.0,0,33470,79117 76303,Nutrition Program at PHC sector 6. 382 children reached over 5 sessions. Follow-up in 2 weeks.
+OUT00720,2025-07-17,Nagpur,Urban,Immunization Drive,7,14.0,1271,1098.0,876,"INR 45,458",08299001318,"Immunization Drive at PHC sector 5. 1,098 children reached over 7 sessions. Follow-up in 2 weeks."
+OUT00309,2024-08-14,Kolhapur,Rural,Immunization Drive,8,7.0,1300,852.0,713,Rs. 51432,+91-87520-25452,Immunization Drive at PHC sector 6. 852 children reached over 8 sessions. Follow-up in 4 weeks.
+OUT00319,2024-09-03,Pune,Urban,Health Awareness,6,10.0,688,669.0,0,Rs. 25854,+91-90616-49630,Health Awareness at PHC sector 2. 669 people reached over 6 sessions. Follow-up in 3 weeks.
+OUT00700,2025-06-18,Solapur,Rural,Immunization Drive,2,7.0,312,207.0,162,"INR 7,068",8661778574,Immunization Drive at PHC sector 3. 207 children reached over 2 sessions. Follow-up in 4 weeks.
+OUT00610,2025-04-02,Kolhapur,Urban,Nutrition Program,5,5.0,439,394.0,0,"INR 36,450",12345,Nutrition Program at PHC sector 1. 394 children reached over 5 sessions. Follow-up in 2 weeks.
+OUT00752,2025-07-03,Solapur,Tribal,Nutrition Program,8,4.0,618,467.0,0,"₹50,304",+91 6955825901,Nutrition Program at PHC sector 7. 467 children reached over 8 sessions. Follow-up in 4 weeks.
+OUT00285,2024-08-14,Nashik,Rural,Immunization Drive,3,9.0,465,267.0,210,21609/-,08645576509,Immunization Drive at PHC sector 3. 267 children reached over 3 sessions. Follow-up in 4 weeks.
+ OUT00528 ,2025-02-19,Nagpur,Tribal,Nutrition Program,7,7.0,495,324.0,0,36673,+91-78997-37282,Nutrition Program at PHC sector 7. 324 children reached over 7 sessions. Follow-up in 3 weeks.
+OUT00957,07 Dec 2025,Solapur,Urban,Screening Camp,8,13.0,532,508.0,0,40256/-,99517 43422,Screening Camp at PHC sector 1. 508 adults reached over 8 sessions. Follow-up in 3 weeks.
+OUT00680,2025-06-26,Nagpur,Urban,Maternal Care Camp,7,12.0,681,625.0,0,Rs. 26271,+91-77173-25984,Maternal Care Camp at PHC sector 5. 625 women reached over 7 sessions. Follow-up in 3 weeks.
+OUT00706,2025-07-27,Pune,Urban,Health Awareness,3,7.0,388,358.0,0,"INR 17,535",+91-69593-35857,Health Awareness at PHC sector 8. 358 people reached over 3 sessions. Follow-up in 2 weeks.
+OUT00243,2024-06-08,Solapur,Tribal,Immunization Drive,6,6.0,634,293.0,227,Rs. 42342,7746528779,Immunization Drive at PHC sector 5. 293 children reached over 6 sessions. Follow-up in 2 weeks.
+OUT00713,2025-07-04,PUNE,Tribal,Screening Camp,6,9.0,287,180.0,0,26730,8393810149,Screening Camp at PHC sector 7. 180 adults reached over 6 sessions. Follow-up in 3 weeks.
+OUT00460,2024-12-11,Kolhapur,Urban,Health Awareness,8,5.0,966,996.0,0,51024/-,+91-66873-83650,Health Awareness at PHC sector 5. 996 people reached over 8 sessions. Follow-up in 1 weeks.
+OUT00707,18 Jul 2025,Pune,Urban,  maternal care camp ,7,12.0,593,466.0,0,"INR 45,157",9858075951,Maternal Care Camp at PHC sector 8. 466 women reached over 7 sessions. Follow-up in 4 weeks.
+OUT00611,2025-04-14,Kolhapur,Urban,Screening Camp,6,12.0,391,291.0,0,"₹43,776",8543007903,Screening Camp at PHC sector 5. 291 adults reached over 6 sessions. Follow-up in 3 weeks.
+OUT00808,2025-09-03,Nagpur,Rural,Maternal Care Camp,2,10.0,179,137.0,0,"₹11,198",08943385167,Maternal Care Camp at PHC sector 4. 137 women reached over 2 sessions. Follow-up in 2 weeks.
+out00260,2024-07-25,Aurangabad,Rural,Health Awareness,3,14.0,281,161.0,0,"INR 17,253",+91-89721-18523,Health Awareness at PHC sector 3. 161 people reached over 3 sessions. Follow-up in 3 weeks.
+OUT00628,2025-05-08,Pune,Tribal,Health Awareness,6,8.0,436,329.0,0,"INR 26,154",67256 81594,Health Awareness at PHC sector 1. 329 people reached over 6 sessions. Follow-up in 4 weeks.
+OUT00581,2025-03-13,Solapur,Rural,Health Awareness,4,7.0,401,265.0,0,28528/-,09730784895,Health Awareness at PHC sector 5. 265 people reached over 4 sessions. Follow-up in 2 weeks.
+ OUT00372 ,2024-10-06,Nagpur,Rural,Immunization Drive,8,9.0,1160,1278.0,770,"₹34,416",+91-60044-03259,"Immunization Drive at PHC sector 1. 1,278 children reached over 8 sessions. Follow-up in 4 weeks."
+OUT00257,2024-07-18,Nagpur,Tribal,Screening Camp,5,9.0,304,199.0,0,"INR 36,060",09400202190,Screening Camp at PHC sector 7. 199 adults reached over 5 sessions. Follow-up in 3 weeks.
+OUT00100,2024-03-13,Nashik,Tribal,Health Awareness,7,12.0,488,353.0,0,"₹37,828",9940324541,Health Awareness at PHC sector 6. 353 people reached over 7 sessions. Follow-up in 1 weeks.
+OUT00297,2024-08-02,Aurangabad,Urban,Maternal Care Camp,2,3.0,181,138.0,0,8224,8326848778,Maternal Care Camp at PHC sector 2. 138 women reached over 2 sessions. Follow-up in 3 weeks.
+OUT00095,2024-03-04,Nashik,Urban,Immunization Drive,2,3.0,373,445.0,267,"INR 13,886",07855480043,Immunization Drive at PHC sector 1. 445 children reached over 2 sessions. Follow-up in 1 weeks.
+OUT00027,2024-01-15,Aurangabad,Rural,Nutrition Program,6,14.0,524,326.0,0,Rs. 41364,7628557602,Nutrition Program at PHC sector 8. 326 children reached over 6 sessions. Follow-up in 2 weeks.
+OUT00774,2025-08-24,Aurangabad,Urban,Screening Camp,3,12.0,260,181.0,0,"₹16,473",8405220408,Screening Camp at PHC sector 2. 181 adults reached over 3 sessions. Follow-up in 4 weeks.
+OUT00047,2024-02-10,Pune,Urban,Nutrition Program,4,11.0,443,281.0,0,22632,93983 45768,Nutrition Program at PHC sector 6. 281 children reached over 4 sessions. Follow-up in 3 weeks.
+out00331,2024-09-15,Nagpur,Urban,Maternal Care Camp,4,12.0,418,306.0,0,"₹21,668",87596 77604,Maternal Care Camp at PHC sector 4. 306 women reached over 4 sessions. Follow-up in 1 weeks.
+OUT00962,2025-12-04,Solapur,Tribal,Nutrition Program,3,5.0,223,200.0,0,19689,72043 10772,Nutrition Program at PHC sector 7. 200 children reached over 3 sessions. Follow-up in 1 weeks.
+OUT00733,2025-07-09,Aurangabad,Rural,Immunization Drive,2,14.0,329,236.0,174,Rs. 8166,8409720650,Immunization Drive at PHC sector 1. 236 children reached over 2 sessions. Follow-up in 4 weeks.
+OUT00880,2025-11-27,Pune,Tribal,Health Awareness,6,4.0,519,489.0,0,"₹43,740",8514393291,Health Awareness at PHC sector 3. 489 people reached over 6 sessions. Follow-up in 4 weeks.
+OUT00114,2024-03-16,Aurangabad,Tribal,Maternal Care Camp,8,11.0,499,364.0,0,40704,94901 92371,Maternal Care Camp at PHC sector 2. 364 women reached over 8 sessions. Follow-up in 4 weeks.
+OUT00385,2024-10-13,Kolhapur,Urban,Health Awareness,5,11.0,503,379.0,0,34350/-,08754124034,Health Awareness at PHC sector 3. 379 people reached over 5 sessions. Follow-up in 2 weeks.
+OUT00579,2025-03-11,Solapur,Urban,Screening Camp,8,12.0,545,439.0,0,"INR 47,384",+91-87935-68438,Screening Camp at PHC sector 3. 439 adults reached over 8 sessions. Follow-up in 3 weeks.
+OUT00474,2024-12-04,Solapur,Tribal,Screening Camp,5,11.0,275,178.0,0,"INR 36,720",8155526255,Screening Camp at PHC sector 6. 178 adults reached over 5 sessions. Follow-up in 4 weeks.
+OUT00446,2024-12-01,Nagpur,Rural,Immunization Drive,8,11.0,1094,1324.0,786,Rs. 44032,07883011956,"Immunization Drive at PHC sector 2. 1,324 children reached over 8 sessions. Follow-up in 4 weeks."
+OUT00329,2024-09-16,Nashik,Tribal,Nutrition Program,5,8.0,325,235.0,0,23615/-,07960970759,Nutrition Program at PHC sector 8. 235 children reached over 5 sessions. Follow-up in 2 weeks.
+OUT00708,2025-07-16,Pune,Urban,Nutrition Program,2,13.0,206,141.0,0,"INR 10,120",7056279156,Nutrition Program at PHC sector 1. 141 children reached over 2 sessions. Follow-up in 3 weeks.
+OUT00238,2024-06-21,Solapur,Urban,Maternal Care Camp,2,5.0,201,120.0,0,8182/-,+91 7975136150,Maternal Care Camp at PHC sector 8. 120 women reached over 2 sessions. Follow-up in 1 weeks.
+OUT00064,2024-02-17,Nagpur,Rural,Immunization Drive,3,8.0,520,283.0,228,Rs. 12450,97982 22954,Immunization Drive at PHC sector 5. 283 children reached over 3 sessions. Follow-up in 3 weeks.
+OUT00631,2025-05-20,Nashik,Urban,Maternal Care Camp,2,4.0,146,128.0,0,"INR 7,478",08372322746,Maternal Care Camp at PHC sector 3. 128 women reached over 2 sessions. Follow-up in 3 weeks.
+OUT00545,2025-02-12,Solapur,Tribal,Nutrition Program,3,13.0,213,182.0,0,Rs. 19956,9162031175,Nutrition Program at PHC sector 7. 182 children reached over 3 sessions. Follow-up in 3 weeks.
+OUT00770,2025-08-25,Nagpur,Rural,Maternal Care Camp,8,6.0,666,407.0,0,"₹48,392",9424218367,Maternal Care Camp at PHC sector 2. 407 women reached over 8 sessions. Follow-up in 1 weeks.
+OUT00501,2025-01-14,Kolhapur,Tribal,Maternal Care Camp,6,11.0,389,235.0,0,"₹26,886",68416 04774,Maternal Care Camp at PHC sector 8. 235 women reached over 6 sessions. Follow-up in 4 weeks.
+OUT00149,2024-04-13,Aurangabad,Urban,  health awareness ,4,10.0,450,551.0,0,"₹16,892",7210506437,Health Awareness at PHC sector 4. 551 people reached over 4 sessions. Follow-up in 3 weeks.
+OUT00141,2024-04-15,NAGPUR,Urban,Nutrition Program,3,7.0,346,,0,19851/-,09272403947,Nutrition Program at PHC sector 6. 243 children reached over 3 sessions. Follow-up in 3 weeks.
+OUT00944,2025-12-10,Aurangabad,Rural,Nutrition Program,8,5.0,786,792.0,0,50824/-,6534894284,Nutrition Program at PHC sector 8. 792 children reached over 8 sessions. Follow-up in 4 weeks.
+OUT00926,2025-12-11,Nashik,Urban,Maternal Care Camp,6,10.0,479,502.0,0,22314,98605 80780,Maternal Care Camp at PHC sector 4. 502 women reached over 6 sessions. Follow-up in 1 weeks.
+OUT00909,2025-11-16,Kolhapur,Tribal,Maternal Care Camp,6,14.0,332,257.0,0,34458/-,+91-71819-21300,Maternal Care Camp at PHC sector 1. 257 women reached over 6 sessions. Follow-up in 1 weeks.
+OUT00743,2025-07-05,Kolhapur,Tribal,Screening Camp,5,5.0,283,211.0,0,"₹31,785",abcd,Screening Camp at PHC sector 1. 211 adults reached over 5 sessions. Follow-up in 2 weeks.
+OUT00172,2024-05-09,Nashik,Tribal,Immunization Drive,6,3.0,854,551.0,390,"₹39,570",06778481417,Immunization Drive at PHC sector 8. 551 children reached over 6 sessions. Follow-up in 4 weeks.
+OUT00932,2025-12-11,Nagpur,Urban,Maternal Care Camp,7,7.0,601,557.0,0,"INR 37,828",08770189192,Maternal Care Camp at PHC sector 6. 557 women reached over 7 sessions. Follow-up in 4 weeks.
+OUT00271,24/07/2024,SOLAPUR,Urban,Nutrition Program,5,8.0,589,379.0,0,"INR 35,945",85525 69599,Nutrition Program at PHC sector 4. 379 children reached over 5 sessions. Follow-up in 1 weeks.
+OUT00111,17 Mar 2024,Aurangabad,Rural,Health Awareness,6,4.0,630,413.0,0,"₹21,960",+91-84959-24151,Health Awareness at PHC sector 2. 413 people reached over 6 sessions. Follow-up in 4 weeks.
+OUT00165,12/04/2024,Solapur,Rural,  screening camp ,3,11.0,199,130.0,0,11703/-,6789309627,Screening Camp at PHC sector 1. 130 adults reached over 3 sessions. Follow-up in 4 weeks.
+OUT00245,2024-07-05,Pune,Urban,Maternal Care Camp,2,9.0,184,103.0,0,"₹12,084",93296 74437,Maternal Care Camp at PHC sector 6. 103 women reached over 2 sessions. Follow-up in 2 weeks.
+OUT00620,2025-04-24,Solapur,Tribal,Immunization Drive,2,12.0,259,176.0,139,9136,6958940951,Immunization Drive at PHC sector 5. 176 children reached over 2 sessions. Follow-up in 2 weeks.
+OUT00776,27/08/2025,Aurangabad,Rural,Health Awareness,5,7.0,538,465.0,0,"₹35,975",9852295955,Health Awareness at PHC sector 1. 465 people reached over 5 sessions. Follow-up in 4 weeks.
+OUT00010,2024-01-17,Nashik,Rural,Nutrition Program,2,4.0,190,123.0,0,11672/-,6660747014,Nutrition Program at PHC sector 7. 123 children reached over 2 sessions. Follow-up in 2 weeks.
+OUT00885,2025-11-16,Nashik,Rural,Immunization Drive,6,11.0,981,1076.0,906,"INR 33,402",+91 9421865449,"Immunization Drive at PHC sector 7. 1,076 children reached over 6 sessions. Follow-up in 1 weeks."
+OUT00102,2024-03-03,Nagpur,Urban,Immunization Drive,4,3.0,808,1001.0,580,15844/-,7641189718,"Immunization Drive at PHC sector 2. 1,001 children reached over 4 sessions. Follow-up in 4 weeks."
+OUT00249,13/07/2024,Pune,Tribal,Immunization Drive,4,11.0,539,,171,22748,9938191839,Immunization Drive at PHC sector 7. 281 children reached over 4 sessions. Follow-up in 2 weeks.
+OUT00058,2024-02-07,NASHIK,Rural,Health Awareness,3,,313,,0,"₹14,367",+91 6138020527,Health Awareness at PHC sector 5. 195 people reached over 3 sessions. Follow-up in 4 weeks.
+OUT00554,2025-03-08,Nashik,Urban,Health Awareness,7,11.0,753,734.0,0,"INR 41,146",8717544553,Health Awareness at PHC sector 8. 734 people reached over 7 sessions. Follow-up in 1 weeks.
+OUT00300,2024-08-22,Aurangabad,Rural,Immunization Drive,8,12.0,1444,818.0,627,42112/-,abcd,Immunization Drive at PHC sector 2. 818 children reached over 8 sessions. Follow-up in 4 weeks.
+OUT00543,2025-02-02,Solapur,Rural,Nutrition Program,3,9.0,252,210.0,0,18363/-,+91-65046-77728,Nutrition Program at PHC sector 4. 210 children reached over 3 sessions. Follow-up in 2 weeks.
+OUT00229,2024-06-11,Aurangabad,Tribal,Maternal Care Camp,4,10.0,259,130.0,0,14728,6734547272,Maternal Care Camp at PHC sector 6. 130 women reached over 4 sessions. Follow-up in 3 weeks.
+OUT00867,2025-10-08,Solapur,Rural,Screening Camp,3,7.0,201,182.0,0,"₹14,016",+91-82696-34573,Screening Camp at PHC sector 1. 182 adults reached over 3 sessions. Follow-up in 1 weeks.
+OUT00419,2024-11-12,Kolhapur,Rural,  maternal care camp ,6,10.0,408,264.0,0,"INR 34,554",07192139294,Maternal Care Camp at PHC sector 6. 264 women reached over 6 sessions. Follow-up in 3 weeks.
+OUT-00795,2025-09-20,Pune,Urban,Nutrition Program,4,13.0,364,316.0,0,22020,08507059753,Nutrition Program at PHC sector 8. 316 children reached over 4 sessions. Follow-up in 3 weeks.
+OUT00298,2024-08-23,Aurangabad,Urban,Nutrition Program,8,7.0,884,720.0,0,51368/-,7889541655,Nutrition Program at PHC sector 8. 720 children reached over 8 sessions. Follow-up in 4 weeks.
+OUT00062,07/02/2024,Nagpur,Urban,Maternal Care Camp,5,13.0,404,289.0,0,27095,96327 32940,Maternal Care Camp at PHC sector 7. 289 women reached over 5 sessions. Follow-up in 3 weeks.
+OUT00924,05/12/2025,Pune,Tribal,Health Awareness,8,7.0,524,346.0,0,Rs. 50232,93904 92543,Health Awareness at PHC sector 1. 346 people reached over 8 sessions. Follow-up in 4 weeks.
+OUT00883,2025-11-20,Nashik,Urban,Maternal Care Camp,4,10.0,405,426.0,0,22972/-,+91-81480-85317,Maternal Care Camp at PHC sector 3. 426 women reached over 4 sessions. Follow-up in 4 weeks.
+OUT00737,2025-07-13,Kolhapur,Urban,Health Awareness,7,4.0,870,758.0,0,"₹32,690",9562742135,Health Awareness at PHC sector 5. 758 people reached over 7 sessions. Follow-up in 3 weeks.
+OUT00361,2024-10-17,Pune,Tribal,Health Awareness,2,12.0,130,88.0,0,"INR 10,682",+91-61437-48137,Health Awareness at PHC sector 7. 88 people reached over 2 sessions. Follow-up in 4 weeks.
+OUT00922,2025-12-10,Pune,Rural,Immunization Drive,6,5.0,1049,1390.0,944,Rs. 40578,07733638000,"Immunization Drive at PHC sector 3. 1,390 children reached over 6 sessions. Follow-up in 4 weeks."
+OUT00650,2025-05-16,Aurangabad,Tribal,Maternal Care Camp,3,12.0,159,140.0,0,14499,+91 6337339597,Maternal Care Camp at PHC sector 6. 140 women reached over 3 sessions. Follow-up in 1 weeks.
+OUT00254,04 Jul 2024,Nagpur,Urban,Screening Camp,5,3.0,446,372.0,0,"₹31,795",+91-66062-00150,Screening Camp at PHC sector 3. 372 adults reached over 5 sessions. Follow-up in 4 weeks.
+OUT00889,2025-11-07,Nashik,Tribal,Maternal Care Camp,5,,298,247.0,0,"INR 23,120",7203388424,Maternal Care Camp at PHC sector 1. 247 women reached over 5 sessions. Follow-up in 1 weeks.
+OUT00110,2024-03-04,Aurangabad,Urban,Nutrition Program,8,13.0,771,584.0,0,"₹53,432",6802737800,Nutrition Program at PHC sector 4. 584 children reached over 8 sessions. Follow-up in 1 weeks.
+OUT00233,2024-06-27,Kolhapur,Rural,Screening Camp,4,9.0,228,119.0,0,Rs. 23880,8659703942,Screening Camp at PHC sector 1. 119 adults reached over 4 sessions. Follow-up in 4 weeks.
+OUT00473,2024-12-23,Solapur,Tribal,Maternal Care Camp,5,8.0,339,203.0,0,Rs. 28080,9028507177,Maternal Care Camp at PHC sector 1. 203 women reached over 5 sessions. Follow-up in 1 weeks.
+OUT00945,2025-12-21,Aurangabad,Rural,Screening Camp,8,3.0,461,382.0,0,"INR 55,512",06176954676,Screening Camp at PHC sector 3. 382 adults reached over 8 sessions. Follow-up in 3 weeks.
+OUT00794,2025-09-14,Pune,Urban,Maternal Care Camp,7,3.0,713,724.0,0,24794,8835985697,Maternal Care Camp at PHC sector 1. 724 women reached over 7 sessions. Follow-up in 4 weeks.
+OUT00599,21 Apr 2025,Nagpur,Urban,Screening Camp,5,7.0,436,413.0,0,23370/-,6732804110,Screening Camp at PHC sector 5. 413 adults reached over 5 sessions. Follow-up in 1 weeks.
+OUT00396,2024-11-15,Pune,Rural,Health Awareness,4,9.0,409,375.0,0,26808,6547866652,Health Awareness at PHC sector 1. 375 people reached over 4 sessions. Follow-up in 4 weeks.
+OUT00524,07/02/2025,Nagpur,Urban,Nutrition Program,2,4.0,220,230.0,0,"INR 14,382",08562089005,Nutrition Program at PHC sector 5. 230 children reached over 2 sessions. Follow-up in 1 weeks.
+OUT00652,2025-05-08,Kolhapur,Urban,Health Awareness,2,6.0,250,218.0,0,"₹9,074",+91 7263766592,Health Awareness at PHC sector 1. 218 people reached over 2 sessions. Follow-up in 1 weeks.
+OUT00483,2025-01-25,Nashik,Urban,Screening Camp,5,11.0,441,470.0,0,20155/-,88181 87171,Screening Camp at PHC sector 6. 470 adults reached over 5 sessions. Follow-up in 3 weeks.
+OUT00398,2024-11-16,Nashik,Urban,Immunization Drive,6,7.0,896,979.0,794,30882/-,6452783919,Immunization Drive at PHC sector 6. 979 children reached over 6 sessions. Follow-up in 4 weeks.
+OUT00129,2024-04-05,Pune,Rural,Immunization Drive,6,5.0,871,623.0,398,25680,+91 8069740806,Immunization Drive at PHC sector 8. 623 children reached over 6 sessions. Follow-up in 1 weeks.
+OUT00797,2025-09-18,Pune,Rural,Maternal Care Camp,7,11.0,459,473.0,0,Rs. 25438,+91-67457-07644,Maternal Care Camp at PHC sector 1. 473 women reached over 7 sessions. Follow-up in 3 weeks.
+OUT00583,2025-03-20,Solapur,Rural,Screening Camp,2,4.0,139,117.0,0,"INR 12,748",60717 11919,Screening Camp at PHC sector 4. 117 adults reached over 2 sessions. Follow-up in 2 weeks.
+OUT00756,2025-08-06,Pune,Rural,Screening Camp,2,6.0,109,81.0,0,"INR 11,834",abcd,Screening Camp at PHC sector 1. 81 adults reached over 2 sessions. Follow-up in 2 weeks.
+OUT00664,2025-06-19,Pune,Urban,Maternal Care Camp,8,12.0,697,453.0,0,41280/-,9602901397,Maternal Care Camp at PHC sector 8. 453 women reached over 8 sessions. Follow-up in 2 weeks.
+OUT00859,2025-10-04,Kolhapur,Urban,Health Awareness,2,7.0,249,239.0,0,"INR 12,356",08105597556,Health Awareness at PHC sector 7. 239 people reached over 2 sessions. Follow-up in 2 weeks.
+OUT-00946,2025-12-13,Aurangabad,Tribal,Immunization Drive,4,8.0,456,518.0,351,"INR 15,108",9119504507,Immunization Drive at PHC sector 3. 518 children reached over 4 sessions. Follow-up in 4 weeks.
+OUT00721,2025-07-24,Nagpur,Rural,Immunization Drive,2,4.0,303,259.0,192,Rs. 8968,6440607781,Immunization Drive at PHC sector 7. 259 children reached over 2 sessions. Follow-up in 3 weeks.
+OUT00683,2025-06-17,Nagpur,Rural,Immunization Drive,6,5.0,810,588.0,342,29772/-,8944310808,Immunization Drive at PHC sector 8. 588 children reached over 6 sessions. Follow-up in 2 weeks.
+OUT00831,2025-10-20,Pune,Urban,Nutrition Program,7,8.0,749,799.0,0,"₹47,551",+91-85817-65072,Nutrition Program at PHC sector 4. 799 children reached over 7 sessions. Follow-up in 4 weeks.
+OUT00729,2025-07-04,Aurangabad,Urban,Immunization Drive,2,14.0,344,300.0,213,Rs. 8780,06285841315,Immunization Drive at PHC sector 5. 300 children reached over 2 sessions. Follow-up in 2 weeks.
+OUT00493,2025-01-09,Nagpur,Tribal,Screening Camp,3,11.0,167,132.0,0,21519/-,abcd,Screening Camp at PHC sector 5. 132 adults reached over 3 sessions. Follow-up in 3 weeks.
+OUT00135,2024-04-23,Nashik,Rural,Health Awareness,5,5.0,442,469.0,0,Rs. 34465,6250885306,Health Awareness at PHC sector 7. 469 people reached over 5 sessions. Follow-up in 3 weeks.
+OUT00223,2024-06-27,Aurangabad,Urban,Nutrition Program,5,6.0,538,424.0,0,20735,7728102763,Nutrition Program at PHC sector 4. 424 children reached over 5 sessions. Follow-up in 4 weeks.
+OUT00160,27 Apr 2024,Kolhapur,Tribal,Maternal Care Camp,5,4.0,309,181.0,0,Rs. 32160,6391327459,Maternal Care Camp at PHC sector 4. 181 women reached over 5 sessions. Follow-up in 4 weeks.
+OUT00903,2025-11-16,Aurangabad,Tribal,Nutrition Program,5,13.0,393,,0,26275,+91-67776-11780,Nutrition Program at PHC sector 1. 347 children reached over 5 sessions. Follow-up in 1 weeks.
+OUT00627,08/05/2025,Pune,Tribal,Immunization Drive,4,6.0,527,413.0,268,Rs. 25500,07733984270,Immunization Drive at PHC sector 1. 413 children reached over 4 sessions. Follow-up in 2 weeks.
+OUT00559,2025-03-22,Nashik,,Immunization Drive,4,3.0,408,456.0,277,"INR 25,280",8909523793,Immunization Drive at PHC sector 5. 456 children reached over 4 sessions. Follow-up in 4 weeks.
+OUT00049,2024-02-01,Pune,Rural,Nutrition Program,6,7.0,491,346.0,0,27672,06756798684,Nutrition Program at PHC sector 4. 346 children reached over 6 sessions. Follow-up in 3 weeks.
+out00075,2024-02-07,AURANGABAD,Tribal,Health Awareness,3,4.0,237,123.0,0,14037/-,+91 7738791969,Health Awareness at PHC sector 6. 123 people reached over 3 sessions. Follow-up in 1 weeks.
+OUT00947,2025-12-10,Kolhapur,Urban,Health Awareness,5,,471,384.0,0,24730,6970059506,Health Awareness at PHC sector 2. 384 people reached over 5 sessions. Follow-up in 3 weeks.
+OUT00504,2025-01-27,Solapur,Urban,Health Awareness,5,,657,684.0,0,20130/-,+91-67389-67249,Health Awareness at PHC sector 6. 684 people reached over 5 sessions. Follow-up in 4 weeks.
+OUT-00494,2025-01-25,Aurangabad,Rural,Immunization Drive,3,13.0,472,348.0,250,Rs. 18327,8674930669,Immunization Drive at PHC sector 6. 348 children reached over 3 sessions. Follow-up in 2 weeks.
+OUT00436,2024-12-08,Pune,Tribal,Health Awareness,3,5.0,258,216.0,0,20418,7375640005,Health Awareness at PHC sector 7. 216 people reached over 3 sessions. Follow-up in 2 weeks.
+OUT00907,2025-11-07,Kolhapur,Tribal,Immunization Drive,7,6.0,1007,1286.0,874,47873,+91-73816-59458,"Immunization Drive at PHC sector 3. 1,286 children reached over 7 sessions. Follow-up in 1 weeks."
+OUT00492,2025-01-07,Nagpur,Tribal,Maternal Care Camp,4,6.0,225,150.0,0,29308/-,8181146171,Maternal Care Camp at PHC sector 6. 150 women reached over 4 sessions. Follow-up in 4 weeks.
+OUT00843,22 Oct 2025,Nagpur,Urban,Maternal Care Camp,4,3.0,300,241.0,0,22788/-,+91-77210-44941,Maternal Care Camp at PHC sector 5. 241 women reached over 4 sessions. Follow-up in 3 weeks.
+OUT00481,2025-01-11,Pune,Tribal,Screening Camp,6,12.0,363,267.0,0,"₹34,932",9808385401,Screening Camp at PHC sector 8. 267 adults reached over 6 sessions. Follow-up in 1 weeks.
+OUT00654,2025-05-19,Kolhapur,Rural,Health Awareness,3,12.0,267,210.0,0,"₹18,756",abcd,Health Awareness at PHC sector 2. 210 people reached over 3 sessions. Follow-up in 2 weeks.
+OUT00840,2025-10-02,Nashik,Tribal,  nutrition program ,2,8.0,157,120.0,0,10870/-,7471881920,Nutrition Program at PHC sector 7. 120 children reached over 2 sessions. Follow-up in 4 weeks.
+ OUT00933 ,2025-12-11,Nagpur,Urban,Nutrition Program,6,12.0,519,558.0,0,23202/-,70602 52287,Nutrition Program at PHC sector 2. 558 children reached over 6 sessions. Follow-up in 1 weeks.
+OUT00098,2024-03-15,Nashik,Rural,Health Awareness,8,7.0,859,608.0,0,"₹54,512",+91 7740509634,Health Awareness at PHC sector 3. 608 people reached over 8 sessions. Follow-up in 3 weeks.
+OUT00278,2024-08-09,Pune,Urban,Screening Camp,2,12.0,158,103.0,0,14734/-,+91-94547-54435,Screening Camp at PHC sector 7. 103 adults reached over 2 sessions. Follow-up in 2 weeks.
+OUT00860,2025-10-05,Kolhapur,Urban,Maternal Care Camp,3,7.0,259,258.0,0,Rs. 17874,8215670035,Maternal Care Camp at PHC sector 7. 258 women reached over 3 sessions. Follow-up in 4 weeks.
+OUT00927,02/12/2025,Nashik,Urban,Nutrition Program,8,5.0,839,882.0,0,"₹29,896",9701225431,Nutrition Program at PHC sector 7. 882 children reached over 8 sessions. Follow-up in 4 weeks.
+OUT00128,2024-04-07,Pune,Urban,Maternal Care Camp,7,5.0,695,466.0,0,46704/-,6879681813,Maternal Care Camp at PHC sector 5. 466 women reached over 7 sessions. Follow-up in 3 weeks.
+OUT00460,2024-12-11,Kolhapur,Urban,Health Awareness,8,5.0,966,996.0,0,51024/-,+91-66873-83650,Health Awareness at PHC sector 5. 996 people reached over 8 sessions. Follow-up in 1 weeks.
+OUT00899,2025-11-24,Aurangabad,Urban,Health Awareness,3,9.0,281,296.0,0,Rs. 11289,73293 55253,Health Awareness at PHC sector 2. 296 people reached over 3 sessions. Follow-up in 1 weeks.
+OUT00079,2024-02-15,Kolhapur,Rural,Immunization Drive,2,7.0,339,232.0,161,"INR 11,292",98-76,Immunization Drive at PHC sector 8. 232 children reached over 2 sessions. Follow-up in 2 weeks.
+OUT00358,2024-10-27,Pune,Urban,Nutrition Program,7,10.0,686,550.0,0,"₹29,393",9151369982,Nutrition Program at PHC sector 4. 550 children reached over 7 sessions. Follow-up in 1 weeks.
+OUT00363,2024-10-19,Nashik,Urban,Immunization Drive,8,13.0,1537,1831.0,1404,35496,09567636684,"Immunization Drive at PHC sector 7. 1,831 children reached over 8 sessions. Follow-up in 4 weeks."
+OUT00081,2024-02-25,Kolhapur,Tribal,Immunization Drive,2,11.0,268,163.0,97,9730/-,+91-80930-76607,Immunization Drive at PHC sector 7. 163 children reached over 2 sessions. Follow-up in 4 weeks.
+OUT00159,17 Apr 2024,Kolhapur,Tribal,Health Awareness,7,8.0,624,539.0,0,36183,8551677077,Health Awareness at PHC sector 1. 539 people reached over 7 sessions. Follow-up in 4 weeks.
+OUT00571,04 Mar 2025,Aurangabad,Tribal,Nutrition Program,5,14.0,345,270.0,0,"₹25,945",6346514227,Nutrition Program at PHC sector 3. 270 children reached over 5 sessions. Follow-up in 4 weeks.
+OUT00723,2025-07-14,Nagpur,Rural,Nutrition Program,5,12.0,518,434.0,0,"INR 31,955",6527089060,Nutrition Program at PHC sector 3. 434 children reached over 5 sessions. Follow-up in 2 weeks.
+OUT00325,2024-09-23,Nashik,Rural,Immunization Drive,5,6.0,817,623.0,426,34490,6239134849,Immunization Drive at PHC sector 8. 623 children reached over 5 sessions. Follow-up in 3 weeks.
+OUT00512,2025-02-21,Pune,Rural,Maternal Care Camp,8,8.0,533,442.0,0,"₹53,376",7105588132,Maternal Care Camp at PHC sector 3. 442 women reached over 8 sessions. Follow-up in 1 weeks.
+OUT00660,27 May 2025,Solapur,Rural,Health Awareness,7,6.0,581,569.0,0,Rs. 34706,+91-69314-17043,Health Awareness at PHC sector 3. 569 people reached over 7 sessions. Follow-up in 1 weeks.
+OUT00442,2024-12-16,Nashik,Rural,Screening Camp,6,,351,234.0,0,31644,+91-72244-60289,Screening Camp at PHC sector 2. 234 adults reached over 6 sessions. Follow-up in 3 weeks.
+OUT00778,2025-08-20,Aurangabad,Tribal,Immunization Drive,5,11.0,538,349.0,211,Rs. 18660,+91 9533842401,Immunization Drive at PHC sector 1. 349 children reached over 5 sessions. Follow-up in 2 weeks.
+OUT00621,2025-04-08,Solapur,Tribal,Nutrition Program,7,8.0,572,383.0,0,42273,+91-70871-32996,Nutrition Program at PHC sector 3. 383 children reached over 7 sessions. Follow-up in 3 weeks.
+OUT00685,2025-06-15,Nagpur,Tribal,Maternal Care Camp,7,14.0,431,306.0,0,Rs. 45318,08636362757,Maternal Care Camp at PHC sector 3. 306 women reached over 7 sessions. Follow-up in 4 weeks.
+OUT00346,15/09/2024,Kolhapur,Tribal,Nutrition Program,2,3.0,135,103.0,0,11948,8082853007,Nutrition Program at PHC sector 7. 103 children reached over 2 sessions. Follow-up in 4 weeks.
+OUT00180,2024-05-02,Nagpur,Rural,Health Awareness,8,4.0,851,499.0,0,"₹48,912",6356407987,Health Awareness at PHC sector 3. 499 people reached over 8 sessions. Follow-up in 3 weeks.
+OUT00452,22/12/2024,Nagpur,Tribal,Screening Camp,5,10.0,270,182.0,0,"INR 33,175",+91-63268-27580,Screening Camp at PHC sector 1. 182 adults reached over 5 sessions. Follow-up in 1 weeks.
+OUT00286,2024-08-23,Nashik,Rural,Maternal Care Camp,4,5.0,348,217.0,0,18908/-,6791238423,Maternal Care Camp at PHC sector 7. 217 women reached over 4 sessions. Follow-up in 3 weeks.
+OUT00290,2024-08-27,Nagpur,Urban,Nutrition Program,5,9.0,443,293.0,0,29935,+91 6274184635,Nutrition Program at PHC sector 3. 293 children reached over 5 sessions. Follow-up in 2 weeks.
+OUT00123,2024-03-04,Solapur,Urban,Nutrition Program,5,7.0,453,389.0,0,"INR 21,470",+91-76172-87251,Nutrition Program at PHC sector 4. 389 children reached over 5 sessions. Follow-up in 2 weeks.
+out00514,19 Feb 2025,Pune,Tribal,Screening Camp,6,7.0,298,218.0,0,39786,7090212314,Screening Camp at PHC sector 6. 218 adults reached over 6 sessions. Follow-up in 3 weeks.
+OUT00450,2024-12-17,Nagpur,Tribal,Health Awareness,8,14.0,619,497.0,0,30192/-,84235 61690,Health Awareness at PHC sector 2. 497 people reached over 8 sessions. Follow-up in 4 weeks.
+OUT00744,2025-07-24,Solapur,Urban,Immunization Drive,8,5.0,1479,1260.0,710,"INR 29,480",+91-73995-92944,"Immunization Drive at PHC sector 8. 1,260 children reached over 8 sessions. Follow-up in 3 weeks."
+OUT00865,2025-10-13,Solapur,Urban,Nutrition Program,2,12.0,220,218.0,0,"INR 11,974",8292995877,Nutrition Program at PHC sector 4. 218 children reached over 2 sessions. Follow-up in 4 weeks.
+OUT00730,2025-07-20,Aurangabad,Urban,Health Awareness,4,,458,372.0,0,Rs. 25684,+91-97325-43893,Health Awareness at PHC sector 3. 372 people reached over 4 sessions. Follow-up in 2 weeks.
+OUT00687,2025-06-26,Aurangabad,Urban,Immunization Drive,8,,1516,1371.0,1012,"INR 53,680",+91-84492-56062,"Immunization Drive at PHC sector 4. 1,371 children reached over 8 sessions. Follow-up in 3 weeks."
+OUT00821,2025-09-01,Solapur,Urban,Immunization Drive,2,5.0,336,318.0,203,8884/-,+91-93235-79083,Immunization Drive at PHC sector 2. 318 children reached over 2 sessions. Follow-up in 2 weeks.
+OUT00424,2024-11-27,Kolhapur,Tribal,Screening Camp,4,10.0,231,166.0,0,17860,72807 50677,Screening Camp at PHC sector 6. 166 adults reached over 4 sessions. Follow-up in 2 weeks.
+OUT00858,2025-10-14,Kolhapur,Urban,Immunization Drive,6,3.0,1055,1696.0,1377,22662/-,N/A,"Immunization Drive at PHC sector 7. 1,696 children reached over 6 sessions. Follow-up in 3 weeks."
+OUT00515,2025-02-09,Nashik,Urban,Screening Camp,5,13.0,364,331.0,0,"₹34,585",06574696888,Screening Camp at PHC sector 5. 331 adults reached over 5 sessions. Follow-up in 4 weeks.
+OUT00378,2024-10-06,Aurangabad,Rural,Immunization Drive,5,13.0,801,952.0,685,24395,7505314415,Immunization Drive at PHC sector 2. 952 children reached over 5 sessions. Follow-up in 1 weeks.
+OUT00221,2024-06-05,Nagpur,Tribal,Maternal Care Camp,2,5.0,104,65.0,0,"₹13,118",9347127174,Maternal Care Camp at PHC sector 5. 65 women reached over 2 sessions. Follow-up in 3 weeks.
+OUT00745,2025-07-11,Solapur,Urban,Screening Camp,2,4.0,146,99.0,0,"INR 13,928",09700215371,Screening Camp at PHC sector 5. 99 adults reached over 2 sessions. Follow-up in 4 weeks.
+OUT00016,2024-01-23,Nagpur,Rural,Immunization Drive,4,13.0,713,428.0,251,"₹16,452",08135780123,Immunization Drive at PHC sector 3. 428 children reached over 4 sessions. Follow-up in 1 weeks.
+OUT00295,2024-08-08,Nagpur,Tribal,Maternal Care Camp,7,13.0,403,236.0,0,"₹25,991",6701947401,Maternal Care Camp at PHC sector 8. 236 women reached over 7 sessions. Follow-up in 2 weeks.
+out00306,16/08/2024,Kolhapur,Urban,Health Awareness,7,13.0,923,737.0,0,28350/-,09520743394,Health Awareness at PHC sector 6. 737 people reached over 7 sessions. Follow-up in 4 weeks.
+OUT00390,2024-10-04,Solapur,Urban,Nutrition Program,3,10.0,333,305.0,0,Rs. 14019,7224963452,Nutrition Program at PHC sector 3. 305 children reached over 3 sessions. Follow-up in 4 weeks.
+OUT00595,2025-04-20,Nashik,Rural,Screening Camp,8,10.0,591,512.0,0,Rs. 32288,+91-90449-04302,Screening Camp at PHC sector 8. 512 adults reached over 8 sessions. Follow-up in 3 weeks.
+OUT00692,2025-06-01,Aurangabad,Tribal,Immunization Drive,3,14.0,418,271.0,191,18144,12345,Immunization Drive at PHC sector 4. 271 children reached over 3 sessions. Follow-up in 2 weeks.
+OUT00614,2025-04-27,Kolhapur,Rural,Maternal Care Camp,5,6.0,403,331.0,0,20975/-,N/A,Maternal Care Camp at PHC sector 3. 331 women reached over 5 sessions. Follow-up in 3 weeks.
+OUT00890,26 Nov 2025,Nashik,Tribal,Screening Camp,4,8.0,239,179.0,0,Rs. 19040,90850 26716,Screening Camp at PHC sector 1. 179 adults reached over 4 sessions. Follow-up in 3 weeks.
+OUT00838,2025-10-23,Nashik,Urban,Screening Camp,4,14.0,308,250.0,0,"INR 15,340",6092546837,Screening Camp at PHC sector 5. 250 adults reached over 4 sessions. Follow-up in 3 weeks.
+OUT00376,2024-10-20,Aurangabad,Urban,Nutrition Program,7,12.0,701,542.0,0,48426/-,7336441425,Nutrition Program at PHC sector 6. 542 children reached over 7 sessions. Follow-up in 2 weeks.
+OUT00827,2025-09-16,Solapur,Tribal,Health Awareness,3,9.0,196,200.0,0,"INR 22,488",6708331539,Health Awareness at PHC sector 2. 200 people reached over 3 sessions. Follow-up in 3 weeks.
+ OUT00372 ,2024-10-06,Nagpur,Rural,Immunization Drive,8,9.0,1160,1278.0,770,"₹34,416",+91-60044-03259,"Immunization Drive at PHC sector 1. 1,278 children reached over 8 sessions. Follow-up in 4 weeks."
+OUT00173,2024-05-27,Nashik,Tribal,Health Awareness,7,8.0,640,345.0,0,"INR 46,060",+91-60261-06777,Health Awareness at PHC sector 3. 345 people reached over 7 sessions. Follow-up in 4 weeks.
+OUT00681,25/06/2025,Nagpur,Urban,Nutrition Program,8,3.0,817,571.0,0,45808/-,+91-70908-77185,Nutrition Program at PHC sector 5. 571 children reached over 8 sessions. Follow-up in 1 weeks.
+OUT00148,2024-04-26,Nagpur,Tribal,Screening Camp,8,14.0,422,281.0,0,"₹43,736",9566971045,Screening Camp at PHC sector 4. 281 adults reached over 8 sessions. Follow-up in 3 weeks.
+OUT00187,11/05/2024,Aurangabad,Urban,Screening Camp,6,3.0,537,360.0,0,25332/-,N/A,Screening Camp at PHC sector 8. 360 adults reached over 6 sessions. Follow-up in 2 weeks.
+OUT00044,2024-01-11,Solapur,Tribal,Maternal Care Camp,4,14.0,263,173.0,0,24252,7062754171,Maternal Care Camp at PHC sector 3. 173 women reached over 4 sessions. Follow-up in 4 weeks.
+OUT00598,2025-04-22,Nashik,Tribal,  screening camp ,4,6.0,189,122.0,0,23568/-,+91-71983-38433,Screening Camp at PHC sector 1. 122 adults reached over 4 sessions. Follow-up in 4 weeks.
+OUT00340,2024-09-14,Aurangabad,Tribal,Maternal Care Camp,6,9.0,413,278.0,0,Rs. 38232,+91-72483-09168,Maternal Care Camp at PHC sector 7. 278 women reached over 6 sessions. Follow-up in 2 weeks.
+OUT00917,2025-11-14,Solapur,Tribal,Nutrition Program,8,3.0,599,458.0,0,34008/-,6110081509,Nutrition Program at PHC sector 4. 458 children reached over 8 sessions. Follow-up in 2 weeks.
+OUT00586,2025-04-27,Pune,Urban,Health Awareness,4,3.0,401,556.0,0,"INR 21,336",8320704399,Health Awareness at PHC sector 3. 556 people reached over 4 sessions. Follow-up in 1 weeks.
+OUT00348,2024-09-20,Solapur,Urban,Immunization Drive,8,7.0,1223,1069.0,663,Rs. 58384,9748754851,"Immunization Drive at PHC sector 2. 1,069 children reached over 8 sessions. Follow-up in 3 weeks."
+OUT00139,2024-04-21,Nagpur,Urban,Immunization Drive,6,5.0,1248,1144.0,732,29082,6626989042,"Immunization Drive at PHC sector 4. 1,144 children reached over 6 sessions. Follow-up in 1 weeks."
+OUT00055,2024-02-20,Nashik,Urban,Maternal Care Camp,8,8.0,601,434.0,0,"₹53,832",+91-89627-45115,Maternal Care Camp at PHC sector 2. 434 women reached over 8 sessions. Follow-up in 2 weeks.
+OUT00373,2024-10-23,Nagpur,Rural,Health Awareness,3,9.0,276,206.0,0,"INR 20,130",7161647848,Health Awareness at PHC sector 2. 206 people reached over 3 sessions. Follow-up in 1 weeks.
+OUT00217,2024-06-24,Nagpur,Urban,Screening Camp,4,5.0,345,286.0,0,"INR 16,652",98509 39886,Screening Camp at PHC sector 4. 286 adults reached over 4 sessions. Follow-up in 2 weeks.
+OUT00404,2024-11-12,Nagpur,Urban,Maternal Care Camp,8,8.0,832,647.0,0,"₹45,872",09158520575,Maternal Care Camp at PHC sector 2. 647 women reached over 8 sessions. Follow-up in 4 weeks.
+OUT00052,15 Feb 2024,PUNE,Tribal,Health Awareness,3,9.0,262,135.0,0,20124/-,07948200390,Health Awareness at PHC sector 4. 135 people reached over 3 sessions. Follow-up in 1 weeks.
+OUT00466,2024-12-15,Solapur,,Immunization Drive,7,10.0,1047,1340.0,1025,46725/-,63423 33456,"Immunization Drive at PHC sector 5. 1,340 children reached over 7 sessions. Follow-up in 2 weeks."
+OUT00811,2025-09-18,Nagpur,Tribal,Maternal Care Camp,7,4.0,499,441.0,0,"INR 32,466",9319482333,Maternal Care Camp at PHC sector 7. 441 women reached over 7 sessions. Follow-up in 4 weeks.
+OUT00702,2025-06-12,Solapur,,Immunization Drive,2,4.0,225,155.0,103,13382/-,12345,Immunization Drive at PHC sector 1. 155 children reached over 2 sessions. Follow-up in 3 weeks.
+OUT00771,14 Aug 2025,NAGPUR,Tribal,Health Awareness,8,4.0,560,437.0,0,Rs. 44896,8923692686,Health Awareness at PHC sector 4. 437 people reached over 8 sessions. Follow-up in 2 weeks.
+OUT00023,2024-01-14,Aurangabad,Urban,Nutrition Program,5,11.0,486,343.0,0,"INR 35,000",9850418222,Nutrition Program at PHC sector 6. 343 children reached over 5 sessions. Follow-up in 4 weeks.
+OUT00898,2025-11-22,Aurangabad,Urban,Immunization Drive,2,13.0,391,441.0,336,"INR 14,652",9535748729,Immunization Drive at PHC sector 6. 441 children reached over 2 sessions. Follow-up in 4 weeks.
+OUT00468,2024-12-14,Solapur,Urban,Nutrition Program,6,13.0,518,527.0,0,32358,6123936265,Nutrition Program at PHC sector 5. 527 children reached over 6 sessions. Follow-up in 4 weeks.
+OUT00624,2025-05-22,Pune,Rural,Health Awareness,2,13.0,181,131.0,0,"INR 9,832",8412765763,Health Awareness at PHC sector 4. 131 people reached over 2 sessions. Follow-up in 3 weeks.
+OUT00210,04 Jun 2024,Nashik,Urban,Nutrition Program,5,8.0,552,311.0,0,Rs. 29780,92760 33898,Nutrition Program at PHC sector 4. 311 children reached over 5 sessions. Follow-up in 1 weeks.
+ OUT00479 ,2025-01-11,Pune,Rural,Screening Camp,2,7.0,137,120.0,0,"INR 7,374",08549196267,Screening Camp at PHC sector 3. 120 adults reached over 2 sessions. Follow-up in 2 weeks.
+OUT00143,2024-04-05,Nagpur,Rural,Health Awareness,3,6.0,342,290.0,0,13041/-,6011300900,Health Awareness at PHC sector 8. 290 people reached over 3 sessions. Follow-up in 4 weeks.
+OUT00051,2024-02-10,Pune,Tribal,Immunization Drive,2,3.0,227,153.0,118,Rs. 7990,70579 48984,Immunization Drive at PHC sector 8. 153 children reached over 2 sessions. Follow-up in 3 weeks.
+OUT00167,2024-04-13,Solapur,Tribal,Nutrition Program,5,3.0,349,264.0,0,20115,06079927500,Nutrition Program at PHC sector 3. 264 children reached over 5 sessions. Follow-up in 2 weeks.
+OUT00229,2024-06-11,Aurangabad,Tribal,Maternal Care Camp,4,10.0,259,130.0,0,14728,6734547272,Maternal Care Camp at PHC sector 6. 130 women reached over 4 sessions. Follow-up in 3 weeks.
+OUT00886,2025-11-01,Nashik,Rural,Health Awareness,7,14.0,628,605.0,0,47635,+91 7419234269,Health Awareness at PHC sector 7. 605 people reached over 7 sessions. Follow-up in 3 weeks.
+OUT00082,2024-02-18,KOLHAPUR,Tribal,Health Awareness,7,12.0,639,385.0,0,"₹24,563",8922803471,Health Awareness at PHC sector 2. 385 people reached over 7 sessions. Follow-up in 2 weeks.
+OUT00337,2024-09-13,Aurangabad,Rural,Nutrition Program,8,,624,385.0,0,"₹34,472",N/A,Nutrition Program at PHC sector 7. 385 children reached over 8 sessions. Follow-up in 3 weeks.
+OUT00683,2025-06-17,Nagpur,Rural,Immunization Drive,6,5.0,810,588.0,342,29772/-,8944310808,Immunization Drive at PHC sector 8. 588 children reached over 6 sessions. Follow-up in 2 weeks.
+OUT00912,2025-11-14,Solapur,Urban,Immunization Drive,3,3.0,497,594.0,450,"INR 19,332",60543 90054,Immunization Drive at PHC sector 2. 594 children reached over 3 sessions. Follow-up in 4 weeks.
+OUT00067,2024-02-16,Nagpur,Tribal,Maternal Care Camp,3,7.0,152,,0,"₹12,021",N/A,Maternal Care Camp at PHC sector 1. 112 women reached over 3 sessions. Follow-up in 3 weeks.
+OUT00317,03 Aug 2024,Solapur,Rural,Screening Camp,7,13.0,526,292.0,0,Rs. 49014,N/A,Screening Camp at PHC sector 2. 292 adults reached over 7 sessions. Follow-up in 3 weeks.
+OUT00651,2025-05-17,Aurangabad,Tribal,  screening camp ,2,14.0,102,82.0,0,10520/-,96990 81882,Screening Camp at PHC sector 3. 82 adults reached over 2 sessions. Follow-up in 1 weeks.
+OUT00930,2025-12-27,Nashik,Tribal,Maternal Care Camp,3,11.0,191,176.0,0,"INR 14,370",6958806392,Maternal Care Camp at PHC sector 4. 176 women reached over 3 sessions. Follow-up in 1 weeks.
+OUT00877,2025-11-18,Pune,Rural,Maternal Care Camp,7,4.0,441,395.0,0,"₹44,576",+91-73726-13569,Maternal Care Camp at PHC sector 7. 395 women reached over 7 sessions. Follow-up in 4 weeks.
+OUT00410,2024-11-02,Aurangabad,Urban,Immunization Drive,5,10.0,863,1040.0,744,"₹26,285",6279591291,"Immunization Drive at PHC sector 3. 1,040 children reached over 5 sessions. Follow-up in 3 weeks."
+OUT00505,2025-01-10,SOLAPUR,Rural,Health Awareness,7,3.0,741,665.0,0,44359/-,9138098116,Health Awareness at PHC sector 1. 665 people reached over 7 sessions. Follow-up in 1 weeks.
+OUT00065,2024-02-09,Nagpur,Rural,  health awareness ,8,9.0,752,575.0,0,"INR 53,568",6622546380,Health Awareness at PHC sector 8. 575 people reached over 8 sessions. Follow-up in 1 weeks.
+OUT00642,2025-05-01,Nagpur,Rural,Maternal Care Camp,5,10.0,409,319.0,0,22315,08717235661,Maternal Care Camp at PHC sector 6. 319 women reached over 5 sessions. Follow-up in 1 weeks.
+OUT00265,2024-07-09,Kolhapur,Urban,Immunization Drive,8,8.0,1406,802.0,667,"INR 36,184",9907309020,Immunization Drive at PHC sector 4. 802 children reached over 8 sessions. Follow-up in 2 weeks.
+OUT00366,2024-10-05,Nashik,Rural,Health Awareness,8,9.0,726,620.0,0,Rs. 49136,9720659553,Health Awareness at PHC sector 2. 620 people reached over 8 sessions. Follow-up in 1 weeks.
+OUT00455,2024-12-11,Aurangabad,Rural,Screening Camp,4,13.0,251,224.0,0,Rs. 16772,+91 8584807061,Screening Camp at PHC sector 7. 224 adults reached over 4 sessions. Follow-up in 3 weeks.
+OUT00490,2025-01-17,Nagpur,Rural,Health Awareness,3,10.0,256,191.0,0,"₹11,517",+91-83422-95407,Health Awareness at PHC sector 8. 191 people reached over 3 sessions. Follow-up in 4 weeks.
+OUT00021,2024-01-12,Nagpur,Tribal,Immunization Drive,8,4.0,1022,600.0,397,"₹48,856",+91-98245-22297,Immunization Drive at PHC sector 7. 600 children reached over 8 sessions. Follow-up in 4 weeks.
+OUT00500,27/01/2025,Kolhapur,Tribal,Health Awareness,2,7.0,134,112.0,0,"INR 11,930",6318124433,Health Awareness at PHC sector 2. 112 people reached over 2 sessions. Follow-up in 3 weeks.
+OUT00918,2025-11-26,Solapur,Tribal,Screening Camp,6,14.0,317,288.0,0,"INR 38,316",9156918036,Screening Camp at PHC sector 7. 288 adults reached over 6 sessions. Follow-up in 2 weeks.
+OUT00726,2025-07-01,Nagpur,Tribal,Maternal Care Camp,4,8.0,258,202.0,0,"INR 27,356",+91 9859441731,Maternal Care Camp at PHC sector 8. 202 women reached over 4 sessions. Follow-up in 1 weeks.
+OUT00409,2024-11-26,Nagpur,Tribal,Screening Camp,4,,219,168.0,0,"INR 15,864",6916879045,Screening Camp at PHC sector 2. 168 adults reached over 4 sessions. Follow-up in 2 weeks.
+OUT00527,2025-02-26,Nagpur,Tribal,Health Awareness,3,7.0,259,,0,"₹20,346",9667213472,Health Awareness at PHC sector 4. 223 people reached over 3 sessions. Follow-up in 1 weeks.
+OUT00262,2024-07-02,Aurangabad,Rural,Nutrition Program,3,3.0,223,149.0,0,"₹16,224",93024 19739,Nutrition Program at PHC sector 1. 149 children reached over 3 sessions. Follow-up in 2 weeks.
+OUT00837,2025-10-08,Nashik,Urban,Immunization Drive,4,5.0,736,794.0,585,21908/-,9259222959,Immunization Drive at PHC sector 4. 794 children reached over 4 sessions. Follow-up in 3 weeks.
+OUT00759,08 Aug 2025,Nashik,Urban,Nutrition Program,4,5.0,460,,0,Rs. 16516,07922928695,Nutrition Program at PHC sector 8. 308 children reached over 4 sessions. Follow-up in 1 weeks.
+OUT00878,20 Nov 2025,Pune,Rural,Nutrition Program,7,4.0,561,555.0,0,38647,+91-93819-76693,Nutrition Program at PHC sector 3. 555 children reached over 7 sessions. Follow-up in 3 weeks.
+OUT00565,2025-03-04,Nagpur,Tribal,Health Awareness,4,3.0,301,214.0,0,"₹20,124",+91 7881953441,Health Awareness at PHC sector 2. 214 people reached over 4 sessions. Follow-up in 1 weeks.
+OUT00670,2025-06-27,Pune,Tribal,Nutrition Program,5,,335,221.0,0,19890,77533 13445,Nutrition Program at PHC sector 4. 221 children reached over 5 sessions. Follow-up in 4 weeks.
+OUT00814,2025-09-25,Aurangabad,Rural,Maternal Care Camp,6,12.0,401,350.0,0,"INR 21,198",6044760478,Maternal Care Camp at PHC sector 3. 350 women reached over 6 sessions. Follow-up in 1 weeks.
+OUT00189,2024-05-24,Aurangabad,Rural,Maternal Care Camp,4,12.0,299,228.0,0,19912,8560316057,Maternal Care Camp at PHC sector 2. 228 women reached over 4 sessions. Follow-up in 1 weeks.
+OUT00252,2024-07-02,Nashik,Tribal,Immunization Drive,7,6.0,839,548.0,317,44695,8758500703,Immunization Drive at PHC sector 8. 548 children reached over 7 sessions. Follow-up in 3 weeks.
+out00072,2024-02-27,Aurangabad,Rural,Immunization Drive,5,14.0,687,512.0,285,25040,97986 36336,Immunization Drive at PHC sector 1. 512 children reached over 5 sessions. Follow-up in 1 weeks.
+OUT00421,2024-11-18,Kolhapur,Rural,  screening camp ,4,6.0,256,172.0,0,Rs. 23360,7188832073,Screening Camp at PHC sector 4. 172 adults reached over 4 sessions. Follow-up in 4 weeks.
+OUT00915,2025-11-10,Solapur,Rural,Screening Camp,5,12.0,325,292.0,0,Rs. 22530,abcd,Screening Camp at PHC sector 2. 292 adults reached over 5 sessions. Follow-up in 2 weeks.
+OUT00335,2024-09-03,Aurangabad,Rural,Health Awareness,4,,456,498.0,0,Rs. 16140,6094204795,Health Awareness at PHC sector 4. 498 people reached over 4 sessions. Follow-up in 3 weeks.
+OUT00830,2025-10-16,Pune,Urban,Health Awareness,2,10.0,255,258.0,0,9874/-,98-76,Health Awareness at PHC sector 4. 258 people reached over 2 sessions. Follow-up in 1 weeks.
+OUT00345,2024-09-15,Kolhapur,Tribal,Maternal Care Camp,3,13.0,214,153.0,0,Rs. 20076,62782 04649,Maternal Care Camp at PHC sector 3. 153 women reached over 3 sessions. Follow-up in 1 weeks.
+OUT00617,2025-04-08,Solapur,Rural,Immunization Drive,2,12.0,339,269.0,166,"INR 7,362",6528774441,Immunization Drive at PHC sector 4. 269 children reached over 2 sessions. Follow-up in 1 weeks.
+OUT00390,2024-10-04,Solapur,Urban,Nutrition Program,3,10.0,333,305.0,0,Rs. 14019,7224963452,Nutrition Program at PHC sector 3. 305 children reached over 3 sessions. Follow-up in 4 weeks.
+OUT00768,2025-08-22,Nagpur,Urban,Maternal Care Camp,7,6.0,632,470.0,0,"₹26,614",66610 63427,Maternal Care Camp at PHC sector 6. 470 women reached over 7 sessions. Follow-up in 3 weeks.
+OUT00368,2024-10-14,Nashik,Rural,Nutrition Program,7,8.0,654,549.0,0,50050,+91-66188-28497,Nutrition Program at PHC sector 8. 549 children reached over 7 sessions. Follow-up in 1 weeks.
+OUT00552,2025-03-06,Pune,Tribal,Maternal Care Camp,3,5.0,172,104.0,0,"₹12,351",+91 6189508659,Maternal Care Camp at PHC sector 5. 104 women reached over 3 sessions. Follow-up in 4 weeks.
+OUT00857,2025-10-03,Aurangabad,Tribal,Nutrition Program,3,8.0,210,184.0,0,"INR 15,636",8448588896,Nutrition Program at PHC sector 5. 184 children reached over 3 sessions. Follow-up in 3 weeks.
+OUT00443,2024-12-15,Nashik,Tribal,Maternal Care Camp,8,13.0,464,373.0,0,39096,7837422643,Maternal Care Camp at PHC sector 7. 373 women reached over 8 sessions. Follow-up in 4 weeks.
+OUT00801,2025-09-03,Nashik,Urban,Screening Camp,8,12.0,653,731.0,0,32024,+91-72603-93596,Screening Camp at PHC sector 1. 731 adults reached over 8 sessions. Follow-up in 1 weeks.
+OUT00432,2024-12-12,Pune,Urban,Immunization Drive,3,10.0,509,724.0,498,15438/-,+91-73233-60056,Immunization Drive at PHC sector 5. 724 children reached over 3 sessions. Follow-up in 1 weeks.
+OUT00672,2025-06-19,NASHIK,Urban,Nutrition Program,4,4.0,394,327.0,0,20956/-,7407400565,Nutrition Program at PHC sector 5. 327 children reached over 4 sessions. Follow-up in 1 weeks.
+OUT00741,01/07/2025,Kolhapur,Tribal,Maternal Care Camp,6,12.0,342,223.0,0,"INR 27,066",9315449336,Maternal Care Camp at PHC sector 8. 223 women reached over 6 sessions. Follow-up in 3 weeks.
+OUT00327,2024-09-10,Nashik,Tribal,Health Awareness,5,7.0,346,300.0,0,22980/-,+91-77134-58925,Health Awareness at PHC sector 5. 300 people reached over 5 sessions. Follow-up in 1 weeks.
+OUT00472,2024-12-08,Solapur,Tribal,Health Awareness,6,8.0,473,273.0,0,"INR 24,792",+91-88901-98535,Health Awareness at PHC sector 8. 273 people reached over 6 sessions. Follow-up in 2 weeks.
+OUT00423,2024-11-11,Kolhapur,Tribal,Health Awareness,7,14.0,514,429.0,0,"₹30,086",9117658356,Health Awareness at PHC sector 8. 429 people reached over 7 sessions. Follow-up in 1 weeks.
+OUT00219,2024-06-01,Nagpur,Rural,Nutrition Program,8,8.0,704,515.0,0,"INR 45,800",N/A,Nutrition Program at PHC sector 2. 515 children reached over 8 sessions. Follow-up in 2 weeks.
+OUT00240,2024-06-23,Solapur,Rural,Health Awareness,3,5.0,343,210.0,0,"₹18,345",+91 8727681682,Health Awareness at PHC sector 2. 210 people reached over 3 sessions. Follow-up in 2 weeks.
+OUT00516,08/02/2025,Nashik,,Maternal Care Camp,5,,410,361.0,0,"INR 23,190",09442269774,Maternal Care Camp at PHC sector 4. 361 women reached over 5 sessions. Follow-up in 1 weeks.
+OUT00754,2025-08-19,Pune,Rural,Immunization Drive,3,5.0,472,394.0,309,18477/-,86456 47736,Immunization Drive at PHC sector 6. 394 children reached over 3 sessions. Follow-up in 4 weeks.
+OUT00193,2024-05-10,Kolhapur,Rural,  health awareness ,2,9.0,204,159.0,0,Rs. 7086,7519923151,Health Awareness at PHC sector 1. 159 people reached over 2 sessions. Follow-up in 4 weeks.
+OUT00467,05/12/2024,Solapur,Urban,Health Awareness,5,8.0,501,419.0,0,Rs. 31230,+91-82355-73682,Health Awareness at PHC sector 6. 419 people reached over 5 sessions. Follow-up in 2 weeks.
+OUT00192,07/05/2024,Kolhapur,Rural,  immunization drive ,3,8.0,400,305.0,245,12306,+91 8010271920,Immunization Drive at PHC sector 5. 305 children reached over 3 sessions. Follow-up in 1 weeks.
+OUT00397,2024-11-07,Pune,Rural,Maternal Care Camp,6,8.0,542,371.0,0,Rs. 41604,8203672171,Maternal Care Camp at PHC sector 2. 371 women reached over 6 sessions. Follow-up in 4 weeks.
+OUT00356,2024-09-09,Solapur,Tribal,Nutrition Program,2,7.0,157,95.0,0,"₹9,414",70231 86951,Nutrition Program at PHC sector 5. 95 children reached over 2 sessions. Follow-up in 2 weeks.
+OUT00133,2024-04-25,Pune,Tribal,Nutrition Program,2,3.0,136,83.0,0,Rs. 8966,+91 9707904412,Nutrition Program at PHC sector 8. 83 children reached over 2 sessions. Follow-up in 1 weeks.
+OUT00352,06/09/2024,Solapur,Rural,Immunization Drive,5,4.0,673,548.0,397,"₹32,705",+91-75260-35461,Immunization Drive at PHC sector 3. 548 children reached over 5 sessions. Follow-up in 3 weeks.
+OUT00253,2024-07-20,Nashik,Tribal,Nutrition Program,2,3.0,157,93.0,0,12692,68213 01533,Nutrition Program at PHC sector 1. 93 children reached over 2 sessions. Follow-up in 1 weeks.
+OUT00772,2025-08-26,AURANGABAD,Urban,Maternal Care Camp,8,13.0,622,563.0,0,51776,+91-87179-20329,Maternal Care Camp at PHC sector 6. 563 women reached over 8 sessions. Follow-up in 2 weeks.
+OUT00264,12/07/2024,Aurangabad,Tribal,Screening Camp,2,,102,48.0,0,9820,87755 42409,Screening Camp at PHC sector 6. 48 adults reached over 2 sessions. Follow-up in 1 weeks.
+OUT00071,21/02/2024,Aurangabad,Urban,Screening Camp,6,10.0,435,338.0,0,Rs. 38544,8795417968,Screening Camp at PHC sector 8. 338 adults reached over 6 sessions. Follow-up in 1 weeks.
+OUT00273,2024-07-07,Solapur,Rural,Screening Camp,2,13.0,147,91.0,0,"₹11,046",+91 8176915550,Screening Camp at PHC sector 8. 91 adults reached over 2 sessions. Follow-up in 2 weeks.
+OUT00499,2025-01-10,Kolhapur,Rural,Nutrition Program,8,4.0,785,551.0,0,30400/-,8486084596,Nutrition Program at PHC sector 4. 551 children reached over 8 sessions. Follow-up in 2 weeks.
+out00328,2024-09-21,NASHIK,Tribal,Maternal Care Camp,3,9.0,163,93.0,0,"₹20,529",07112232516,Maternal Care Camp at PHC sector 1. 93 women reached over 3 sessions. Follow-up in 3 weeks.
+OUT00116,13/03/2024,Kolhapur,Urban,Health Awareness,3,13.0,366,99999.0,0,15135,7313107057,Health Awareness at PHC sector 8. 284 people reached over 3 sessions. Follow-up in 2 weeks.
+OUT00324,21 Sep 2024,Nashik,Urban,Nutrition Program,5,11.0,565,469.0,0,20205/-,08974526232,Nutrition Program at PHC sector 4. 469 children reached over 5 sessions. Follow-up in 3 weeks.
+OUT00948,2025-12-21,Kolhapur,Urban,Maternal Care Camp,4,4.0,371,351.0,0,"₹17,012",12345,Maternal Care Camp at PHC sector 1. 351 women reached over 4 sessions. Follow-up in 1 weeks.
+OUT00658,2025-05-16,Solapur,Urban,Health Awareness,3,4.0,287,308.0,0,"₹15,471",9893973319,Health Awareness at PHC sector 2. 308 people reached over 3 sessions. Follow-up in 1 weeks.
+OUT00836,20 Oct 2025,Pune,Tribal,Nutrition Program,8,14.0,477,307.0,0,Rs. 33488,81045 29644,Nutrition Program at PHC sector 4. 307 children reached over 8 sessions. Follow-up in 2 weeks.
+OUT00400,05 Nov 2024,Nashik,Rural,Screening Camp,4,,279,237.0,0,14700/-,84676 68784,Screening Camp at PHC sector 2. 237 adults reached over 4 sessions. Follow-up in 3 weeks.
+OUT00615,2025-04-19,Kolhapur,Rural,Nutrition Program,3,9.0,309,303.0,0,15918/-,88706 87436,Nutrition Program at PHC sector 8. 303 children reached over 3 sessions. Follow-up in 3 weeks.
+OUT00901,21/11/2025,Aurangabad,,Screening Camp,7,11.0,399,370.0,0,Rs. 33243,12345,Screening Camp at PHC sector 7. 370 adults reached over 7 sessions. Follow-up in 4 weeks.
+OUT00553,2025-03-22,Nashik,Urban,Immunization Drive,7,12.0,1229,1717.0,1328,"INR 52,143",+91-83472-65647,"Immunization Drive at PHC sector 3. 1,717 children reached over 7 sessions. Follow-up in 4 weeks."
+OUT00438,2024-12-04,Pune,Tribal,Nutrition Program,4,14.0,313,247.0,0,Rs. 22292,+91-80366-06972,Nutrition Program at PHC sector 1. 247 children reached over 4 sessions. Follow-up in 2 weeks.
+OUT00619,2025-04-03,Solapur,Rural,Screening Camp,5,3.0,358,285.0,0,26310/-,85745 86927,Screening Camp at PHC sector 4. 285 adults reached over 5 sessions. Follow-up in 2 weeks.
+OUT00268,2024-07-23,Kolhapur,Rural,Screening Camp,7,7.0,465,269.0,0,Rs. 28910,abcd,Screening Camp at PHC sector 3. 269 adults reached over 7 sessions. Follow-up in 3 weeks.
+OUT00604,19 Apr 2025,Aurangabad,Rural,Nutrition Program,5,13.0,407,295.0,0,Rs. 35890,62536 82889,Nutrition Program at PHC sector 6. 295 children reached over 5 sessions. Follow-up in 3 weeks.
+OUT00279,12/08/2024,Pune,Rural,Health Awareness,5,7.0,572,368.0,0,31600,68955 61726,Health Awareness at PHC sector 8. 368 people reached over 5 sessions. Follow-up in 2 weeks.
+OUT00777,2025-08-16,Aurangabad,Rural,  screening camp ,3,6.0,191,134.0,0,"INR 10,833",99926 19048,Screening Camp at PHC sector 6. 134 adults reached over 3 sessions. Follow-up in 3 weeks.
+OUT00643,11/05/2025,Nagpur,Rural,Screening Camp,2,13.0,119,98.0,0,Rs. 12836,7985056315,Screening Camp at PHC sector 4. 98 adults reached over 2 sessions. Follow-up in 3 weeks.
+OUT00003,2024-01-02,Pune,Urban,Maternal Care Camp,6,9.0,472,354.0,0,Rs. 24702,08697394393,Maternal Care Camp at PHC sector 7. 354 women reached over 6 sessions. Follow-up in 2 weeks.
+OUT00230,2024-06-11,Aurangabad,Tribal,Nutrition Program,8,10.0,473,291.0,0,40160,+91-74384-35729,Nutrition Program at PHC sector 2. 291 children reached over 8 sessions. Follow-up in 3 weeks.
+OUT00412,2024-11-08,Aurangabad,Urban,Screening Camp,2,3.0,150,151.0,0,"₹12,266",6094621030,Screening Camp at PHC sector 8. 151 adults reached over 2 sessions. Follow-up in 4 weeks.
+OUT00894,2025-11-03,Nagpur,Rural,Maternal Care Camp,6,4.0,470,446.0,0,"INR 43,902",7313021097,Maternal Care Camp at PHC sector 8. 446 women reached over 6 sessions. Follow-up in 4 weeks.
+OUT00884,2025-11-27,Nashik,Urban,Screening Camp,3,12.0,189,,0,Rs. 19404,7148567308,Screening Camp at PHC sector 7. 219 adults reached over 3 sessions. Follow-up in 1 weeks.
+OUT00200,2024-05-24,Kolhapur,Tribal,Screening Camp,8,3.0,397,250.0,0,51144,7523307131,Screening Camp at PHC sector 5. 250 adults reached over 8 sessions. Follow-up in 4 weeks.
+OUT00847,2025-10-23,Nagpur,Tribal,Health Awareness,3,8.0,200,179.0,0,Rs. 14535,9528716624,Health Awareness at PHC sector 4. 179 people reached over 3 sessions. Follow-up in 1 weeks.
+OUT00509,2025-02-18,Pune,Urban,Screening Camp,2,14.0,150,127.0,0,Rs. 11160,abcd,Screening Camp at PHC sector 5. 127 adults reached over 2 sessions. Follow-up in 1 weeks.
+OUT00066,2024-02-25,NAGPUR,Tribal,Health Awareness,7,4.0,602,344.0,0,Rs. 41125,+91-61716-60175,Health Awareness at PHC sector 6. 344 people reached over 7 sessions. Follow-up in 1 weeks.
+OUT00454,2024-12-23,Aurangabad,Rural,Maternal Care Camp,8,14.0,703,581.0,0,"₹47,680",08863652569,Maternal Care Camp at PHC sector 3. 581 women reached over 8 sessions. Follow-up in 3 weeks.
+OUT00041,2024-01-18,Solapur,Urban,Nutrition Program,4,10.0,434,349.0,0,Rs. 19056,98-76,Nutrition Program at PHC sector 5. 349 children reached over 4 sessions. Follow-up in 3 weeks.
+OUT00736,2025-07-01,Kolhapur,Urban,Immunization Drive,8,8.0,1410,1152.0,900,41664/-,+91-80647-92719,"Immunization Drive at PHC sector 8. 1,152 children reached over 8 sessions. Follow-up in 2 weeks."
+OUT00851,2025-10-11,Aurangabad,Urban,Nutrition Program,4,14.0,394,333.0,0,"₹28,944",+91-99975-28118,Nutrition Program at PHC sector 7. 333 children reached over 4 sessions. Follow-up in 2 weeks.
+OUT00871,2025-10-17,Solapur,Tribal,Screening Camp,5,5.0,259,200.0,0,"INR 31,990",88222 61686,Screening Camp at PHC sector 5. 200 adults reached over 5 sessions. Follow-up in 1 weeks.
+OUT00940,2025-12-17,Nagpur,Tribal,Nutrition Program,4,7.0,250,185.0,0,24496,+91-82071-16213,Nutrition Program at PHC sector 7. 185 children reached over 4 sessions. Follow-up in 2 weeks.
+OUT00506,2025-01-11,Solapur,Rural,Screening Camp,8,11.0,547,384.0,0,Rs. 55680,7165318875,Screening Camp at PHC sector 4. 384 adults reached over 8 sessions. Follow-up in 1 weeks.
+OUT00274,24 Jul 2024,Solapur,Tribal,Maternal Care Camp,2,8.0,103,66.0,0,Rs. 9738,7614313560,Maternal Care Camp at PHC sector 7. 66 women reached over 2 sessions. Follow-up in 2 weeks.
+OUT00725,2025-07-12,Nagpur,Tribal,Health Awareness,2,8.0,133,78.0,0,"₹14,938",+91 8340350957,Health Awareness at PHC sector 3. 78 people reached over 2 sessions. Follow-up in 1 weeks.
+OUT00622,2025-05-24,Pune,Urban,Maternal Care Camp,4,10.0,344,284.0,0,"INR 17,224",08707224592,Maternal Care Camp at PHC sector 6. 284 women reached over 4 sessions. Follow-up in 2 weeks.
+OUT00870,2025-10-18,Solapur,Tribal,Nutrition Program,8,4.0,609,539.0,0,"₹35,808",9802696730,Nutrition Program at PHC sector 1. 539 children reached over 8 sessions. Follow-up in 2 weeks.
+OUT00751,2025-07-08,Solapur,Tribal,Maternal Care Camp,2,4.0,127,68.0,0,"INR 10,574",6655070237,Maternal Care Camp at PHC sector 6. 68 women reached over 2 sessions. Follow-up in 3 weeks.
+OUT00178,16/05/2024,Nagpur,Urban,Nutrition Program,3,7.0,268,200.0,0,19116/-,7441717974,Nutrition Program at PHC sector 8. 200 children reached over 3 sessions. Follow-up in 1 weeks.
+OUT00301,2024-08-06,Aurangabad,Rural,Health Awareness,3,13.0,337,195.0,0,11517/-,8574176433,Health Awareness at PHC sector 3. 195 people reached over 3 sessions. Follow-up in 3 weeks.
+OUT00038,2024-01-03,Kolhapur,Tribal,Immunization Drive,2,12.0,280,184.0,110,"INR 8,468",7954572685,Immunization Drive at PHC sector 1. 184 children reached over 2 sessions. Follow-up in 2 weeks.
+OUT00810,2025-09-03,NAGPUR,Rural,Screening Camp,7,5.0,461,426.0,0,Rs. 28693,8618367089,Screening Camp at PHC sector 2. 426 adults reached over 7 sessions. Follow-up in 4 weeks.
+OUT00203,02 May 2024,Solapur,Urban,Nutrition Program,7,10.0,793,582.0,0,"₹50,827",89057 68464,Nutrition Program at PHC sector 8. 582 children reached over 7 sessions. Follow-up in 4 weeks.
+OUT00237,2024-06-01,Solapur,Urban,Immunization Drive,7,4.0,1159,671.0,418,"₹52,122",9218916274,Immunization Drive at PHC sector 4. 671 children reached over 7 sessions. Follow-up in 3 weeks.
+OUT00150,2024-04-26,Aurangabad,Urban,Maternal Care Camp,6,14.0,544,372.0,0,Rs. 25014,7613363427,Maternal Care Camp at PHC sector 1. 372 women reached over 6 sessions. Follow-up in 1 weeks.
+OUT00218,07 Jun 2024,Nagpur,Rural,Maternal Care Camp,5,7.0,380,268.0,0,"₹20,905",+91-86890-23281,Maternal Care Camp at PHC sector 6. 268 women reached over 5 sessions. Follow-up in 2 weeks.
+OUT00668,10 Jun 2025,Pune,Tribal,Health Awareness,5,9.0,405,280.0,0,34135,65367 11000,Health Awareness at PHC sector 2. 280 people reached over 5 sessions. Follow-up in 4 weeks.
+OUT00956,2025-12-27,Solapur,Urban,Nutrition Program,6,12.0,566,553.0,0,Rs. 23580,6710241135,Nutrition Program at PHC sector 8. 553 children reached over 6 sessions. Follow-up in 4 weeks.
+OUT00541,2025-02-22,Solapur,Urban,Health Awareness,6,6.0,667,503.0,0,"INR 42,240",7482902559,Health Awareness at PHC sector 8. 503 people reached over 6 sessions. Follow-up in 2 weeks.
+OUT00603,2025-04-08,Aurangabad,Urban,Nutrition Program,6,8.0,678,537.0,0,"₹43,716",+91-83262-94593,Nutrition Program at PHC sector 5. 537 children reached over 6 sessions. Follow-up in 1 weeks.
+OUT00921,21/12/2025,Pune,Urban,Nutrition Program,6,7.0,577,491.0,0,"INR 21,510",9250086014,Nutrition Program at PHC sector 8. 491 children reached over 6 sessions. Follow-up in 3 weeks.
+OUT00303,2024-08-22,Aurangabad,Tribal,Immunization Drive,6,7.0,863,528.0,419,32790/-,7760871960,Immunization Drive at PHC sector 8. 528 children reached over 6 sessions. Follow-up in 2 weeks.
+OUT00844,21 Oct 2025,Nagpur,Urban,Screening Camp,3,5.0,265,307.0,0,10728,8438347986,Screening Camp at PHC sector 5. 307 adults reached over 3 sessions. Follow-up in 3 weeks.
+OUT00904,2025-11-07,Kolhapur,Urban,Immunization Drive,8,14.0,1397,1702.0,1186,"₹44,912",+91-84073-27164,"Immunization Drive at PHC sector 7. 1,702 children reached over 8 sessions. Follow-up in 3 weeks."
+OUT00684,2025-06-02,Nagpur,Rural,Health Awareness,8,13.0,724,545.0,0,34296,9907628129,Health Awareness at PHC sector 6. 545 people reached over 8 sessions. Follow-up in 2 weeks.
+OUT00911,2025-11-12,Kolhapur,Tribal,Screening Camp,8,4.0,492,383.0,0,"₹31,392",80125 45592,Screening Camp at PHC sector 5. 383 adults reached over 8 sessions. Follow-up in 4 weeks.
+OUT00389,2024-10-22,Solapur,Urban,  immunization drive ,4,6.0,779,798.0,613,16004,9019546660,Immunization Drive at PHC sector 2. 798 children reached over 4 sessions. Follow-up in 1 weeks.
+OUT00715,2025-07-10,Nashik,Rural,Immunization Drive,8,11.0,1191,943.0,520,"INR 42,088",+91-84277-98373,Immunization Drive at PHC sector 6. 943 children reached over 8 sessions. Follow-up in 1 weeks.
+OUT00388,2024-10-09,Kolhapur,Rural,Nutrition Program,2,11.0,187,155.0,0,"₹13,612",+91 9040818108,Nutrition Program at PHC sector 3. 155 children reached over 2 sessions. Follow-up in 1 weeks.
+OUT00529,01/02/2025,Aurangabad,Rural,Immunization Drive,2,8.0,348,246.0,143,12720,+91-72451-11971,Immunization Drive at PHC sector 1. 246 children reached over 2 sessions. Follow-up in 2 weeks.
+OUT00391,2024-10-06,Solapur,Urban,Screening Camp,3,9.0,229,201.0,0,Rs. 18663,N/A,Screening Camp at PHC sector 5. 201 adults reached over 3 sessions. Follow-up in 4 weeks.
+OUT00511,2025-02-05,Pune,Rural,  health awareness ,2,5.0,209,183.0,0,"₹14,018",98-76,Health Awareness at PHC sector 7. 183 people reached over 2 sessions. Follow-up in 3 weeks.
+OUT00353,2024-09-21,Solapur,Rural,Health Awareness,4,9.0,436,475.0,0,Rs. 14308,8274955943,Health Awareness at PHC sector 2. 475 people reached over 4 sessions. Follow-up in 4 weeks.
+OUT00194,2024-05-25,Kolhapur,Rural,Maternal Care Camp,6,7.0,511,399.0,0,40338,+91-62557-28359,Maternal Care Camp at PHC sector 5. 399 women reached over 6 sessions. Follow-up in 2 weeks.
+OUT00236,16/06/2024,Kolhapur,Tribal,Screening Camp,6,8.0,327,195.0,0,"₹29,760",7655529578,Screening Camp at PHC sector 1. 195 adults reached over 6 sessions. Follow-up in 2 weeks.
+OUT00820,2025-09-02,Kolhapur,Tribal,  nutrition program ,5,4.0,382,250.0,0,"₹24,720",7597437287,Nutrition Program at PHC sector 6. 250 children reached over 5 sessions. Follow-up in 2 weeks.
+OUT00822,2025-09-09,Solapur,Urban,Maternal Care Camp,2,7.0,208,238.0,0,Rs. 12532,6308244379,Maternal Care Camp at PHC sector 7. 238 women reached over 2 sessions. Follow-up in 4 weeks.
+OUT00056,2024-02-25,Nashik,Urban,Nutrition Program,7,5.0,732,541.0,0,38409,+91-71130-03250,Nutrition Program at PHC sector 6. 541 children reached over 7 sessions. Follow-up in 2 weeks.
+OUT00448,01/12/2024,NAGPUR,Rural,Maternal Care Camp,4,13.0,340,273.0,0,"INR 23,116",+91 6669041554,Maternal Care Camp at PHC sector 4. 273 women reached over 4 sessions. Follow-up in 3 weeks.
+OUT00097,2024-03-13,Nashik,Rural,Immunization Drive,2,14.0,362,288.0,214,"INR 10,142",6899984162,Immunization Drive at PHC sector 4. 288 children reached over 2 sessions. Follow-up in 1 weeks.
+OUT00142,2024-04-13,Nagpur,Urban,Screening Camp,4,3.0,307,241.0,0,"₹24,244",72088 80395,Screening Camp at PHC sector 6. 241 adults reached over 4 sessions. Follow-up in 1 weeks.
+OUT00690,2025-06-21,Aurangabad,Rural,Health Awareness,5,10.0,480,304.0,0,22705/-,91211 77680,Health Awareness at PHC sector 6. 304 people reached over 5 sessions. Follow-up in 1 weeks.
+OUT00861,21/10/2025,Kolhapur,Rural,Maternal Care Camp,6,4.0,498,456.0,0,42516,+91-75503-79952,Maternal Care Camp at PHC sector 8. 456 women reached over 6 sessions. Follow-up in 2 weeks.
+OUT00535,2025-02-01,Aurangabad,Tribal,Screening Camp,2,4.0,103,86.0,0,10658,+91-86184-50852,Screening Camp at PHC sector 2. 86 adults reached over 2 sessions. Follow-up in 3 weeks.
+OUT00569,2025-03-18,Aurangabad,Rural,Nutrition Program,7,14.0,564,,0,40404/-,6341995576,Nutrition Program at PHC sector 1. 372 children reached over 7 sessions. Follow-up in 4 weeks.
+OUT00121,2024-03-13,Solapur,Urban,Immunization Drive,3,8.0,557,483.0,407,21261,7470887677,Immunization Drive at PHC sector 2. 483 children reached over 3 sessions. Follow-up in 1 weeks.
+OUT00591,2025-04-15,Nashik,Urban,Screening Camp,3,12.0,196,203.0,0,"INR 12,042",7042922012,Screening Camp at PHC sector 1. 203 adults reached over 3 sessions. Follow-up in 2 weeks.
+OUT00588,2025-04-25,Pune,Urban,Nutrition Program,3,4.0,302,99999.0,0,17061/-,abcd,Nutrition Program at PHC sector 6. 239 children reached over 3 sessions. Follow-up in 3 weeks.
+OUT00063,2024-02-25,Nagpur,Urban,Screening Camp,3,,190,125.0,0,"INR 10,611",+91-91801-17642,Screening Camp at PHC sector 2. 125 adults reached over 3 sessions. Follow-up in 1 weeks.
+OUT00750,2025-07-01,Solapur,Tribal,Health Awareness,2,3.0,177,125.0,0,"₹13,212",75636 72613,Health Awareness at PHC sector 4. 125 people reached over 2 sessions. Follow-up in 3 weeks.
+OUT00701,2025-06-20,Solapur,Rural,  health awareness ,7,8.0,763,553.0,0,"₹36,085",9728318222,Health Awareness at PHC sector 7. 553 people reached over 7 sessions. Follow-up in 3 weeks.
+OUT00415,2024-11-15,Aurangabad,Tribal,Maternal Care Camp,4,8.0,279,157.0,0,28316,+91-75762-67116,Maternal Care Camp at PHC sector 1. 157 women reached over 4 sessions. Follow-up in 3 weeks.
+OUT00004,2024-01-09,Pune,Rural,Nutrition Program,8,12.0,789,570.0,0,"₹54,632",78838 22661,Nutrition Program at PHC sector 4. 570 children reached over 8 sessions. Follow-up in 1 weeks.
+OUT00059,2024-02-19,Nashik,Rural,Maternal Care Camp,6,6.0,458,372.0,0,Rs. 40548,+91-89274-11531,Maternal Care Camp at PHC sector 4. 372 women reached over 6 sessions. Follow-up in 3 weeks.
+OUT00224,2024-06-04,Aurangabad,Urban,Screening Camp,5,12.0,346,205.0,0,"INR 19,565",6623327626,Screening Camp at PHC sector 5. 205 adults reached over 5 sessions. Follow-up in 2 weeks.
+OUT00709,2025-07-16,Pune,Rural,Maternal Care Camp,4,12.0,318,257.0,0,26756/-,+91-69231-12175,Maternal Care Camp at PHC sector 7. 257 women reached over 4 sessions. Follow-up in 1 weeks.
+OUT00102,2024-03-03,Nagpur,Urban,Immunization Drive,4,3.0,808,1001.0,580,15844/-,7641189718,"Immunization Drive at PHC sector 2. 1,001 children reached over 4 sessions. Follow-up in 4 weeks."
+OUT00802,2025-09-08,Nashik,Rural,Immunization Drive,6,8.0,1029,,543,29316/-,8341339403,Immunization Drive at PHC sector 7. 835 children reached over 6 sessions. Follow-up in 2 weeks.
+OUT00222,2024-06-24,Aurangabad,Urban,Immunization Drive,5,9.0,750,600.0,473,31465,abcd,Immunization Drive at PHC sector 7. 600 children reached over 5 sessions. Follow-up in 4 weeks.
+OUT00447,2024-12-09,Nagpur,Rural,Health Awareness,7,14.0,742,551.0,0,Rs. 44569,8749250254,Health Awareness at PHC sector 7. 551 people reached over 7 sessions. Follow-up in 3 weeks.
+OUT00005,2024-01-13,Pune,Tribal,Health Awareness,7,9.0,595,403.0,0,"₹40,418",6121466485,Health Awareness at PHC sector 6. 403 people reached over 7 sessions. Follow-up in 3 weeks.
+OUT00053,20/02/2024,Pune,Tribal,Nutrition Program,7,7.0,541,383.0,0,Rs. 46921,abcd,Nutrition Program at PHC sector 6. 383 children reached over 7 sessions. Follow-up in 3 weeks.
+OUT00018,2024-01-20,Nagpur,Rural,Maternal Care Camp,4,12.0,342,248.0,0,16096/-,+91-71590-39314,Maternal Care Camp at PHC sector 2. 248 women reached over 4 sessions. Follow-up in 1 weeks.
+OUT00735,2025-07-11,Aurangabad,Tribal,Maternal Care Camp,2,14.0,126,82.0,0,11896,7191732136,Maternal Care Camp at PHC sector 6. 82 women reached over 2 sessions. Follow-up in 1 weeks.
+out00900,2025-11-01,Aurangabad,Urban,Screening Camp,4,6.0,319,336.0,0,16788/-,7120872186,Screening Camp at PHC sector 5. 336 adults reached over 4 sessions. Follow-up in 1 weeks.
+OUT00307,2024-08-15,Kolhapur,Urban,Nutrition Program,7,9.0,777,583.0,0,25368/-,+91-87352-21389,Nutrition Program at PHC sector 7. 583 children reached over 7 sessions. Follow-up in 1 weeks.
+OUT00881,2025-11-14,Pune,Tribal,Maternal Care Camp,4,9.0,249,171.0,0,Rs. 29104,9644052879,Maternal Care Camp at PHC sector 6. 171 women reached over 4 sessions. Follow-up in 3 weeks.
+OUT00156,2024-04-18,Aurangabad,Tribal,Nutrition Program,4,4.0,245,137.0,0,Rs. 25596,+91 6599845394,Nutrition Program at PHC sector 5. 137 children reached over 4 sessions. Follow-up in 4 weeks.
+OUT00862,01/10/2025,Kolhapur,Tribal,Health Awareness,6,9.0,551,490.0,0,"₹40,644",+91-97951-43874,Health Awareness at PHC sector 4. 490 people reached over 6 sessions. Follow-up in 3 weeks.
+OUT00669,2025-06-15,Pune,Tribal,Maternal Care Camp,4,10.0,273,155.0,0,26736/-,+91-66814-80181,Maternal Care Camp at PHC sector 8. 155 women reached over 4 sessions. Follow-up in 3 weeks.
+OUT00249,13/07/2024,Pune,Tribal,Immunization Drive,4,11.0,539,,171,22748,9938191839,Immunization Drive at PHC sector 7. 281 children reached over 4 sessions. Follow-up in 2 weeks.
+OUT00250,2024-07-18,Nashik,Urban,Maternal Care Camp,3,3.0,310,241.0,0,18612,8376410923,Maternal Care Camp at PHC sector 2. 241 women reached over 3 sessions. Follow-up in 2 weeks.
+OUT00359,2024-10-14,Pune,Urban,Screening Camp,8,4.0,639,449.0,0,Rs. 48944,75826 84944,Screening Camp at PHC sector 3. 449 adults reached over 8 sessions. Follow-up in 4 weeks.
+OUT00456,2024-12-24,Aurangabad,Tribal,Immunization Drive,2,4.0,250,201.0,142,12994,+91-62115-96850,Immunization Drive at PHC sector 8. 201 children reached over 2 sessions. Follow-up in 3 weeks.
+OUT00431,2024-11-19,Solapur,Tribal,Nutrition Program,3,,236,146.0,0,Rs. 19899,09122076011,Nutrition Program at PHC sector 2. 146 children reached over 3 sessions. Follow-up in 4 weeks.
+OUT00803,2025-09-09,Nashik,Rural,Screening Camp,3,7.0,176,124.0,0,Rs. 12384,7329215347,Screening Camp at PHC sector 6. 124 adults reached over 3 sessions. Follow-up in 3 weeks.
+OUT00834,2025-10-12,Pune,Rural,Screening Camp,6,5.0,405,376.0,0,"INR 22,296",+91-73697-85991,Screening Camp at PHC sector 5. 376 adults reached over 6 sessions. Follow-up in 3 weeks.
+OUT00031,2024-01-10,Aurangabad,Tribal,Maternal Care Camp,7,11.0,474,,0,Rs. 49651,97627 35331,Maternal Care Camp at PHC sector 4. 308 women reached over 7 sessions. Follow-up in 3 weeks.
+OUT00282,2024-08-21,Pune,Tribal,Immunization Drive,6,13.0,870,590.0,487,35622,9105875568,Immunization Drive at PHC sector 6. 590 children reached over 6 sessions. Follow-up in 4 weeks.
+OUT00667,2025-06-18,Pune,Rural,Screening Camp,6,14.0,392,244.0,0,Rs. 22926,8512262831,Screening Camp at PHC sector 7. 244 adults reached over 6 sessions. Follow-up in 1 weeks.
+OUT-00953,04/12/2025,Kolhapur,Tribal,Nutrition Program,4,6.0,248,166.0,0,"INR 18,020",6378124372,Nutrition Program at PHC sector 5. 166 children reached over 4 sessions. Follow-up in 4 weeks.
+OUT00118,2024-03-06,Kolhapur,Rural,Nutrition Program,4,9.0,356,257.0,0,"₹26,808",9668691310,Nutrition Program at PHC sector 8. 257 children reached over 4 sessions. Follow-up in 4 weeks.
+OUT00519,2025-02-27,Nashik,Tribal,Health Awareness,2,11.0,179,142.0,0,"INR 14,108",9206402932,Health Awareness at PHC sector 4. 142 people reached over 2 sessions. Follow-up in 1 weeks.
+OUT00117,06/03/2024,Kolhapur,Urban,Nutrition Program,7,6.0,588,397.0,0,"₹51,814",09235698902,Nutrition Program at PHC sector 5. 397 children reached over 7 sessions. Follow-up in 4 weeks.
+OUT00510,2025-02-20,Pune,Rural,Immunization Drive,2,13.0,350,229.0,192,"₹9,274",8232682284,Immunization Drive at PHC sector 6. 229 children reached over 2 sessions. Follow-up in 2 weeks.
+OUT00657,2025-05-11,Solapur,Urban,Immunization Drive,7,11.0,1281,1109.0,733,33880/-,09629741976,"Immunization Drive at PHC sector 3. 1,109 children reached over 7 sessions. Follow-up in 3 weeks."
+OUT00292,2024-08-23,Nagpur,Rural,Health Awareness,5,10.0,454,,0,21025,+91 7067232322,Health Awareness at PHC sector 5. 231 people reached over 5 sessions. Follow-up in 1 weeks.
+OUT00028,04/01/2024,Aurangabad,Rural,Screening Camp,2,14.0,141,108.0,0,11914,08067505971,Screening Camp at PHC sector 2. 108 adults reached over 2 sessions. Follow-up in 4 weeks.
+OUT00382,2024-10-14,Aurangabad,Tribal,Nutrition Program,4,4.0,281,226.0,0,21012,8256057257,Nutrition Program at PHC sector 5. 226 children reached over 4 sessions. Follow-up in 4 weeks.
+OUT00308,2024-08-13,Kolhapur,Urban,Screening Camp,6,6.0,475,327.0,0,27966/-,+91-64769-07742,Screening Camp at PHC sector 4. 327 adults reached over 6 sessions. Follow-up in 3 weeks.
+OUT00488,2025-01-14,Nagpur,Urban,  nutrition program ,6,4.0,517,519.0,0,Rs. 26796,+91 9307600106,Nutrition Program at PHC sector 1. 519 children reached over 6 sessions. Follow-up in 3 weeks.
+OUT00587,2025-04-08,Pune,Urban,Maternal Care Camp,5,,518,468.0,0,"INR 26,025",8208432653,Maternal Care Camp at PHC sector 3. 468 women reached over 5 sessions. Follow-up in 1 weeks.
+OUT00201,2024-05-10,Solapur,Urban,Health Awareness,4,3.0,411,279.0,0,27048,+91-93878-85196,Health Awareness at PHC sector 5. 279 people reached over 4 sessions. Follow-up in 1 weeks.
+OUT00563,2025-03-01,Nagpur,Rural,Maternal Care Camp,2,10.0,160,150.0,0,8830,98-76,Maternal Care Camp at PHC sector 3. 150 women reached over 2 sessions. Follow-up in 4 weeks.
+OUT00386,12/10/2024,Kolhapur,Urban,Maternal Care Camp,8,7.0,684,612.0,0,"₹46,528",06526853964,Maternal Care Camp at PHC sector 6. 612 women reached over 8 sessions. Follow-up in 2 weeks.
+OUT00935,2025-12-14,Nagpur,Rural,Maternal Care Camp,3,5.0,245,235.0,0,"INR 13,239",+91-91047-51737,Maternal Care Camp at PHC sector 3. 235 women reached over 3 sessions. Follow-up in 1 weeks.
+OUT00653,2025-05-16,Kolhapur,Urban,Nutrition Program,8,9.0,813,771.0,0,"₹56,336",6639286272,Nutrition Program at PHC sector 1. 771 children reached over 8 sessions. Follow-up in 3 weeks.
+OUT00891,2025-11-20,Nagpur,Urban,Immunization Drive,6,9.0,1143,1439.0,1222,35166/-,98-76,"Immunization Drive at PHC sector 2. 1,439 children reached over 6 sessions. Follow-up in 1 weeks."
+OUT00784,2025-08-07,Kolhapur,Rural,Nutrition Program,8,14.0,691,510.0,0,"₹48,856",76408 35707,Nutrition Program at PHC sector 3. 510 children reached over 8 sessions. Follow-up in 4 weeks.
+OUT00531,16/02/2025,Aurangabad,Rural,Screening Camp,6,5.0,332,305.0,0,"₹40,014",7241973703,Screening Camp at PHC sector 6. 305 adults reached over 6 sessions. Follow-up in 3 weeks.
+OUT00315,2024-08-25,Solapur,Rural,Immunization Drive,7,3.0,967,696.0,455,"INR 30,303",+91 7525780109,Immunization Drive at PHC sector 4. 696 children reached over 7 sessions. Follow-up in 2 weeks.
+OUT00677,2025-06-22,Nashik,Tribal,Immunization Drive,7,14.0,841,583.0,339,50869/-,08091295150,Immunization Drive at PHC sector 1. 583 children reached over 7 sessions. Follow-up in 2 weeks.
+OUT00281,2024-08-18,Pune,Rural,Screening Camp,8,14.0,541,,0,50976,+91-65744-86642,Screening Camp at PHC sector 4. 272 adults reached over 8 sessions. Follow-up in 3 weeks.
+OUT00936,2025-12-11,Nagpur,Rural,Nutrition Program,3,5.0,285,212.0,0,17805,+91-65213-53333,Nutrition Program at PHC sector 8. 212 children reached over 3 sessions. Follow-up in 1 weeks.
+OUT00748,2025-07-13,Solapur,Rural,Maternal Care Camp,3,11.0,200,154.0,0,16860,12345,Maternal Care Camp at PHC sector 3. 154 women reached over 3 sessions. Follow-up in 4 weeks.
+OUT00354,2024-09-21,Solapur,Rural,Maternal Care Camp,7,5.0,513,315.0,0,Rs. 28714,8297959020,Maternal Care Camp at PHC sector 2. 315 women reached over 7 sessions. Follow-up in 3 weeks.
+out00636,2025-05-26,Nashik,Tribal,Screening Camp,3,3.0,164,111.0,0,"INR 15,465",9249966628,Screening Camp at PHC sector 5. 111 adults reached over 3 sessions. Follow-up in 3 weeks.
+OUT00208,2024-06-17,Pune,Rural,Nutrition Program,6,6.0,590,367.0,0,37716/-,98911 93028,Nutrition Program at PHC sector 7. 367 children reached over 6 sessions. Follow-up in 1 weeks.
+OUT00380,2024-10-04,Aurangabad,Rural,Nutrition Program,4,,375,233.0,0,"₹24,212",82024 73250,Nutrition Program at PHC sector 6. 233 children reached over 4 sessions. Follow-up in 2 weeks.
+OUT00755,2025-08-07,Pune,Rural,Nutrition Program,8,10.0,663,455.0,0,Rs. 58776,7875844765,Nutrition Program at PHC sector 6. 455 children reached over 8 sessions. Follow-up in 1 weeks.
+ OUT00413 ,26/11/2024,Aurangabad,Rural,Health Awareness,4,9.0,367,337.0,0,16008,+91-94663-75327,Health Awareness at PHC sector 4. 337 people reached over 4 sessions. Follow-up in 2 weeks.
+OUT00781,2025-08-26,Kolhapur,Urban,Health Awareness,2,11.0,207,,0,9386/-,06379310065,Health Awareness at PHC sector 2. 178 people reached over 2 sessions. Follow-up in 3 weeks.
+OUT00024,15 Jan 2024,Aurangabad,Urban,Screening Camp,8,13.0,507,366.0,0,"₹31,248",6810496088,Screening Camp at PHC sector 4. 366 adults reached over 8 sessions. Follow-up in 4 weeks.
+out00341,2024-09-26,Kolhapur,Urban,Maternal Care Camp,6,14.0,440,369.0,0,27696/-,+91-89784-25896,Maternal Care Camp at PHC sector 1. 369 women reached over 6 sessions. Follow-up in 3 weeks.
+OUT00686,2025-06-09,Nagpur,Tribal,Nutrition Program,7,13.0,524,371.0,0,48986/-,93429 81254,Nutrition Program at PHC sector 2. 371 children reached over 7 sessions. Follow-up in 2 weeks.
+OUT00792,2025-08-22,Solapur,Tribal,Nutrition Program,6,6.0,410,217.0,0,"₹24,984",6980983622,Nutrition Program at PHC sector 1. 217 children reached over 6 sessions. Follow-up in 2 weeks.
+OUT00155,2024-04-17,Aurangabad,Tribal,Health Awareness,7,5.0,624,444.0,0,36946/-,08430486810,Health Awareness at PHC sector 1. 444 people reached over 7 sessions. Follow-up in 3 weeks.
+OUT00846,2025-10-16,Nagpur,Tribal,Immunization Drive,6,9.0,831,926.0,618,"₹33,786",+91-89122-90017,Immunization Drive at PHC sector 2. 926 children reached over 6 sessions. Follow-up in 1 weeks.
+OUT00548,2025-03-10,Pune,Urban,Maternal Care Camp,7,6.0,730,730.0,0,41328/-,09062045239,Maternal Care Camp at PHC sector 6. 730 women reached over 7 sessions. Follow-up in 1 weeks.
+OUT00719,2025-07-23,Nashik,Tribal,Screening Camp,7,13.0,418,261.0,0,26082/-,62700 01977,Screening Camp at PHC sector 5. 261 adults reached over 7 sessions. Follow-up in 4 weeks.
+OUT00762,03/08/2025,NASHIK,Rural,Maternal Care Camp,6,12.0,405,245.0,0,Rs. 44442,7246765622,Maternal Care Camp at PHC sector 1. 245 women reached over 6 sessions. Follow-up in 3 weeks.
+OUT00873,2025-11-07,Pune,Urban,Nutrition Program,5,12.0,597,617.0,0,27420/-,N/A,Nutrition Program at PHC sector 3. 617 children reached over 5 sessions. Follow-up in 1 weeks.
+OUT00323,2024-09-18,Pune,Tribal,Screening Camp,7,10.0,429,309.0,0,37940/-,8935137625,Screening Camp at PHC sector 7. 309 adults reached over 7 sessions. Follow-up in 3 weeks.
+ OUT00645 ,11/05/2025,Nagpur,Tribal,Nutrition Program,3,7.0,215,174.0,0,19515,09977790505,Nutrition Program at PHC sector 8. 174 children reached over 3 sessions. Follow-up in 4 weeks.
+OUT00593,2025-04-21,Nashik,Rural,Maternal Care Camp,7,6.0,556,402.0,0,45143,+91-80156-63842,Maternal Care Camp at PHC sector 5. 402 women reached over 7 sessions. Follow-up in 4 weeks.
+OUT00767,2025-08-10,Nagpur,Urban,Health Awareness,2,6.0,198,132.0,0,Rs. 12116,6546662150,Health Awareness at PHC sector 1. 132 people reached over 2 sessions. Follow-up in 3 weeks.
+ OUT00724 ,2025-07-25,Nagpur,Tribal,Immunization Drive,5,,702,453.0,288,Rs. 28710,+91-93209-12173,Immunization Drive at PHC sector 4. 453 children reached over 5 sessions. Follow-up in 3 weeks.
+OUT00263,2024-07-23,Aurangabad,Tribal,Immunization Drive,4,5.0,518,316.0,240,"INR 21,732",+91 7513916640,Immunization Drive at PHC sector 5. 316 children reached over 4 sessions. Follow-up in 3 weeks.
+ OUT00458 ,2024-12-06,Aurangabad,Tribal,Maternal Care Camp,4,9.0,263,156.0,0,27216,69109 17730,Maternal Care Camp at PHC sector 8. 156 women reached over 4 sessions. Follow-up in 2 weeks.
+OUT00083,2024-02-20,Kolhapur,Tribal,Nutrition Program,5,11.0,405,232.0,0,Rs. 26720,76650 46953,Nutrition Program at PHC sector 4. 232 children reached over 5 sessions. Follow-up in 2 weeks.
+OUT00558,15 Mar 2025,Nashik,Rural,Screening Camp,5,13.0,281,233.0,0,20960/-,08585778372,Screening Camp at PHC sector 4. 233 adults reached over 5 sessions. Follow-up in 1 weeks.
+OUT00408,2024-11-08,Nagpur,Tribal,Maternal Care Camp,6,11.0,418,299.0,0,Rs. 21546,9678248182,Maternal Care Camp at PHC sector 7. 299 women reached over 6 sessions. Follow-up in 4 weeks.
+OUT00453,2024-12-08,Aurangabad,Urban,  maternal care camp ,2,14.0,182,152.0,0,8622/-,+91-89771-17774,Maternal Care Camp at PHC sector 4. 152 women reached over 2 sessions. Follow-up in 2 weeks.
+OUT00465,2024-12-21,Kolhapur,Tribal,Screening Camp,5,11.0,255,188.0,0,Rs. 28785,8537877830,Screening Camp at PHC sector 4. 188 adults reached over 5 sessions. Follow-up in 3 weeks.
+OUT00952,2025-12-25,Kolhapur,Tribal,Immunization Drive,2,4.0,225,283.0,200,"INR 12,078",+91-90692-89665,Immunization Drive at PHC sector 4. 283 children reached over 2 sessions. Follow-up in 4 weeks.
+OUT00542,2025-02-13,Solapur,Urban,Maternal Care Camp,6,8.0,558,573.0,0,40668/-,abcd,Maternal Care Camp at PHC sector 3. 573 women reached over 6 sessions. Follow-up in 2 weeks.
+OUT00039,18 Jan 2024,Kolhapur,Tribal,Maternal Care Camp,5,8.0,316,207.0,0,36310,06145649411,Maternal Care Camp at PHC sector 3. 207 women reached over 5 sessions. Follow-up in 2 weeks.
+OUT00418,2024-11-04,Kolhapur,Rural,Immunization Drive,8,3.0,1054,1085.0,740,"₹28,136",71029 80924,"Immunization Drive at PHC sector 1. 1,085 children reached over 8 sessions. Follow-up in 4 weeks."
+OUT00164,2024-04-01,Solapur,Rural,Nutrition Program,4,8.0,371,218.0,0,"₹17,972",7433780385,Nutrition Program at PHC sector 3. 218 children reached over 4 sessions. Follow-up in 2 weeks.
+OUT00334,2024-09-16,Aurangabad,Rural,Immunization Drive,3,7.0,545,374.0,294,"₹17,841",8996681771,Immunization Drive at PHC sector 6. 374 children reached over 3 sessions. Follow-up in 1 weeks.
+OUT00011,2024-01-10,Nashik,Tribal,Maternal Care Camp,7,10.0,497,312.0,0,"INR 41,041",98-76,Maternal Care Camp at PHC sector 2. 312 women reached over 7 sessions. Follow-up in 2 weeks.
+OUT00557,2025-03-13,NASHIK,Rural,Nutrition Program,4,6.0,368,323.0,0,Rs. 18608,9513292331,Nutrition Program at PHC sector 1. 323 children reached over 4 sessions. Follow-up in 1 weeks.
+OUT00471,2024-12-05,SOLAPUR,Rural,Screening Camp,5,,284,190.0,0,Rs. 27055,+91-86410-79223,Screening Camp at PHC sector 3. 190 adults reached over 5 sessions. Follow-up in 1 weeks.
+OUT00320,2024-09-06,Pune,Urban,Nutrition Program,3,4.0,289,203.0,0,16101,6949895470,Nutrition Program at PHC sector 2. 203 children reached over 3 sessions. Follow-up in 2 weeks.
+OUT00033,2024-01-16,KOLHAPUR,Urban,Immunization Drive,4,3.0,798,640.0,375,"₹24,976",+91-80047-84294,Immunization Drive at PHC sector 1. 640 children reached over 4 sessions. Follow-up in 2 weeks.
+OUT00566,2025-03-20,Aurangabad,Urban,Health Awareness,8,4.0,1058,943.0,0,Rs. 49288,abcd,Health Awareness at PHC sector 6. 943 people reached over 8 sessions. Follow-up in 1 weeks.
+OUT00863,2025-10-14,Solapur,Urban,Immunization Drive,5,,932,1237.0,991,Rs. 36095,7961963298,"Immunization Drive at PHC sector 2. 1,237 children reached over 5 sessions. Follow-up in 3 weeks."
+OUT00673,2025-06-05,Nashik,Urban,Screening Camp,8,11.0,672,544.0,0,"INR 46,824",+91 8869982127,Screening Camp at PHC sector 8. 544 adults reached over 8 sessions. Follow-up in 3 weeks.
+OUT00383,2024-10-01,Aurangabad,Tribal,Screening Camp,3,12.0,129,,0,Rs. 11397,74407 27653,Screening Camp at PHC sector 4. 87 adults reached over 3 sessions. Follow-up in 4 weeks.
+OUT00596,2025-04-02,Nashik,Tribal,Immunization Drive,4,11.0,549,443.0,264,"INR 24,460",9633543452,Immunization Drive at PHC sector 8. 443 children reached over 4 sessions. Follow-up in 3 weeks.
+OUT00633,2025-05-23,Nashik,Rural,Immunization Drive,4,3.0,717,519.0,381,Rs. 22144,06399116448,Immunization Drive at PHC sector 6. 519 children reached over 4 sessions. Follow-up in 4 weeks.
+OUT00887,15 Nov 2025,Nashik,Rural,Nutrition Program,3,7.0,265,231.0,0,"INR 20,670",79230 70296,Nutrition Program at PHC sector 8. 231 children reached over 3 sessions. Follow-up in 1 weeks.
+OUT00895,2025-11-25,Nagpur,Tribal,Health Awareness,4,7.0,366,338.0,0,21664,61731 23700,Health Awareness at PHC sector 7. 338 people reached over 4 sessions. Follow-up in 3 weeks.
+OUT00379,08/10/2024,Aurangabad,Rural,Maternal Care Camp,7,3.0,506,430.0,0,41440,9413491362,Maternal Care Camp at PHC sector 1. 430 women reached over 7 sessions. Follow-up in 2 weeks.
+OUT00090,24 Mar 2024,Pune,Urban,Health Awareness,4,9.0,408,360.0,0,16680,7003471821,Health Awareness at PHC sector 4. 360 people reached over 4 sessions. Follow-up in 2 weeks.
+OUT00214,2024-06-13,Nashik,Tribal,Immunization Drive,2,13.0,239,149.0,115,"₹14,414",+91-63455-17238,Immunization Drive at PHC sector 8. 149 children reached over 2 sessions. Follow-up in 1 weeks.
+OUT00854,2025-10-09,Aurangabad,Tribal,  immunization drive ,6,13.0,816,1046.0,775,"₹32,946",88320 25734,"Immunization Drive at PHC sector 7. 1,046 children reached over 6 sessions. Follow-up in 1 weeks."
+OUT00134,08/04/2024,Nashik,Urban,Maternal Care Camp,3,4.0,294,211.0,0,13554,07109549248,Maternal Care Camp at PHC sector 8. 211 women reached over 3 sessions. Follow-up in 3 weeks.
+OUT00347,2024-09-02,Kolhapur,Tribal,Screening Camp,3,13.0,135,108.0,0,"₹16,188",+91-68602-09075,Screening Camp at PHC sector 8. 108 adults reached over 3 sessions. Follow-up in 2 weeks.
+OUT00008,10 Jan 2024,Nashik,Rural,Immunization Drive,5,14.0,736,453.0,334,19250/-,7139394642,Immunization Drive at PHC sector 4. 453 children reached over 5 sessions. Follow-up in 3 weeks.
+OUT00696,19 Jun 2025,Kolhapur,Urban,Health Awareness,2,5.0,241,216.0,0,"INR 8,086",+91-76673-84271,Health Awareness at PHC sector 7. 216 people reached over 2 sessions. Follow-up in 3 weeks.
+OUT00321,2024-09-15,Pune,Tribal,Health Awareness,3,9.0,268,212.0,0,12708,64714 12622,Health Awareness at PHC sector 3. 212 people reached over 3 sessions. Follow-up in 2 weeks.
+OUT00769,02/08/2025,Nagpur,Urban,Screening Camp,6,5.0,485,340.0,0,38112,+91-60925-89838,Screening Camp at PHC sector 2. 340 adults reached over 6 sessions. Follow-up in 3 weeks.
+OUT00188,08/05/2024,Aurangabad,Rural,Immunization Drive,7,7.0,908,619.0,355,"INR 52,108",+91 7211154485,Immunization Drive at PHC sector 1. 619 children reached over 7 sessions. Follow-up in 2 weeks.
+OUT00305,2024-08-12,Aurangabad,Tribal,Screening Camp,2,3.0,111,70.0,0,"INR 9,186",60220 35120,Screening Camp at PHC sector 6. 70 adults reached over 2 sessions. Follow-up in 3 weeks.
+OUT00032,2024-01-15,AURANGABAD,Tribal,Screening Camp,5,14.0,252,167.0,0,Rs. 36220,07764136907,Screening Camp at PHC sector 4. 167 adults reached over 5 sessions. Follow-up in 1 weeks.
+OUT00602,2025-04-10,NAGPUR,Tribal,Immunization Drive,5,3.0,585,351.0,199,"INR 26,740",9121125767,Immunization Drive at PHC sector 6. 351 children reached over 5 sessions. Follow-up in 3 weeks.
+OUT00241,2024-06-15,Solapur,Rural,Nutrition Program,3,14.0,239,120.0,0,"INR 12,423",6667981395,Nutrition Program at PHC sector 1. 120 children reached over 3 sessions. Follow-up in 4 weeks.
+OUT00717,2025-07-20,Nashik,Rural,Screening Camp,8,7.0,565,334.0,0,"INR 42,352",+91-71220-54319,Screening Camp at PHC sector 7. 334 adults reached over 8 sessions. Follow-up in 4 weeks.
+OUT00175,2024-05-12,Nashik,Tribal,Screening Camp,8,8.0,395,255.0,0,"₹36,232",7501736554,Screening Camp at PHC sector 4. 255 adults reached over 8 sessions. Follow-up in 1 weeks.
+out00246,2024-07-07,PUNE,Urban,Nutrition Program,3,5.0,319,262.0,0,21138,7086076684,Nutrition Program at PHC sector 4. 262 children reached over 3 sessions. Follow-up in 4 weeks.
+out00057,2024-02-15,Nashik,Rural,Immunization Drive,8,14.0,1196,962.0,746,37104,+91 7832538935,Immunization Drive at PHC sector 3. 962 children reached over 8 sessions. Follow-up in 3 weeks.
+OUT00740,2025-07-22,Kolhapur,Tribal,Health Awareness,7,12.0,532,288.0,0,"INR 41,216",99712 33326,Health Awareness at PHC sector 7. 288 people reached over 7 sessions. Follow-up in 3 weeks.
+OUT00146,2024-04-08,Nagpur,Tribal,Health Awareness,6,7.0,439,372.0,0,34302/-,7646169136,Health Awareness at PHC sector 8. 372 people reached over 6 sessions. Follow-up in 1 weeks.
+ OUT00091 ,2024-03-06,Pune,Urban,Maternal Care Camp,6,14.0,510,479.0,0,"₹24,690",6446892960,Maternal Care Camp at PHC sector 1. 479 women reached over 6 sessions. Follow-up in 2 weeks.
+OUT00393,2024-10-24,Solapur,Tribal,Immunization Drive,6,4.0,738,629.0,379,Rs. 38040,+91-95385-12642,Immunization Drive at PHC sector 7. 629 children reached over 6 sessions. Follow-up in 4 weeks.
+OUT00311,2024-08-06,Kolhapur,Tribal,Immunization Drive,2,4.0,257,144.0,95,"₹7,892",9159642019,Immunization Drive at PHC sector 3. 144 children reached over 2 sessions. Follow-up in 4 weeks.
+OUT00360,2024-10-21,Pune,Rural,Immunization Drive,8,5.0,1116,1310.0,830,31584/-,+91-92759-58829,"Immunization Drive at PHC sector 7. 1,310 children reached over 8 sessions. Follow-up in 2 weeks."
+OUT00094,2024-03-09,Pune,Rural,Maternal Care Camp,6,5.0,515,343.0,0,"₹38,970",+91-88142-82158,Maternal Care Camp at PHC sector 7. 343 women reached over 6 sessions. Follow-up in 2 weeks.
+OUT00682,2025-06-26,Nagpur,Urban,Screening Camp,4,9.0,311,225.0,0,27760,72257 52953,Screening Camp at PHC sector 3. 225 adults reached over 4 sessions. Follow-up in 1 weeks.
+OUT00839,2025-10-17,Nashik,Rural,Maternal Care Camp,7,14.0,475,399.0,0,Rs. 51744,8610577258,Maternal Care Camp at PHC sector 5. 399 women reached over 7 sessions. Follow-up in 4 weeks.
+OUT00377,11 Oct 2024,AURANGABAD,Urban,Screening Camp,5,6.0,371,299.0,0,20175,9280544103,Screening Camp at PHC sector 8. 299 adults reached over 5 sessions. Follow-up in 4 weeks.
+OUT00244,2024-07-08,Pune,Urban,Immunization Drive,6,13.0,1089,710.0,420,"INR 41,628",6663473032,Immunization Drive at PHC sector 4. 710 children reached over 6 sessions. Follow-up in 2 weeks.
+OUT00807,2025-09-20,Nagpur,Rural,Health Awareness,5,8.0,407,438.0,0,Rs. 36930,98-76,Health Awareness at PHC sector 2. 438 people reached over 5 sessions. Follow-up in 4 weeks.
+OUT00088,2024-02-12,Solapur,Tribal,Immunization Drive,5,5.0,593,421.0,308,"INR 36,215",9833857446,Immunization Drive at PHC sector 1. 421 children reached over 5 sessions. Follow-up in 2 weeks.
+OUT00215,2024-06-17,Nagpur,Urban,Immunization Drive,4,9.0,597,427.0,294,21156/-,N/A,Immunization Drive at PHC sector 8. 427 children reached over 4 sessions. Follow-up in 2 weeks.
+OUT00960,17 Dec 2025,SOLAPUR,Rural,Nutrition Program,5,10.0,493,493.0,0,"INR 20,295",76883 61889,Nutrition Program at PHC sector 6. 493 children reached over 5 sessions. Follow-up in 2 weeks.
+OUT00174,12/05/2024,Nashik,Tribal,Maternal Care Camp,5,13.0,262,153.0,0,18345/-,8442938408,Maternal Care Camp at PHC sector 7. 153 women reached over 5 sessions. Follow-up in 4 weeks.
+OUT-00426,2024-11-18,Solapur,Urban,Screening Camp,2,13.0,142,103.0,0,"INR 13,910",70315 19629,Screening Camp at PHC sector 4. 103 adults reached over 2 sessions. Follow-up in 4 weeks.
+OUT00761,2025-08-18,Nashik,Rural,Health Awareness,2,3.0,215,141.0,0,11088/-,6979634918,Health Awareness at PHC sector 6. 141 people reached over 2 sessions. Follow-up in 4 weeks.
+OUT00119,2024-03-05,KOLHAPUR,Tribal,Health Awareness,7,10.0,608,387.0,0,"INR 33,474",6616148277,Health Awareness at PHC sector 4. 387 people reached over 7 sessions. Follow-up in 2 weeks.
+OUT00120,15/03/2024,Kolhapur,Tribal,Nutrition Program,7,3.0,422,264.0,0,38724/-,+91-94290-45494,Nutrition Program at PHC sector 2. 264 children reached over 7 sessions. Follow-up in 3 weeks.
+OUT00626,2025-05-27,Pune,Rural,Screening Camp,6,10.0,369,275.0,0,25962,97414 85119,Screening Camp at PHC sector 5. 275 adults reached over 6 sessions. Follow-up in 3 weeks.
+OUT00001,2024-01-27,Pune,Urban,Immunization Drive,6,11.0,1201,986.0,570,39264,8751845319,Immunization Drive at PHC sector 4. 986 children reached over 6 sessions. Follow-up in 3 weeks.
+OUT00395,22 Nov 2024,Pune,Urban,Screening Camp,4,6.0,332,305.0,0,"₹18,012",+91-76617-38796,Screening Camp at PHC sector 3. 305 adults reached over 4 sessions. Follow-up in 3 weeks.
+OUT00402,16 Nov 2024,Nashik,Tribal,Screening Camp,4,9.0,206,133.0,0,"₹14,408",+91 6088007536,Screening Camp at PHC sector 5. 133 adults reached over 4 sessions. Follow-up in 3 weeks.
+OUT00405,2024-11-09,Nagpur,Urban,Nutrition Program,5,8.0,445,336.0,0,"INR 20,395",6925960332,Nutrition Program at PHC sector 1. 336 children reached over 5 sessions. Follow-up in 4 weeks.
+OUT00661,2025-05-07,Solapur,Tribal,Immunization Drive,6,10.0,789,522.0,407,Rs. 39222,+91-65530-07849,Immunization Drive at PHC sector 7. 522 children reached over 6 sessions. Follow-up in 3 weeks.
+OUT00758,2025-08-07,Pune,Tribal,Screening Camp,4,7.0,214,143.0,0,19564/-,+91 6932684605,Screening Camp at PHC sector 3. 143 adults reached over 4 sessions. Follow-up in 2 weeks.
+OUT00163,2024-04-14,Solapur,Urban,Maternal Care Camp,3,6.0,228,209.0,0,12198,71161 05241,Maternal Care Camp at PHC sector 6. 209 women reached over 3 sessions. Follow-up in 3 weeks.
+OUT00115,2024-03-23,Aurangabad,Tribal,Screening Camp,3,4.0,179,121.0,0,22209,+91-88396-19735,Screening Camp at PHC sector 1. 121 adults reached over 3 sessions. Follow-up in 3 weeks.
+OUT00151,2024-04-27,AURANGABAD,Urban,Screening Camp,8,12.0,663,600.0,0,"₹35,160",+91 8232626579,Screening Camp at PHC sector 5. 600 adults reached over 8 sessions. Follow-up in 2 weeks.
+OUT00578,2025-03-08,Kolhapur,Tribal,Screening Camp,8,5.0,451,360.0,0,"INR 34,256",+91 7241157156,Screening Camp at PHC sector 1. 360 adults reached over 8 sessions. Follow-up in 4 weeks.
+OUT00570,2025-03-18,Aurangabad,Tribal,Immunization Drive,6,12.0,707,,466,30576,N/A,Immunization Drive at PHC sector 8. 754 children reached over 6 sessions. Follow-up in 2 weeks.
+OUT00716,22 Jul 2025,Nashik,Rural,Health Awareness,7,8.0,602,514.0,0,"₹51,331",+91 9280543961,Health Awareness at PHC sector 3. 514 people reached over 7 sessions. Follow-up in 3 weeks.
+OUT00369,2024-10-11,Nashik,Tribal,Health Awareness,8,8.0,560,360.0,0,Rs. 47936,79693 63673,Health Awareness at PHC sector 4. 360 people reached over 8 sessions. Follow-up in 1 weeks.
+OUT00544,21/02/2025,Solapur,Tribal,Health Awareness,6,14.0,497,368.0,0,25560/-,6591443624,Health Awareness at PHC sector 5. 368 people reached over 6 sessions. Follow-up in 3 weeks.
+OUT00478,2025-01-09,Pune,Rural,Nutrition Program,7,13.0,520,437.0,0,"₹24,899",+91-61941-39622,Nutrition Program at PHC sector 5. 437 children reached over 7 sessions. Follow-up in 2 weeks.
+OUT00533,2025-02-17,Aurangabad,Tribal,Maternal Care Camp,5,12.0,310,213.0,0,36675/-,8724437831,Maternal Care Camp at PHC sector 5. 213 women reached over 5 sessions. Follow-up in 1 weeks.
+OUT00957,07 Dec 2025,Solapur,Urban,Screening Camp,8,13.0,532,508.0,0,40256/-,99517 43422,Screening Camp at PHC sector 1. 508 adults reached over 8 sessions. Follow-up in 3 weeks.
+OUT00893,2025-11-11,Nagpur,Urban,Screening Camp,3,11.0,221,210.0,0,"INR 16,737",+91-81742-61441,Screening Camp at PHC sector 4. 210 adults reached over 3 sessions. Follow-up in 1 weeks.
+OUT00938,2025-12-18,Nagpur,Tribal,Immunization Drive,2,12.0,228,99999.0,183,Rs. 12616,N/A,Immunization Drive at PHC sector 4. 239 children reached over 2 sessions. Follow-up in 4 weeks.
+out00259,2024-07-19,Aurangabad,Urban,Maternal Care Camp,4,8.0,307,,0,"₹17,116",7634142115,Maternal Care Camp at PHC sector 6. 242 women reached over 4 sessions. Follow-up in 4 weeks.
+OUT00829,2025-09-26,Solapur,Tribal,Screening Camp,6,9.0,260,179.0,0,35496/-,abcd,Screening Camp at PHC sector 5. 179 adults reached over 6 sessions. Follow-up in 3 weeks.
+OUT00136,2024-04-20,Nashik,Rural,Maternal Care Camp,6,14.0,509,418.0,0,"INR 31,584",06815970817,Maternal Care Camp at PHC sector 2. 418 women reached over 6 sessions. Follow-up in 1 weeks.
+OUT00908,2025-11-14,Kolhapur,Tribal,Health Awareness,6,8.0,515,439.0,0,Rs. 44700,89881 72542,Health Awareness at PHC sector 8. 439 people reached over 6 sessions. Follow-up in 1 weeks.
+OUT00625,2025-05-19,Pune,Rural,Maternal Care Camp,8,10.0,533,457.0,0,"₹36,016",9553053639,Maternal Care Camp at PHC sector 1. 457 women reached over 8 sessions. Follow-up in 3 weeks.
+OUT00783,2025-08-17,Kolhapur,Rural,Health Awareness,8,10.0,740,436.0,0,42024,9705807258,Health Awareness at PHC sector 8. 436 people reached over 8 sessions. Follow-up in 4 weeks.
+OUT00502,2025-01-01,Kolhapur,Tribal,Nutrition Program,3,12.0,234,136.0,0,16035,12345,Nutrition Program at PHC sector 1. 136 children reached over 3 sessions. Follow-up in 1 weeks.
+OUT00539,24/02/2025,Kolhapur,Tribal,Nutrition Program,2,5.0,156,,0,"INR 13,368",+91-70691-09527,Nutrition Program at PHC sector 5. 115 children reached over 2 sessions. Follow-up in 4 weeks.
+OUT00644,2025-05-23,Nagpur,Tribal,  maternal care camp ,7,9.0,429,269.0,0,"₹29,267",6458844972,Maternal Care Camp at PHC sector 4. 269 women reached over 7 sessions. Follow-up in 1 weeks.
+OUT-00582,25/03/2025,Solapur,Rural,Nutrition Program,3,11.0,246,209.0,0,"INR 14,793",+91-78593-08287,Nutrition Program at PHC sector 1. 209 children reached over 3 sessions. Follow-up in 2 weeks.
+OUT00344,2024-09-15,Kolhapur,Tribal,Immunization Drive,5,6.0,594,395.0,287,31260/-,9427193370,Immunization Drive at PHC sector 7. 395 children reached over 5 sessions. Follow-up in 4 weeks.
+OUT00665,2025-06-11,Pune,Rural,Health Awareness,7,4.0,741,563.0,0,51667,9823301392,Health Awareness at PHC sector 1. 563 people reached over 7 sessions. Follow-up in 3 weeks.
+OUT00612,2025-04-09,Kolhapur,Rural,Immunization Drive,7,14.0,981,662.0,440,"INR 44,107",+91-88824-59042,Immunization Drive at PHC sector 6. 662 children reached over 7 sessions. Follow-up in 4 weeks.
+OUT00294,2024-08-12,Nagpur,Rural,Screening Camp,5,7.0,351,197.0,0,21720,07193158386,Screening Camp at PHC sector 8. 197 adults reached over 5 sessions. Follow-up in 2 weeks.
+OUT00365,2024-10-19,Nashik,Rural,  immunization drive ,5,7.0,649,713.0,392,"INR 22,505",+91-67875-73037,Immunization Drive at PHC sector 3. 713 children reached over 5 sessions. Follow-up in 2 weeks.
+OUT00823,2025-09-09,Solapur,Urban,Nutrition Program,2,12.0,170,150.0,0,10394,06422575276,Nutrition Program at PHC sector 8. 150 children reached over 2 sessions. Follow-up in 4 weeks.
+OUT00015,25/01/2024,Nagpur,Urban,Screening Camp,3,4.0,248,218.0,0,"₹16,725",7307364380,Screening Camp at PHC sector 8. 218 adults reached over 3 sessions. Follow-up in 1 weeks.
+OUT00087,2024-02-19,Solapur,Rural,Nutrition Program,8,12.0,627,433.0,0,Rs. 58488,+91 8672360379,Nutrition Program at PHC sector 8. 433 children reached over 8 sessions. Follow-up in 3 weeks.
+OUT00371,2024-10-17,Nagpur,Urban,Maternal Care Camp,7,6.0,709,515.0,0,Rs. 48279,9341123214,Maternal Care Camp at PHC sector 6. 515 women reached over 7 sessions. Follow-up in 3 weeks.
+OUT00166,2024-04-02,Solapur,Tribal,Health Awareness,5,7.0,457,450.0,0,26395,98-76,Health Awareness at PHC sector 6. 450 people reached over 5 sessions. Follow-up in 3 weeks.
+OUT00864,2025-10-22,Solapur,Urban,Health Awareness,2,,206,199.0,0,Rs. 13368,6043148571,Health Awareness at PHC sector 3. 199 people reached over 2 sessions. Follow-up in 3 weeks.
+OUT00336,2024-09-24,Aurangabad,Rural,  maternal care camp ,8,11.0,620,393.0,0,Rs. 33600,09162088106,Maternal Care Camp at PHC sector 3. 393 women reached over 8 sessions. Follow-up in 1 weeks.
+OUT00060,2024-02-01,Nashik,Rural,Nutrition Program,4,14.0,353,233.0,0,29356,+91-81200-25094,Nutrition Program at PHC sector 8. 233 children reached over 4 sessions. Follow-up in 1 weeks.
+OUT00355,06/09/2024,Solapur,Tribal,Health Awareness,3,9.0,245,206.0,0,12156/-,6220938988,Health Awareness at PHC sector 2. 206 people reached over 3 sessions. Follow-up in 3 weeks.
+OUT00425,2024-11-08,Solapur,Urban,Maternal Care Camp,2,7.0,163,124.0,0,"₹10,402",09293266313,Maternal Care Camp at PHC sector 8. 124 women reached over 2 sessions. Follow-up in 4 weeks.
+OUT00293,2024-08-06,Nagpur,Rural,Maternal Care Camp,7,12.0,482,279.0,0,33390/-,+91-90518-46850,Maternal Care Camp at PHC sector 3. 279 women reached over 7 sessions. Follow-up in 3 weeks.
+OUT00042,2024-01-22,Solapur,Rural,Immunization Drive,5,5.0,887,595.0,420,23785/-,98-76,Immunization Drive at PHC sector 8. 595 children reached over 5 sessions. Follow-up in 2 weeks.
+OUT00330,2024-09-08,Nagpur,Urban,Health Awareness,8,13.0,910,1114.0,0,Rs. 46864,12345,"Health Awareness at PHC sector 7. 1,114 people reached over 8 sessions. Follow-up in 2 weeks."
+OUT00430,2024-11-09,Solapur,Tribal,Health Awareness,3,10.0,262,207.0,0,Rs. 12243,07980550656,Health Awareness at PHC sector 4. 207 people reached over 3 sessions. Follow-up in 1 weeks.
+OUT00080,2024-02-07,Kolhapur,Rural,Health Awareness,3,13.0,302,181.0,0,Rs. 10860,71190 39604,Health Awareness at PHC sector 2. 181 people reached over 3 sessions. Follow-up in 1 weeks.
+OUT00029,2024-01-26,Aurangabad,Tribal,Immunization Drive,3,4.0,382,258.0,203,"₹13,539",8500561115,Immunization Drive at PHC sector 7. 258 children reached over 3 sessions. Follow-up in 4 weeks.
+OUT00255,2024-07-19,Nagpur,Rural,Immunization Drive,4,7.0,654,439.0,371,"₹14,640",68736 00569,Immunization Drive at PHC sector 8. 439 children reached over 4 sessions. Follow-up in 2 weeks.
+OUT00738,2025-07-23,Kolhapur,Rural,Health Awareness,7,14.0,655,383.0,0,42021,09422270973,Health Awareness at PHC sector 4. 383 people reached over 7 sessions. Follow-up in 4 weeks.
+OUT00459,2024-12-09,Aurangabad,Tribal,Screening Camp,8,7.0,481,361.0,0,57000/-,7212581678,Screening Camp at PHC sector 7. 361 adults reached over 8 sessions. Follow-up in 4 weeks.
+OUT00384,09 Oct 2024,Kolhapur,Urban,Immunization Drive,8,11.0,1460,2017.0,1634,51984/-,+91-71164-48072,"Immunization Drive at PHC sector 8. 2,017 children reached over 8 sessions. Follow-up in 1 weeks."
+OUT00314,2024-08-24,Solapur,Urban,Immunization Drive,3,9.0,507,386.0,306,Rs. 17064,08815048823,Immunization Drive at PHC sector 5. 386 children reached over 3 sessions. Follow-up in 2 weeks.
+OUT00085,2024-02-14,Solapur,Urban,Health Awareness,4,11.0,465,390.0,0,"₹28,512",+91-74164-36444,Health Awareness at PHC sector 4. 390 people reached over 4 sessions. Follow-up in 3 weeks.
+OUT00575,2025-03-12,Kolhapur,Rural,  maternal care camp ,8,7.0,576,420.0,0,"₹50,072",7320049263,Maternal Care Camp at PHC sector 8. 420 women reached over 8 sessions. Follow-up in 4 weeks.
+OUT00137,2024-04-07,Nashik,Tribal,Nutrition Program,8,12.0,621,,0,"₹51,568",7625713749,Nutrition Program at PHC sector 4. 460 children reached over 8 sessions. Follow-up in 4 weeks.
+OUT00112,2024-03-03,Aurangabad,Rural,Screening Camp,3,9.0,220,180.0,0,18318/-,9886341430,Screening Camp at PHC sector 4. 180 adults reached over 3 sessions. Follow-up in 1 weeks.
+OUT00195,14 May 2024,Kolhapur,Rural,Nutrition Program,8,7.0,682,491.0,0,31432/-,7295108971,Nutrition Program at PHC sector 8. 491 children reached over 8 sessions. Follow-up in 4 weeks.
+OUT00179,2024-05-04,Nagpur,Urban,Screening Camp,3,10.0,262,-50.0,0,"INR 21,654",89333 36474,Screening Camp at PHC sector 4. 176 adults reached over 3 sessions. Follow-up in 4 weeks.
+OUT00868,2025-10-08,Solapur,Tribal,Immunization Drive,6,11.0,624,737.0,566,Rs. 29520,99911 15472,Immunization Drive at PHC sector 1. 737 children reached over 6 sessions. Follow-up in 1 weeks.
+OUT00497,2025-01-06,Aurangabad,Tribal,Nutrition Program,2,6.0,140,102.0,0,"INR 8,176",+91-96330-29018,Nutrition Program at PHC sector 5. 102 children reached over 2 sessions. Follow-up in 2 weeks.
+OUT00130,2024-04-19,PUNE,Rural,Nutrition Program,8,14.0,809,484.0,0,54056,07292395204,Nutrition Program at PHC sector 3. 484 children reached over 8 sessions. Follow-up in 2 weeks.
+OUT00338,01/09/2024,Aurangabad,Tribal,Immunization Drive,4,11.0,578,422.0,255,"INR 19,348",7182587681,Immunization Drive at PHC sector 1. 422 children reached over 4 sessions. Follow-up in 2 weeks.
+OUT00609,2025-04-11,Kolhapur,Urban,Maternal Care Camp,2,13.0,187,168.0,0,Rs. 13470,12345,Maternal Care Camp at PHC sector 6. 168 women reached over 2 sessions. Follow-up in 2 weeks.
+OUT00125,2024-03-22,Solapur,Rural,  screening camp ,7,9.0,389,266.0,0,"INR 45,437",6824482233,Screening Camp at PHC sector 6. 266 adults reached over 7 sessions. Follow-up in 1 weeks.
+OUT00939,26 Dec 2025,Nagpur,Tribal,Maternal Care Camp,5,6.0,276,206.0,0,Rs. 27640,9394940889,Maternal Care Camp at PHC sector 1. 206 women reached over 5 sessions. Follow-up in 1 weeks.
+OUT00227,2024-06-16,Aurangabad,Rural,Screening Camp,3,9.0,164,81.0,0,"INR 13,890",09524197266,Screening Camp at PHC sector 6. 81 adults reached over 3 sessions. Follow-up in 2 weeks.
+OUT00269,2024-07-09,Kolhapur,Tribal,Immunization Drive,4,5.0,409,195.0,109,"INR 21,924",+91-73559-45616,Immunization Drive at PHC sector 4. 195 children reached over 4 sessions. Follow-up in 1 weeks.
+OUT00955,2025-12-11,Solapur,Urban,Maternal Care Camp,5,13.0,362,370.0,0,"₹33,345",N/A,Maternal Care Camp at PHC sector 6. 370 women reached over 5 sessions. Follow-up in 3 weeks.
+OUT00691,2025-06-20,Aurangabad,Rural,Nutrition Program,7,4.0,657,407.0,0,Rs. 50708,6611666380,Nutrition Program at PHC sector 5. 407 children reached over 7 sessions. Follow-up in 4 weeks.
+OUT00104,2024-03-04,Nagpur,Urban,Nutrition Program,8,10.0,779,631.0,0,Rs. 38272,6191780553,Nutrition Program at PHC sector 4. 631 children reached over 8 sessions. Follow-up in 2 weeks.
+OUT00594,2025-04-06,Nashik,Rural,Nutrition Program,6,4.0,450,310.0,0,Rs. 27786,08417416951,Nutrition Program at PHC sector 4. 310 children reached over 6 sessions. Follow-up in 3 weeks.
+OUT00835,2025-10-19,Pune,Tribal,Health Awareness,2,14.0,141,125.0,0,"INR 12,176",07275701165,Health Awareness at PHC sector 2. 125 people reached over 2 sessions. Follow-up in 2 weeks.
+OUT00663,2025-05-17,SOLAPUR,Tribal,Screening Camp,7,8.0,345,256.0,0,35511/-,+91-65516-11439,Screening Camp at PHC sector 8. 256 adults reached over 7 sessions. Follow-up in 1 weeks.
+OUT00228,2024-06-06,Aurangabad,Tribal,Health Awareness,8,12.0,688,377.0,0,"INR 54,000",8712845428,Health Awareness at PHC sector 8. 377 people reached over 8 sessions. Follow-up in 1 weeks.
+OUT00866,2025-10-04,Solapur,Rural,Maternal Care Camp,3,7.0,232,241.0,0,17208,+91-91132-93801,Maternal Care Camp at PHC sector 7. 241 women reached over 3 sessions. Follow-up in 1 weeks.
+OUT00302,2024-08-03,Aurangabad,Rural,Screening Camp,3,6.0,233,136.0,0,13482,09047852326,Screening Camp at PHC sector 2. 136 adults reached over 3 sessions. Follow-up in 2 weeks.
+OUT00276,2024-08-24,Pune,Urban,Immunization Drive,4,4.0,627,365.0,240,19384,6667239806,Immunization Drive at PHC sector 3. 365 children reached over 4 sessions. Follow-up in 1 weeks.
+OUT00127,2024-04-25,Pune,Urban,Immunization Drive,2,9.0,418,347.0,283,Rs. 13330,7470705444,Immunization Drive at PHC sector 7. 347 children reached over 2 sessions. Follow-up in 4 weeks.
+OUT00406,10/11/2024,Nagpur,Rural,Screening Camp,6,13.0,394,260.0,0,38214,+91-91454-43089,Screening Camp at PHC sector 2. 260 adults reached over 6 sessions. Follow-up in 1 weeks.
+OUT00872,08 Nov 2025,Pune,Urban,Maternal Care Camp,7,5.0,554,569.0,0,25424,6026795481,Maternal Care Camp at PHC sector 3. 569 women reached over 7 sessions. Follow-up in 3 weeks.
+OUT00037,2024-01-20,Kolhapur,Rural,Screening Camp,5,3.0,372,214.0,0,21360,+91-62075-97650,Screening Camp at PHC sector 6. 214 adults reached over 5 sessions. Follow-up in 4 weeks.
+OUT00140,2024-04-10,Nagpur,Urban,Health Awareness,4,12.0,454,385.0,0,Rs. 27840,09083498037,Health Awareness at PHC sector 5. 385 people reached over 4 sessions. Follow-up in 2 weeks.
+OUT00304,2024-08-26,Aurangabad,Tribal,  health awareness ,3,5.0,213,122.0,0,22020,8193660263,Health Awareness at PHC sector 8. 122 people reached over 3 sessions. Follow-up in 3 weeks.
+OUT00268,2024-07-23,Kolhapur,Rural,Screening Camp,7,7.0,465,269.0,0,Rs. 28910,abcd,Screening Camp at PHC sector 3. 269 adults reached over 7 sessions. Follow-up in 3 weeks.
+OUT00534,2025-02-13,Aurangabad,Tribal,Nutrition Program,8,3.0,607,494.0,0,"INR 34,152",98032 36544,Nutrition Program at PHC sector 3. 494 children reached over 8 sessions. Follow-up in 4 weeks.
+OUT00546,2025-03-26,Pune,Urban,Immunization Drive,6,6.0,917,1350.0,1009,"INR 32,754",+91-70753-57068,"Immunization Drive at PHC sector 2. 1,350 children reached over 6 sessions. Follow-up in 4 weeks."
+OUT00213,16/06/2024,Nashik,Rural,Screening Camp,4,6.0,284,191.0,0,27804/-,7288379706,Screening Camp at PHC sector 2. 191 adults reached over 4 sessions. Follow-up in 4 weeks.
+OUT00469,27 Dec 2024,Solapur,Rural,Immunization Drive,6,13.0,829,,575,Rs. 41724,6092406885,Immunization Drive at PHC sector 8. 732 children reached over 6 sessions. Follow-up in 3 weeks.
+OUT00199,2024-05-24,Kolhapur,Tribal,Nutrition Program,7,9.0,452,294.0,0,"₹43,512",+91 7035120788,Nutrition Program at PHC sector 1. 294 children reached over 7 sessions. Follow-up in 4 weeks.
+ OUT00528 ,2025-02-19,Nagpur,Tribal,Nutrition Program,7,7.0,495,324.0,0,36673,+91-78997-37282,Nutrition Program at PHC sector 7. 324 children reached over 7 sessions. Follow-up in 3 weeks.
+OUT00779,2025-08-21,Aurangabad,Tribal,Screening Camp,2,10.0,98,55.0,0,14392/-,8746585408,Screening Camp at PHC sector 3. 55 adults reached over 2 sessions. Follow-up in 2 weeks.
+OUT00242,2024-06-27,Solapur,Rural,  screening camp ,2,12.0,139,75.0,0,"₹7,784",8865422700,Screening Camp at PHC sector 4. 75 adults reached over 2 sessions. Follow-up in 4 weeks.
+OUT00343,04/09/2024,Kolhapur,Rural,Health Awareness,8,3.0,750,764.0,0,56688,91999 25996,Health Awareness at PHC sector 1. 764 people reached over 8 sessions. Follow-up in 4 weeks.
+OUT-00550,2025-03-10,Pune,Urban,Screening Camp,4,6.0,284,263.0,0,22280/-,8046655635,Screening Camp at PHC sector 1. 263 adults reached over 4 sessions. Follow-up in 2 weeks.
+OUT00387,2024-10-20,Kolhapur,Rural,Maternal Care Camp,4,14.0,282,228.0,0,"INR 20,580",7481948779,Maternal Care Camp at PHC sector 6. 228 women reached over 4 sessions. Follow-up in 2 weeks.
+OUT00841,2025-10-04,Nashik,Tribal,Screening Camp,7,6.0,337,283.0,0,26439/-,7926926429,Screening Camp at PHC sector 6. 283 adults reached over 7 sessions. Follow-up in 1 weeks.
+OUT00207,17/06/2024,Pune,Rural,Maternal Care Camp,6,6.0,503,309.0,0,30504,+91 7070460930,Maternal Care Camp at PHC sector 6. 309 women reached over 6 sessions. Follow-up in 3 weeks.
+OUT00296,2024-08-03,Aurangabad,Urban,Immunization Drive,6,12.0,1016,591.0,431,"INR 34,020",67942 25040,Immunization Drive at PHC sector 5. 591 children reached over 6 sessions. Follow-up in 3 weeks.
+OUT00757,2025-08-08,Pune,Tribal,Maternal Care Camp,6,9.0,406,275.0,0,39102/-,+91-75511-51957,Maternal Care Camp at PHC sector 4. 275 women reached over 6 sessions. Follow-up in 4 weeks.
+OUT00074,2024-02-24,Aurangabad,Rural,Nutrition Program,7,7.0,526,393.0,0,"₹32,284",abcd,Nutrition Program at PHC sector 2. 393 children reached over 7 sessions. Follow-up in 3 weeks.
+OUT00734,2025-07-04,Aurangabad,Rural,Health Awareness,5,4.0,486,331.0,0,24410/-,07365197409,Health Awareness at PHC sector 2. 331 people reached over 5 sessions. Follow-up in 1 weeks.
+OUT00105,2024-03-09,Nagpur,Rural,Health Awareness,4,6.0,458,302.0,0,21216/-,9534263533,Health Awareness at PHC sector 8. 302 people reached over 4 sessions. Follow-up in 4 weeks.
+OUT00678,2025-06-25,Nashik,Tribal,Health Awareness,4,8.0,334,220.0,0,"₹24,488",8638265503,Health Awareness at PHC sector 8. 220 people reached over 4 sessions. Follow-up in 1 weeks.
+OUT00800,2025-09-17,Nashik,,Nutrition Program,6,12.0,499,467.0,0,25308,+91-65876-08953,Nutrition Program at PHC sector 1. 467 children reached over 6 sessions. Follow-up in 3 weeks.
+OUT00943,2025-12-13,Aurangabad,Rural,Health Awareness,3,14.0,248,182.0,0,18807,7711488329,Health Awareness at PHC sector 3. 182 people reached over 3 sessions. Follow-up in 3 weeks.
+OUT00017,2024-01-01,Nagpur,Rural,Health Awareness,4,5.0,396,227.0,0,17672/-,98-76,Health Awareness at PHC sector 8. 227 people reached over 4 sessions. Follow-up in 4 weeks.
+OUT00440,09 Dec 2024,Nashik,Urban,Immunization Drive,7,13.0,1078,1242.0,961,43064/-,9283483299,"Immunization Drive at PHC sector 8. 1,242 children reached over 7 sessions. Follow-up in 3 weeks."
+OUT00092,2024-03-04,Pune,Urban,Screening Camp,3,11.0,259,216.0,0,20490/-,8114552526,Screening Camp at PHC sector 3. 216 adults reached over 3 sessions. Follow-up in 2 weeks.
+OUT00089,2024-02-21,Solapur,Tribal,Nutrition Program,8,14.0,633,466.0,0,Rs. 52464,06714646266,Nutrition Program at PHC sector 8. 466 children reached over 8 sessions. Follow-up in 1 weeks.
+OUT00451,09 Dec 2024,Nagpur,Tribal,Maternal Care Camp,4,5.0,270,157.0,0,20740,+91-81941-08146,Maternal Care Camp at PHC sector 6. 157 women reached over 4 sessions. Follow-up in 3 weeks.
+OUT00103,26 Mar 2024,Nagpur,Urban,  maternal care camp ,5,4.0,426,310.0,0,29035/-,+91-98918-93454,Maternal Care Camp at PHC sector 1. 310 women reached over 5 sessions. Follow-up in 2 weeks.
+OUT00239,16/06/2024,Solapur,Urban,Screening Camp,3,4.0,266,155.0,0,"INR 13,584",9533821591,Screening Camp at PHC sector 7. 155 adults reached over 3 sessions. Follow-up in 3 weeks.
+OUT00855,2025-10-19,Aurangabad,Tribal,Health Awareness,5,4.0,372,269.0,0,32685,8414613759,Health Awareness at PHC sector 2. 269 people reached over 5 sessions. Follow-up in 4 weeks.
+OUT00247,2024-07-17,Pune,Urban,Screening Camp,3,12.0,204,130.0,0,"INR 15,801",6218330494,Screening Camp at PHC sector 2. 130 adults reached over 3 sessions. Follow-up in 1 weeks.
+OUT00703,2025-06-13,Solapur,Tribal,Health Awareness,5,4.0,421,237.0,0,Rs. 33460,78022 54159,Health Awareness at PHC sector 7. 237 people reached over 5 sessions. Follow-up in 3 weeks.
+OUT00158,2024-04-25,Kolhapur,Tribal,Immunization Drive,5,9.0,549,409.0,227,36535,+91-80877-91929,Immunization Drive at PHC sector 8. 409 children reached over 5 sessions. Follow-up in 2 weeks.
+OUT00480,2025-01-10,Pune,Tribal,Maternal Care Camp,8,10.0,499,404.0,0,"INR 49,344",83504 35994,Maternal Care Camp at PHC sector 5. 404 women reached over 8 sessions. Follow-up in 3 weeks.
+OUT00646,2025-05-21,AURANGABAD,Urban,Immunization Drive,5,8.0,932,783.0,558,36285,+91 7101448129,Immunization Drive at PHC sector 8. 783 children reached over 5 sessions. Follow-up in 3 weeks.
+OUT00827,2025-09-16,Solapur,Tribal,Health Awareness,3,9.0,196,200.0,0,"INR 22,488",6708331539,Health Awareness at PHC sector 2. 200 people reached over 3 sessions. Follow-up in 3 weeks.
+OUT00806,2025-09-12,Nagpur,Rural,Immunization Drive,4,14.0,578,495.0,366,"INR 29,392",N/A,Immunization Drive at PHC sector 6. 495 children reached over 4 sessions. Follow-up in 2 weeks.
+OUT00019,2024-01-01,Nagpur,Rural,Nutrition Program,4,10.0,324,253.0,0,22880,6681717409,Nutrition Program at PHC sector 8. 253 children reached over 4 sessions. Follow-up in 2 weeks.
+OUT00695,2025-06-17,Kolhapur,Urban,Immunization Drive,7,5.0,1310,1042.0,788,49399,N/A,"Immunization Drive at PHC sector 1. 1,042 children reached over 7 sessions. Follow-up in 2 weeks."
+OUT00122,2024-03-18,Solapur,Urban,Maternal Care Camp,3,12.0,278,204.0,0,"INR 18,561",+91-99735-46835,Maternal Care Camp at PHC sector 7. 204 women reached over 3 sessions. Follow-up in 2 weeks.
+OUT00818,2025-09-18,KOLHAPUR,Rural,Immunization Drive,4,,656,598.0,474,26308,+91 6454671505,Immunization Drive at PHC sector 1. 598 children reached over 4 sessions. Follow-up in 4 weeks.
+OUT00694,06 Jun 2025,Aurangabad,Tribal,Screening Camp,4,10.0,199,113.0,0,"INR 21,852",65843 23299,Screening Camp at PHC sector 1. 113 adults reached over 4 sessions. Follow-up in 1 weeks.
+OUT00275,2024-07-16,Solapur,Tribal,Nutrition Program,6,13.0,471,272.0,0,"₹44,628",7270159343,Nutrition Program at PHC sector 8. 272 children reached over 6 sessions. Follow-up in 1 weeks.
+OUT00434,2024-12-14,Pune,Rural,Maternal Care Camp,5,12.0,364,270.0,0,33205/-,+91 6099169928,Maternal Care Camp at PHC sector 2. 270 women reached over 5 sessions. Follow-up in 4 weeks.
+OUT00879,2025-11-13,Pune,Rural,Screening Camp,2,8.0,152,133.0,0,14496,+91-79696-84422,Screening Camp at PHC sector 6. 133 adults reached over 2 sessions. Follow-up in 3 weeks.
+OUT00312,27 Aug 2024,Kolhapur,Tribal,Nutrition Program,5,5.0,379,213.0,0,Rs. 18285,8908894251,Nutrition Program at PHC sector 8. 213 children reached over 5 sessions. Follow-up in 2 weeks.
+OUT00747,2025-07-16,Solapur,Rural,Health Awareness,7,12.0,708,460.0,0,29302,6948839710,Health Awareness at PHC sector 2. 460 people reached over 7 sessions. Follow-up in 4 weeks.
+OUT00875,03 Nov 2025,PUNE,Rural,Immunization Drive,7,14.0,999,1322.0,736,"₹29,029",+91-83643-49220,"Immunization Drive at PHC sector 8. 1,322 children reached over 7 sessions. Follow-up in 4 weeks."
+OUT00547,2025-03-07,Pune,Urban,Health Awareness,2,12.0,227,218.0,0,14790/-,98-76,Health Awareness at PHC sector 6. 218 people reached over 2 sessions. Follow-up in 1 weeks.
+OUT00182,2024-05-21,Nagpur,Rural,Screening Camp,4,3.0,249,179.0,0,"₹20,060",75292 51997,Screening Camp at PHC sector 4. 179 adults reached over 4 sessions. Follow-up in 4 weeks.
+OUT00185,2024-05-06,Aurangabad,Urban,Immunization Drive,4,6.0,603,561.0,437,Rs. 18676,+91-69175-62362,Immunization Drive at PHC sector 2. 561 children reached over 4 sessions. Follow-up in 1 weeks.
+OUT00407,2024-11-12,Nagpur,Tribal,Health Awareness,8,3.0,734,470.0,0,"₹52,280",+91-93431-90506,Health Awareness at PHC sector 4. 470 people reached over 8 sessions. Follow-up in 4 weeks.
+OUT00607,23/04/2025,Kolhapur,Urban,Immunization Drive,7,3.0,1212,1069.0,878,47208,66986 25754,"Immunization Drive at PHC sector 5. 1,069 children reached over 7 sessions. Follow-up in 4 weeks."
+OUT00693,2025-06-11,Aurangabad,Tribal,Nutrition Program,3,10.0,197,118.0,0,"INR 18,717",62440 63369,Nutrition Program at PHC sector 1. 118 children reached over 3 sessions. Follow-up in 4 weeks.
+OUT00521,2025-02-26,Nashik,Tribal,Nutrition Program,5,6.0,386,,0,18430/-,8585770171,Nutrition Program at PHC sector 8. 228 children reached over 5 sessions. Follow-up in 4 weeks.
+OUT00381,2024-10-15,Aurangabad,Tribal,Health Awareness,4,3.0,271,164.0,0,19824/-,6489254469,Health Awareness at PHC sector 7. 164 people reached over 4 sessions. Follow-up in 1 weeks.
+OUT00411,2024-11-07,Aurangabad,Urban,Nutrition Program,8,7.0,678,483.0,0,Rs. 54968,8605537923,Nutrition Program at PHC sector 5. 483 children reached over 8 sessions. Follow-up in 4 weeks.
+OUT00635,2025-05-05,Nashik,Tribal,Health Awareness,7,6.0,565,352.0,0,Rs. 41937,6312720206,Health Awareness at PHC sector 3. 352 people reached over 7 sessions. Follow-up in 4 weeks.
+OUT00370,2024-10-24,Nashik,,Maternal Care Camp,8,8.0,422,346.0,0,"₹37,712",6674835251,Maternal Care Camp at PHC sector 2. 346 women reached over 8 sessions. Follow-up in 1 weeks.
+OUT00796,2025-09-07,Pune,Urban,Screening Camp,4,14.0,318,362.0,0,19228/-,+91-73352-43178,Screening Camp at PHC sector 1. 362 adults reached over 4 sessions. Follow-up in 1 weeks.
+OUT00815,2025-09-16,Aurangabad,Tribal,Nutrition Program,4,7.0,306,207.0,0,"INR 20,000",8501798948,Nutrition Program at PHC sector 3. 207 children reached over 4 sessions. Follow-up in 1 weeks.
+OUT00902,2025-11-13,Aurangabad,Tribal,Health Awareness,5,4.0,417,279.0,0,19430,7212872647,Health Awareness at PHC sector 3. 279 people reached over 5 sessions. Follow-up in 4 weeks.
+OUT00079,2024-02-15,Kolhapur,Rural,Immunization Drive,2,7.0,339,232.0,161,"INR 11,292",98-76,Immunization Drive at PHC sector 8. 232 children reached over 2 sessions. Follow-up in 2 weeks.
+OUT00574,06/03/2025,Kolhapur,Urban,Nutrition Program,2,8.0,196,195.0,0,"INR 11,276",70152 51716,Nutrition Program at PHC sector 8. 195 children reached over 2 sessions. Follow-up in 3 weeks.
+OUT00638,02/05/2025,Nagpur,Urban,Maternal Care Camp,6,7.0,598,469.0,0,36282,6145702768,Maternal Care Camp at PHC sector 5. 469 women reached over 6 sessions. Follow-up in 2 weeks.
+OUT00608,2025-04-16,Kolhapur,Urban,Health Awareness,2,8.0,267,324.0,0,"INR 14,178",6967103378,Health Awareness at PHC sector 8. 324 people reached over 2 sessions. Follow-up in 2 weeks.
+OUT00780,23/08/2025,Kolhapur,Urban,Immunization Drive,6,4.0,1057,793.0,456,21186/-,12345,Immunization Drive at PHC sector 1. 793 children reached over 6 sessions. Follow-up in 3 weeks.
+OUT00036,2024-01-22,Kolhapur,Rural,Health Awareness,8,14.0,892,491.0,0,57688,+91-67868-84042,Health Awareness at PHC sector 2. 491 people reached over 8 sessions. Follow-up in 3 weeks.
+OUT00813,2025-09-03,Aurangabad,Urban,Nutrition Program,6,8.0,581,660.0,0,32604,+91-88352-23746,Nutrition Program at PHC sector 1. 660 children reached over 6 sessions. Follow-up in 4 weeks.
+OUT00906,04/11/2025,Kolhapur,Rural,Nutrition Program,2,9.0,148,123.0,0,8012/-,6483702645,Nutrition Program at PHC sector 2. 123 children reached over 2 sessions. Follow-up in 4 weeks.
+OUT00417,2024-11-07,Kolhapur,Urban,Health Awareness,3,4.0,288,246.0,0,"₹22,050",9934542360,Health Awareness at PHC sector 1. 246 people reached over 3 sessions. Follow-up in 4 weeks.
+OUT00348,2024-09-20,Solapur,Urban,Immunization Drive,8,7.0,1223,1069.0,663,Rs. 58384,9748754851,"Immunization Drive at PHC sector 2. 1,069 children reached over 8 sessions. Follow-up in 3 weeks."
+OUT00562,2025-03-27,Nagpur,Urban,Maternal Care Camp,6,9.0,573,472.0,0,"INR 30,156",+91-80500-55959,Maternal Care Camp at PHC sector 1. 472 women reached over 6 sessions. Follow-up in 4 weeks.
+OUT00068,2024-02-01,Nagpur,Tribal,Screening Camp,2,3.0,111,77.0,0,Rs. 11764,62888 26615,Screening Camp at PHC sector 3. 77 adults reached over 2 sessions. Follow-up in 1 weeks.
+OUT00537,2025-02-27,KOLHAPUR,Urban,Nutrition Program,6,3.0,548,521.0,0,"₹23,934",7484414556,Nutrition Program at PHC sector 5. 521 children reached over 6 sessions. Follow-up in 2 weeks.
+OUT00078,12 Feb 2024,Kolhapur,Urban,Immunization Drive,7,3.0,1133,996.0,601,"INR 37,093",62871 85873,Immunization Drive at PHC sector 1. 996 children reached over 7 sessions. Follow-up in 3 weeks.
+OUT00106,2024-03-21,Nagpur,Tribal,Health Awareness,8,9.0,567,364.0,0,"INR 36,232",8899151690,Health Awareness at PHC sector 4. 364 people reached over 8 sessions. Follow-up in 4 weeks.
+OUT-00556,2025-03-11,Nashik,Rural,Maternal Care Camp,8,12.0,626,525.0,0,"₹52,760",+91 9797978895,Maternal Care Camp at PHC sector 4. 525 women reached over 8 sessions. Follow-up in 4 weeks.
+OUT00766,17 Aug 2025,Nashik,Tribal,Screening Camp,8,3.0,413,276.0,0,Rs. 36800,07686455199,Screening Camp at PHC sector 8. 276 adults reached over 8 sessions. Follow-up in 1 weeks.
+OUT00639,2025-05-11,Nagpur,Urban,Nutrition Program,5,4.0,580,533.0,0,"INR 35,420",abcd,Nutrition Program at PHC sector 8. 533 children reached over 5 sessions. Follow-up in 3 weeks.
+OUT00560,2025-03-02,Nashik,Tribal,Health Awareness,3,14.0,199,117.0,0,"₹12,033",+91 6279257718,Health Awareness at PHC sector 5. 117 people reached over 3 sessions. Follow-up in 3 weeks.
+OUT00749,2025-07-16,SOLAPUR,Tribal,Immunization Drive,4,10.0,551,349.0,249,Rs. 18992,+91-60805-83276,Immunization Drive at PHC sector 6. 349 children reached over 4 sessions. Follow-up in 1 weeks.
+OUT00691,2025-06-20,Aurangabad,Rural,Nutrition Program,7,4.0,657,407.0,0,Rs. 50708,6611666380,Nutrition Program at PHC sector 5. 407 children reached over 7 sessions. Follow-up in 4 weeks.
+OUT00850,2025-10-13,AURANGABAD,Urban,Maternal Care Camp,5,13.0,431,481.0,0,"₹22,055",+91-74002-82747,Maternal Care Camp at PHC sector 5. 481 women reached over 5 sessions. Follow-up in 1 weeks.
+OUT00919,01/12/2025,Pune,Urban,Immunization Drive,8,8.0,1197,1903.0,1122,"INR 51,072",+91 6825654342,"Immunization Drive at PHC sector 2. 1,903 children reached over 8 sessions. Follow-up in 1 weeks."
+OUT00937,2025-12-16,Nagpur,Rural,Screening Camp,6,12.0,399,367.0,0,Rs. 26112,+91-65835-66139,Screening Camp at PHC sector 4. 367 adults reached over 6 sessions. Follow-up in 1 weeks.
+OUT00951,19 Dec 2025,Kolhapur,Rural,Nutrition Program,2,11.0,194,184.0,0,9284/-,9461926001,Nutrition Program at PHC sector 3. 184 children reached over 2 sessions. Follow-up in 1 weeks.
+OUT00491,19/01/2025,Nagpur,Rural,  screening camp ,5,5.0,276,205.0,0,"INR 24,330",9023529095,Screening Camp at PHC sector 1. 205 adults reached over 5 sessions. Follow-up in 1 weeks.
+OUT00105,2024-03-09,Nagpur,Rural,Health Awareness,4,6.0,458,302.0,0,21216/-,9534263533,Health Awareness at PHC sector 8. 302 people reached over 4 sessions. Follow-up in 4 weeks.
+OUT00826,2025-09-27,Solapur,Rural,Nutrition Program,5,12.0,427,382.0,0,22395/-,+91-65469-53846,Nutrition Program at PHC sector 6. 382 children reached over 5 sessions. Follow-up in 4 weeks.
+OUT00606,2025-04-07,Aurangabad,Tribal,Screening Camp,6,11.0,261,183.0,0,"INR 41,322",+91-81974-59301,Screening Camp at PHC sector 1. 183 adults reached over 6 sessions. Follow-up in 1 weeks.
+OUT00364,2024-10-02,Nashik,Urban,Nutrition Program,4,5.0,352,287.0,0,14472,7964135279,Nutrition Program at PHC sector 7. 287 children reached over 4 sessions. Follow-up in 4 weeks.
+OUT00070,2024-02-26,Aurangabad,Urban,Nutrition Program,6,6.0,647,429.0,0,"₹25,278",8198992234,Nutrition Program at PHC sector 4. 429 children reached over 6 sessions. Follow-up in 2 weeks.
+OUT00549,2025-03-04,Pune,Urban,Nutrition Program,7,3.0,762,674.0,0,"INR 33,929",9213522132,Nutrition Program at PHC sector 3. 674 children reached over 7 sessions. Follow-up in 2 weeks.
+OUT00161,2024-04-23,Kolhapur,Tribal,Nutrition Program,2,12.0,159,96.0,0,Rs. 8932,+91 8649120669,Nutrition Program at PHC sector 2. 96 children reached over 2 sessions. Follow-up in 1 weeks.
+OUT00012,2024-01-15,Nagpur,Urban,Immunization Drive,3,13.0,526,363.0,235,15765,+91-70380-85135,Immunization Drive at PHC sector 5. 363 children reached over 3 sessions. Follow-up in 3 weeks.
+OUT00145,2024-04-09,Nagpur,Tribal,Immunization Drive,7,14.0,753,430.0,345,Rs. 43708,88808 72372,Immunization Drive at PHC sector 3. 430 children reached over 7 sessions. Follow-up in 3 weeks.
+OUT00518,2025-02-27,Nashik,,Screening Camp,7,11.0,445,370.0,0,40411,8100972442,Screening Camp at PHC sector 7. 370 adults reached over 7 sessions. Follow-up in 4 weeks.
+OUT00428,2024-11-20,Solapur,Rural,Screening Camp,6,12.0,366,232.0,0,Rs. 38964,06672494756,Screening Camp at PHC sector 5. 232 adults reached over 6 sessions. Follow-up in 3 weeks.
+OUT00640,2025-05-26,Nagpur,Urban,Screening Camp,7,6.0,600,578.0,0,27125,abcd,Screening Camp at PHC sector 6. 578 adults reached over 7 sessions. Follow-up in 4 weeks.
+OUT00177,2024-05-02,Nagpur,,Health Awareness,8,7.0,931,816.0,0,47128/-,6800552206,Health Awareness at PHC sector 1. 816 people reached over 8 sessions. Follow-up in 2 weeks.
+OUT00441,2024-12-11,Nashik,,Maternal Care Camp,4,13.0,292,197.0,0,Rs. 26572,6541650473,Maternal Care Camp at PHC sector 7. 197 women reached over 4 sessions. Follow-up in 2 weeks.
+OUT00522,2025-02-18,Nashik,Tribal,Screening Camp,3,12.0,156,123.0,0,"₹13,026",7309243092,Screening Camp at PHC sector 2. 123 adults reached over 3 sessions. Follow-up in 4 weeks.
+OUT00853,27/10/2025,Aurangabad,Rural,Nutrition Program,6,5.0,463,373.0,0,36222,66406 90885,Nutrition Program at PHC sector 5. 373 children reached over 6 sessions. Follow-up in 4 weeks.
+OUT00923,2025-12-17,Pune,Rural,Screening Camp,6,7.0,445,419.0,0,"INR 23,970",96727 50998,Screening Camp at PHC sector 7. 419 adults reached over 6 sessions. Follow-up in 2 weeks.
+OUT00689,2025-06-13,Aurangabad,Urban,Maternal Care Camp,2,5.0,147,136.0,0,7614,7796866404,Maternal Care Camp at PHC sector 5. 136 women reached over 2 sessions. Follow-up in 2 weeks.
+OUT00232,2024-06-01,Kolhapur,Urban,Immunization Drive,4,8.0,588,428.0,294,"INR 17,992",09182121435,Immunization Drive at PHC sector 8. 428 children reached over 4 sessions. Follow-up in 1 weeks.
+OUT-00211,2024-06-23,Nashik,Rural,Immunization Drive,2,13.0,307,165.0,133,"INR 14,216",N/A,Immunization Drive at PHC sector 3. 165 children reached over 2 sessions. Follow-up in 3 weeks.
+OUT00641,2025-05-01,Nagpur,Rural,Health Awareness,8,12.0,906,683.0,0,52816/-,6745284815,Health Awareness at PHC sector 5. 683 people reached over 8 sessions. Follow-up in 2 weeks.
+out00144,2024-04-24,Nagpur,Rural,Nutrition Program,7,6.0,677,498.0,0,42371,7597447314,Nutrition Program at PHC sector 5. 498 children reached over 7 sessions. Follow-up in 2 weeks.
+OUT00520,2025-02-01,Nashik,Tribal,Maternal Care Camp,4,10.0,215,177.0,0,"INR 21,068",07413256903,Maternal Care Camp at PHC sector 7. 177 women reached over 4 sessions. Follow-up in 1 weeks.
+OUT00095,2024-03-04,Nashik,Urban,Immunization Drive,2,3.0,373,445.0,267,"INR 13,886",07855480043,Immunization Drive at PHC sector 1. 445 children reached over 2 sessions. Follow-up in 1 weeks.
+OUT00299,2024-08-26,AURANGABAD,Urban,Screening Camp,3,10.0,254,203.0,0,"₹13,485",8717592945,Screening Camp at PHC sector 4. 203 adults reached over 3 sessions. Follow-up in 4 weeks.
+OUT00429,2024-11-10,Solapur,Tribal,Immunization Drive,7,6.0,996,975.0,658,47432,+91-76008-17948,Immunization Drive at PHC sector 8. 975 children reached over 7 sessions. Follow-up in 3 weeks.
+OUT00613,15 Apr 2025,Kolhapur,Rural,Health Awareness,3,12.0,326,297.0,0,"₹15,570",69966 94164,Health Awareness at PHC sector 7. 297 people reached over 3 sessions. Follow-up in 2 weeks.
+OUT00910,2025-11-14,Kolhapur,Tribal,Nutrition Program,7,9.0,466,351.0,0,48573,08113064048,Nutrition Program at PHC sector 2. 351 children reached over 7 sessions. Follow-up in 4 weeks.
+OUT00009,2024-01-08,Nashik,Rural,Health Awareness,3,3.0,320,210.0,0,11655,07914727385,Health Awareness at PHC sector 7. 210 people reached over 3 sessions. Follow-up in 3 weeks.
+OUT00157,2024-04-17,Kolhapur,Urban,Nutrition Program,4,10.0,395,332.0,0,"INR 26,424",8827018466,Nutrition Program at PHC sector 1. 332 children reached over 4 sessions. Follow-up in 1 weeks.
+OUT00540,2025-02-03,Solapur,Urban,Immunization Drive,2,7.0,297,216.0,124,"₹11,886",06574161042,Immunization Drive at PHC sector 3. 216 children reached over 2 sessions. Follow-up in 2 weeks.
+OUT00507,2025-01-11,Solapur,Tribal,Nutrition Program,3,6.0,208,163.0,0,15627,8341575899,Nutrition Program at PHC sector 5. 163 children reached over 3 sessions. Follow-up in 4 weeks.
+OUT00437,2024-12-05,Pune,Tribal,Maternal Care Camp,8,3.0,570,408.0,0,48664,7110666101,Maternal Care Camp at PHC sector 2. 408 women reached over 8 sessions. Follow-up in 1 weeks.
+OUT00267,23 Jul 2024,Kolhapur,Rural,Immunization Drive,2,13.0,319,,151,"INR 11,050",8209426002,Immunization Drive at PHC sector 7. 225 children reached over 2 sessions. Follow-up in 1 weeks.
+OUT00462,2024-12-12,Kolhapur,Rural,Maternal Care Camp,4,14.0,356,273.0,0,Rs. 19732,9663878818,Maternal Care Camp at PHC sector 6. 273 women reached over 4 sessions. Follow-up in 3 weeks.
+OUT00577,2025-03-02,Kolhapur,Tribal,Nutrition Program,8,13.0,543,406.0,0,33552,7655979696,Nutrition Program at PHC sector 5. 406 children reached over 8 sessions. Follow-up in 1 weeks.
+OUT00339,2024-09-20,Aurangabad,Tribal,Health Awareness,4,7.0,371,267.0,0,26364/-,+91 8051438845,Health Awareness at PHC sector 3. 267 people reached over 4 sessions. Follow-up in 2 weeks.
+OUT00256,2024-07-06,Nagpur,Tribal,Health Awareness,3,10.0,206,106.0,0,"INR 10,821",+91-65462-67325,Health Awareness at PHC sector 7. 106 people reached over 3 sessions. Follow-up in 2 weeks.
+OUT00790,05 Aug 2025,Solapur,Rural,Nutrition Program,5,14.0,455,293.0,0,30285,+91-82559-84333,Nutrition Program at PHC sector 8. 293 children reached over 5 sessions. Follow-up in 4 weeks.
+OUT00832,07/10/2025,Pune,Urban,Screening Camp,4,12.0,303,361.0,0,14312/-,8102278775,Screening Camp at PHC sector 4. 361 adults reached over 4 sessions. Follow-up in 3 weeks.
+OUT00666,2025-06-01,Pune,Rural,Nutrition Program,2,3.0,163,112.0,0,"₹11,352",90794 87286,Nutrition Program at PHC sector 7. 112 children reached over 2 sessions. Follow-up in 4 weeks.
+OUT00561,2025-03-21,Nashik,Tribal,Maternal Care Camp,5,4.0,348,280.0,0,Rs. 35530,8515087488,Maternal Care Camp at PHC sector 4. 280 women reached over 5 sessions. Follow-up in 2 weeks.
+OUT00209,2024-06-08,Nashik,Urban,Maternal Care Camp,6,11.0,560,330.0,0,"₹42,918",07034995944,Maternal Care Camp at PHC sector 8. 330 women reached over 6 sessions. Follow-up in 4 weeks.
+OUT00288,2024-08-22,Nashik,Tribal,Health Awareness,4,8.0,351,186.0,0,15388,+91 7049587839,Health Awareness at PHC sector 3. 186 people reached over 4 sessions. Follow-up in 1 weeks.
+OUT00002,2024-01-15,Pune,Urban,Health Awareness,4,13.0,446,302.0,0,15020,98261 77309,Health Awareness at PHC sector 7. 302 people reached over 4 sessions. Follow-up in 1 weeks.
+OUT00342,2024-09-22,KOLHAPUR,Rural,Immunization Drive,5,11.0,841,755.0,523,34745/-,6280549882,Immunization Drive at PHC sector 7. 755 children reached over 5 sessions. Follow-up in 1 weeks.
+OUT00270,19/07/2024,Kolhapur,Tribal,Nutrition Program,8,6.0,525,275.0,0,48712/-,7134085088,Nutrition Program at PHC sector 5. 275 children reached over 8 sessions. Follow-up in 3 weeks.
+OUT00266,2024-07-15,Kolhapur,Urban,Health Awareness,4,12.0,527,436.0,0,Rs. 23864,72401 78100,Health Awareness at PHC sector 1. 436 people reached over 4 sessions. Follow-up in 3 weeks.
+OUT00799,2025-09-01,Pune,Tribal,Health Awareness,6,9.0,497,519.0,0,"INR 44,862",7884366417,Health Awareness at PHC sector 2. 519 people reached over 6 sessions. Follow-up in 4 weeks.
+OUT00805,2025-09-21,Nagpur,Urban,Immunization Drive,3,13.0,604,631.0,456,"INR 19,209",9169593896,Immunization Drive at PHC sector 2. 631 children reached over 3 sessions. Follow-up in 2 weeks.
+OUT00096,2024-03-21,Nashik,Urban,Health Awareness,6,11.0,745,584.0,0,"INR 32,148",7342626791,Health Awareness at PHC sector 3. 584 people reached over 6 sessions. Follow-up in 3 weeks.
+OUT00949,08 Dec 2025,Kolhapur,Urban,Nutrition Program,4,8.0,381,336.0,0,26220/-,9487975636,Nutrition Program at PHC sector 4. 336 children reached over 4 sessions. Follow-up in 2 weeks.
+OUT00043,11/01/2024,Solapur,Tribal,Health Awareness,8,11.0,708,492.0,0,Rs. 32912,+91-66615-35909,Health Awareness at PHC sector 1. 492 people reached over 8 sessions. Follow-up in 2 weeks.
+OUT00789,2025-08-22,Solapur,Rural,Health Awareness,4,5.0,389,285.0,0,Rs. 17588,87970 84051,Health Awareness at PHC sector 4. 285 people reached over 4 sessions. Follow-up in 2 weeks.
+OUT00792,2025-08-22,Solapur,Tribal,Nutrition Program,6,6.0,410,217.0,0,"₹24,984",6980983622,Nutrition Program at PHC sector 1. 217 children reached over 6 sessions. Follow-up in 2 weeks.
+OUT00816,2025-09-24,Aurangabad,Tribal,Screening Camp,3,14.0,158,115.0,0,12771,abcd,Screening Camp at PHC sector 2. 115 adults reached over 3 sessions. Follow-up in 4 weeks.
+OUT00629,2025-05-21,Pune,Tribal,Nutrition Program,4,12.0,255,218.0,0,Rs. 23804,abcd,Nutrition Program at PHC sector 2. 218 children reached over 4 sessions. Follow-up in 1 weeks.
+OUT00046,14 Feb 2024,Pune,Urban,Maternal Care Camp,8,14.0,639,452.0,0,46760/-,8400228886,Maternal Care Camp at PHC sector 1. 452 women reached over 8 sessions. Follow-up in 1 weeks.
+OUT00162,2024-04-21,Solapur,Urban,Health Awareness,8,4.0,768,785.0,0,"₹37,120",N/A,Health Awareness at PHC sector 3. 785 people reached over 8 sessions. Follow-up in 4 weeks.
+OUT00728,13 Jul 2025,Nagpur,Tribal,Screening Camp,5,9.0,218,133.0,0,Rs. 24710,98-76,Screening Camp at PHC sector 6. 133 adults reached over 5 sessions. Follow-up in 4 weeks.
+OUT00630,2025-05-08,NASHIK,Urban,Health Awareness,6,13.0,567,436.0,0,"₹23,004",75910 60709,Health Awareness at PHC sector 6. 436 people reached over 6 sessions. Follow-up in 4 weeks.
+OUT00289,2024-08-06,Nagpur,Urban,Maternal Care Camp,7,6.0,539,345.0,0,30821/-,+91-76335-60896,Maternal Care Camp at PHC sector 1. 345 women reached over 7 sessions. Follow-up in 3 weeks.
+OUT00590,23 Apr 2025,Pune,Tribal,Screening Camp,5,13.0,304,207.0,0,28220/-,6825610099,Screening Camp at PHC sector 8. 207 adults reached over 5 sessions. Follow-up in 1 weeks.
+OUT00876,2025-11-20,Pune,Rural,Health Awareness,6,7.0,660,686.0,0,Rs. 35298,+91-76969-91984,Health Awareness at PHC sector 1. 686 people reached over 6 sessions. Follow-up in 2 weeks.
+OUT00934,2025-12-08,Nagpur,Urban,Screening Camp,5,10.0,357,312.0,0,22280,97536 49608,Screening Camp at PHC sector 2. 312 adults reached over 5 sessions. Follow-up in 4 weeks.
+OUT00576,2025-03-14,Kolhapur,Rural,Screening Camp,4,7.0,242,199.0,0,"₹26,732",7961482776,Screening Camp at PHC sector 5. 199 adults reached over 4 sessions. Follow-up in 1 weeks.
+OUT00316,2024-08-08,Solapur,Rural,Maternal Care Camp,3,8.0,192,120.0,0,"₹14,610",76447 03091,Maternal Care Camp at PHC sector 5. 120 women reached over 3 sessions. Follow-up in 1 weeks.
+OUT00231,2024-06-12,Aurangabad,Tribal,Screening Camp,8,11.0,460,,0,44808,6351448184,Screening Camp at PHC sector 4. 251 adults reached over 8 sessions. Follow-up in 4 weeks.
+OUT00699,2025-06-27,Solapur,Urban,Nutrition Program,4,11.0,405,383.0,0,"₹19,744",6193120553,Nutrition Program at PHC sector 7. 383 children reached over 4 sessions. Follow-up in 4 weeks.
+OUT00809,2025-09-14,NAGPUR,Rural,Nutrition Program,5,14.0,474,446.0,0,22005,+91-81091-65856,Nutrition Program at PHC sector 2. 446 children reached over 5 sessions. Follow-up in 2 weeks.
+OUT00712,2025-07-14,Pune,Tribal,Nutrition Program,3,12.0,221,117.0,0,"₹12,333",98-76,Nutrition Program at PHC sector 8. 117 children reached over 3 sessions. Follow-up in 1 weeks.
+OUT00077,2024-02-11,Aurangabad,Tribal,Screening Camp,4,13.0,229,129.0,0,"₹20,476",6707026941,Screening Camp at PHC sector 5. 129 adults reached over 4 sessions. Follow-up in 4 weeks.
+OUT00634,2025-05-26,Nashik,Rural,Health Awareness,7,6.0,789,536.0,0,"INR 36,484",+91-86638-89508,Health Awareness at PHC sector 8. 536 people reached over 7 sessions. Follow-up in 4 weeks.
+OUT00954,2025-12-22,Solapur,Urban,Immunization Drive,7,11.0,1443,2380.0,1906,34748,+91-85837-78182,"Immunization Drive at PHC sector 5. 2,380 children reached over 7 sessions. Follow-up in 4 weeks."
+OUT00248,2024-07-23,Pune,Rural,Health Awareness,2,9.0,163,119.0,0,12788/-,06809630606,Health Awareness at PHC sector 4. 119 people reached over 2 sessions. Follow-up in 1 weeks.
+OUT00477,2025-01-23,Pune,Urban,Maternal Care Camp,3,13.0,274,210.0,0,"₹10,947",7210565376,Maternal Care Camp at PHC sector 6. 210 women reached over 3 sessions. Follow-up in 2 weeks.
+OUT00671,2025-06-12,Nashik,Urban,Health Awareness,5,,615,564.0,0,Rs. 25955,8415218351,Health Awareness at PHC sector 5. 564 people reached over 5 sessions. Follow-up in 2 weeks.
+OUT00086,2024-02-09,Solapur,Urban,Screening Camp,2,12.0,160,99.0,0,8582,67987 29611,Screening Camp at PHC sector 6. 99 adults reached over 2 sessions. Follow-up in 4 weeks.
+OUT00470,2024-12-18,Solapur,Rural,Maternal Care Camp,8,11.0,638,403.0,0,51496/-,+91-96533-84711,Maternal Care Camp at PHC sector 3. 403 women reached over 8 sessions. Follow-up in 2 weeks.
+OUT00226,2024-06-17,Aurangabad,Rural,Maternal Care Camp,4,10.0,307,154.0,0,"INR 15,904",12345,Maternal Care Camp at PHC sector 8. 154 women reached over 4 sessions. Follow-up in 2 weeks.
+OUT00775,2025-08-12,Aurangabad,Rural,Immunization Drive,4,8.0,654,545.0,433,"₹14,768",98-76,Immunization Drive at PHC sector 2. 545 children reached over 4 sessions. Follow-up in 1 weeks.
+OUT00332,15 Sep 2024,Nagpur,Rural,Maternal Care Camp,7,,596,426.0,0,Rs. 25431,63544 20006,Maternal Care Camp at PHC sector 6. 426 women reached over 7 sessions. Follow-up in 1 weeks.
+OUT00234,2024-06-27,Kolhapur,Tribal,Immunization Drive,5,8.0,590,384.0,228,25080,8629504935,Immunization Drive at PHC sector 4. 384 children reached over 5 sessions. Follow-up in 2 weeks.
+OUT00589,2025-04-04,Pune,Tribal,Immunization Drive,6,3.0,736,522.0,398,27624,7654777838,Immunization Drive at PHC sector 5. 522 children reached over 6 sessions. Follow-up in 2 weeks.
+OUT00476,09/01/2025,Pune,Urban,Health Awareness,3,10.0,402,323.0,0,13491/-,+91-62250-25366,Health Awareness at PHC sector 1. 323 people reached over 3 sessions. Follow-up in 4 weeks.
+OUT00874,2025-11-23,Pune,Urban,Screening Camp,4,4.0,273,277.0,0,"₹20,036",+91-90720-27804,Screening Camp at PHC sector 8. 277 adults reached over 4 sessions. Follow-up in 4 weeks.
+OUT00854,2025-10-09,Aurangabad,Tribal,  immunization drive ,6,13.0,816,1046.0,775,"₹32,946",88320 25734,"Immunization Drive at PHC sector 7. 1,046 children reached over 6 sessions. Follow-up in 1 weeks."
+OUT00600,2025-04-21,Nagpur,,Immunization Drive,5,14.0,843,581.0,476,24140/-,+91-85564-00557,Immunization Drive at PHC sector 8. 581 children reached over 5 sessions. Follow-up in 3 weeks.
+OUT00422,2024-11-23,Kolhapur,Tribal,Immunization Drive,2,,245,273.0,221,"₹13,876",7397959771,Immunization Drive at PHC sector 8. 273 children reached over 2 sessions. Follow-up in 3 weeks.
+OUT00688,2025-06-15,Aurangabad,Urban,Health Awareness,2,6.0,234,178.0,0,Rs. 7014,8853412454,Health Awareness at PHC sector 2. 178 people reached over 2 sessions. Follow-up in 2 weeks.
+OUT00183,2024-05-16,Nagpur,Tribal,Maternal Care Camp,5,3.0,303,163.0,0,Rs. 20030,8705078856,Maternal Care Camp at PHC sector 8. 163 women reached over 5 sessions. Follow-up in 2 weeks.
+OUT00618,2025-04-11,Solapur,Rural,Health Awareness,3,13.0,286,347.0,0,11913/-,7296317684,Health Awareness at PHC sector 1. 347 people reached over 3 sessions. Follow-up in 4 weeks.
+out00333,2024-09-13,Nagpur,Tribal,Screening Camp,2,5.0,121,68.0,0,8658,85625 83316,Screening Camp at PHC sector 1. 68 adults reached over 2 sessions. Follow-up in 3 weeks.
+OUT00439,2024-12-16,Pune,Tribal,Screening Camp,2,10.0,94,65.0,0,"₹14,990",9000339308,Screening Camp at PHC sector 2. 65 adults reached over 2 sessions. Follow-up in 3 weeks.
+OUT00050,2024-02-22,Pune,Rural,Screening Camp,6,8.0,427,344.0,0,41802/-,6157846596,Screening Camp at PHC sector 8. 344 adults reached over 6 sessions. Follow-up in 3 weeks.
+OUT00006,2024-01-09,Pune,Tribal,Maternal Care Camp,6,10.0,376,234.0,0,"₹21,738",7492249802,Maternal Care Camp at PHC sector 6. 234 women reached over 6 sessions. Follow-up in 4 weeks.
+OUT00530,2025-02-08,Aurangabad,Rural,Maternal Care Camp,8,5.0,563,505.0,0,"INR 28,088",64602 99655,Maternal Care Camp at PHC sector 2. 505 women reached over 8 sessions. Follow-up in 2 weeks.
+OUT00235,2024-06-13,Kolhapur,Tribal,  health awareness ,8,6.0,641,381.0,0,"₹32,952",+91 9228802779,Health Awareness at PHC sector 2. 381 people reached over 8 sessions. Follow-up in 1 weeks.
+OUT00487,22/01/2025,Nagpur,Urban,Health Awareness,2,4.0,187,146.0,0,11186,+91 8663801801,Health Awareness at PHC sector 1. 146 people reached over 2 sessions. Follow-up in 1 weeks.
+OUT00888,2025-11-07,Nashik,Rural,Screening Camp,7,11.0,453,381.0,0,Rs. 28231,+91-63283-44397,Screening Camp at PHC sector 8. 381 adults reached over 7 sessions. Follow-up in 3 weeks.
+OUT00498,2025-01-15,Kolhapur,Urban,Immunization Drive,4,7.0,733,590.0,352,"₹25,128",71544 49225,Immunization Drive at PHC sector 4. 590 children reached over 4 sessions. Follow-up in 3 weeks.
+OUT00882,2025-11-15,Pune,Tribal,Screening Camp,5,13.0,259,185.0,0,29060/-,6382317137,Screening Camp at PHC sector 3. 185 adults reached over 5 sessions. Follow-up in 2 weeks.
+OUT00107,2024-03-01,Nagpur,Tribal,  maternal care camp ,7,10.0,497,321.0,0,25578/-,09695003718,Maternal Care Camp at PHC sector 4. 321 women reached over 7 sessions. Follow-up in 4 weeks.
+OUT-00444,2024-12-15,Nashik,Tribal,Screening Camp,6,9.0,328,241.0,0,27960/-,+91-69767-61482,Screening Camp at PHC sector 5. 241 adults reached over 6 sessions. Follow-up in 1 weeks.
+OUT00489,2025-01-15,Nagpur,Urban,Screening Camp,3,3.0,217,160.0,0,Rs. 18159,7155715828,Screening Camp at PHC sector 8. 160 adults reached over 3 sessions. Follow-up in 1 weeks.
+OUT00647,2025-05-27,Aurangabad,Rural,Immunization Drive,2,10.0,252,187.0,157,8682,8630657158,Immunization Drive at PHC sector 4. 187 children reached over 2 sessions. Follow-up in 3 weeks.
+OUT00013,2024-01-21,Nagpur,Urban,Maternal Care Camp,2,6.0,187,155.0,0,7860,89922 01553,Maternal Care Camp at PHC sector 3. 155 women reached over 2 sessions. Follow-up in 4 weeks.
+OUT00739,2025-07-27,Kolhapur,Tribal,Immunization Drive,8,13.0,1162,848.0,507,"₹38,488",+91-63063-09899,Immunization Drive at PHC sector 8. 848 children reached over 8 sessions. Follow-up in 1 weeks.
+OUT00727,2025-07-10,Nagpur,Tribal,Nutrition Program,3,10.0,218,152.0,0,"₹13,092",63661 61751,Nutrition Program at PHC sector 3. 152 children reached over 3 sessions. Follow-up in 1 weeks.
+OUT00191,2024-05-23,Aurangabad,Tribal,Immunization Drive,8,14.0,985,,451,"₹29,648",07408169672,Immunization Drive at PHC sector 4. 759 children reached over 8 sessions. Follow-up in 3 weeks.
+OUT00929,2025-12-19,Nashik,Rural,Immunization Drive,4,10.0,696,869.0,507,"INR 20,896",+91-82392-79528,Immunization Drive at PHC sector 2. 869 children reached over 4 sessions. Follow-up in 4 weeks.
+OUT00833,2025-10-21,Pune,Rural,Nutrition Program,5,3.0,363,359.0,0,"INR 23,660",6686719156,Nutrition Program at PHC sector 5. 359 children reached over 5 sessions. Follow-up in 2 weeks.
+OUT00283,2024-08-13,Nashik,Urban,Maternal Care Camp,8,3.0,592,340.0,0,33256/-,+91-87276-27581,Maternal Care Camp at PHC sector 4. 340 women reached over 8 sessions. Follow-up in 1 weeks.
+OUT00030,2024-01-22,Aurangabad,Tribal,Health Awareness,5,9.0,399,268.0,0,"INR 27,340",6519817170,Health Awareness at PHC sector 4. 268 people reached over 5 sessions. Follow-up in 4 weeks.
+OUT00170,04/05/2024,Pune,Rural,Nutrition Program,5,14.0,366,259.0,0,22265/-,87312 89926,Nutrition Program at PHC sector 3. 259 children reached over 5 sessions. Follow-up in 3 weeks.
+OUT00181,2024-05-15,NAGPUR,Rural,Maternal Care Camp,5,8.0,359,241.0,0,23435/-,9043526311,Maternal Care Camp at PHC sector 2. 241 women reached over 5 sessions. Follow-up in 4 weeks.
+OUT00101,2024-03-12,Nashik,Tribal,Maternal Care Camp,2,9.0,105,58.0,0,"₹8,408",+91 6168133320,Maternal Care Camp at PHC sector 2. 58 women reached over 2 sessions. Follow-up in 1 weeks.
+OUT00198,2024-05-16,Kolhapur,Tribal,Maternal Care Camp,2,7.0,118,78.0,0,12258/-,8716277695,Maternal Care Camp at PHC sector 1. 78 women reached over 2 sessions. Follow-up in 4 weeks.
+OUT00496,2025-01-06,Aurangabad,Tribal,Maternal Care Camp,7,9.0,484,296.0,0,"INR 38,101",9014476194,Maternal Care Camp at PHC sector 5. 296 women reached over 7 sessions. Follow-up in 4 weeks.
+OUT00722,2025-07-25,Nagpur,Rural,Maternal Care Camp,6,3.0,453,350.0,0,28176,6918260367,Maternal Care Camp at PHC sector 1. 350 women reached over 6 sessions. Follow-up in 1 weeks.
+OUT00648,2025-05-10,Aurangabad,Rural,Health Awareness,3,11.0,292,203.0,0,"₹11,280",6289400840,Health Awareness at PHC sector 2. 203 people reached over 3 sessions. Follow-up in 1 weeks.
+OUT00959,2025-12-21,Solapur,Rural,Maternal Care Camp,6,14.0,543,476.0,0,Rs. 37770,9797819373,Maternal Care Camp at PHC sector 6. 476 women reached over 6 sessions. Follow-up in 3 weeks.
+OUT00916,2025-11-23,Solapur,Tribal,Health Awareness,7,6.0,629,544.0,0,"₹44,555",+91-71399-79571,Health Awareness at PHC sector 4. 544 people reached over 7 sessions. Follow-up in 4 weeks.
+OUT00711,2025-07-21,Pune,Tribal,Maternal Care Camp,7,7.0,489,258.0,0,Rs. 25130,93980 66134,Maternal Care Camp at PHC sector 5. 258 women reached over 7 sessions. Follow-up in 1 weeks.
+OUT00374,2024-10-13,Nagpur,Rural,  nutrition program ,5,4.0,469,415.0,0,19160/-,7514689338,Nutrition Program at PHC sector 2. 415 children reached over 5 sessions. Follow-up in 2 weeks.
+OUT00679,2025-06-07,Nagpur,Urban,Health Awareness,7,9.0,659,487.0,0,46718,74028 81081,Health Awareness at PHC sector 4. 487 people reached over 7 sessions. Follow-up in 2 weeks.
+OUT00869,2025-10-12,Solapur,Tribal,Health Awareness,6,,479,399.0,0,39246/-,+91-70131-66300,Health Awareness at PHC sector 6. 399 people reached over 6 sessions. Follow-up in 4 weeks.
+OUT00649,2025-05-20,Aurangabad,Rural,Screening Camp,7,5.0,408,371.0,0,"₹44,072",7072981636,Screening Camp at PHC sector 2. 371 adults reached over 7 sessions. Follow-up in 1 weeks.
+OUT00798,2025-09-21,Pune,Rural,Screening Camp,2,7.0,121,95.0,0,"₹12,648",89825 73543,Screening Camp at PHC sector 3. 95 adults reached over 2 sessions. Follow-up in 3 weeks.
+OUT00848,2025-10-14,Nagpur,Tribal,Nutrition Program,8,10.0,652,534.0,0,41544,7468564734,Nutrition Program at PHC sector 3. 534 children reached over 8 sessions. Follow-up in 3 weeks.
+OUT00461,2024-12-11,Kolhapur,Urban,Nutrition Program,4,6.0,473,341.0,0,"₹26,152",7710362174,Nutrition Program at PHC sector 8. 341 children reached over 4 sessions. Follow-up in 4 weeks.
+OUT00414,2024-11-05,Aurangabad,Rural,Screening Camp,7,13.0,518,326.0,0,"INR 25,851",6160059546,Screening Camp at PHC sector 6. 326 adults reached over 7 sessions. Follow-up in 3 weeks.
+OUT00132,2024-04-11,Pune,Tribal,Maternal Care Camp,7,5.0,414,289.0,0,Rs. 29785,06154447856,Maternal Care Camp at PHC sector 1. 289 women reached over 7 sessions. Follow-up in 1 weeks.
+OUT00040,2024-01-06,Solapur,Urban,Maternal Care Camp,4,14.0,342,250.0,0,Rs. 23412,8390244412,Maternal Care Camp at PHC sector 6. 250 women reached over 4 sessions. Follow-up in 4 weeks.
+OUT00435,2024-12-18,Pune,Rural,Nutrition Program,3,6.0,250,190.0,0,Rs. 15621,77205 84209,Nutrition Program at PHC sector 5. 190 children reached over 3 sessions. Follow-up in 4 weeks.
+OUT00216,2024-06-24,Nagpur,Urban,  health awareness ,6,6.0,643,500.0,0,24678/-,6562773276,Health Awareness at PHC sector 6. 500 people reached over 6 sessions. Follow-up in 3 weeks.
+OUT-00556,2025-03-11,Nashik,Rural,Maternal Care Camp,8,12.0,626,525.0,0,"₹52,760",+91 9797978895,Maternal Care Camp at PHC sector 4. 525 women reached over 8 sessions. Follow-up in 4 weeks.
+OUT00567,2025-03-23,Aurangabad,Urban,Nutrition Program,4,7.0,471,486.0,0,Rs. 26716,9296771722,Nutrition Program at PHC sector 1. 486 children reached over 4 sessions. Follow-up in 2 weeks.
+OUT00763,2025-08-20,Nashik,Rural,Nutrition Program,8,4.0,722,460.0,0,Rs. 30336,98-76,Nutrition Program at PHC sector 6. 460 children reached over 8 sessions. Follow-up in 2 weeks.
+OUT00475,2025-01-01,Pune,Urban,Immunization Drive,8,4.0,1606,1320.0,910,Rs. 51896,9335415878,"Immunization Drive at PHC sector 7. 1,320 children reached over 8 sessions. Follow-up in 3 weeks."
+OUT00457,2024-12-15,Aurangabad,Tribal,Health Awareness,2,,133,103.0,0,"INR 10,316",09948706657,Health Awareness at PHC sector 1. 103 people reached over 2 sessions. Follow-up in 3 weeks.
+OUT00812,2025-09-13,Aurangabad,Urban,  immunization drive ,5,8.0,864,1003.0,714,23745,6052300131,"Immunization Drive at PHC sector 1. 1,003 children reached over 5 sessions. Follow-up in 2 weeks."
+OUT00261,2024-07-15,Aurangabad,Rural,Maternal Care Camp,6,7.0,457,336.0,0,27498,12345,Maternal Care Camp at PHC sector 8. 336 women reached over 6 sessions. Follow-up in 3 weeks.
+OUT00817,2025-09-02,Kolhapur,Urban,Immunization Drive,6,11.0,1104,963.0,543,23130/-,8593325219,Immunization Drive at PHC sector 7. 963 children reached over 6 sessions. Follow-up in 2 weeks.
+OUT00036,2024-01-22,Kolhapur,Rural,Health Awareness,8,14.0,892,491.0,0,57688,+91-67868-84042,Health Awareness at PHC sector 2. 491 people reached over 8 sessions. Follow-up in 3 weeks.
+OUT00828,2025-09-06,Solapur,Tribal,Nutrition Program,7,9.0,443,360.0,0,24584/-,8231431873,Nutrition Program at PHC sector 5. 360 children reached over 7 sessions. Follow-up in 2 weeks.
+OUT00310,2024-08-20,Kolhapur,Rural,Nutrition Program,3,8.0,293,179.0,0,Rs. 11475,6480860329,Nutrition Program at PHC sector 2. 179 children reached over 3 sessions. Follow-up in 3 weeks.
+OUT00277,2024-08-22,Pune,Urban,Health Awareness,6,,567,484.0,0,43500/-,69000 72447,Health Awareness at PHC sector 1. 484 people reached over 6 sessions. Follow-up in 3 weeks.
+OUT00637,03/05/2025,Nagpur,Urban,Health Awareness,7,6.0,756,642.0,0,Rs. 50848,8122268741,Health Awareness at PHC sector 6. 642 people reached over 7 sessions. Follow-up in 2 weeks.
+OUT00655,17 May 2025,Kolhapur,Rural,Maternal Care Camp,3,5.0,195,186.0,0,"INR 17,358",85238 29785,Maternal Care Camp at PHC sector 5. 186 women reached over 3 sessions. Follow-up in 3 weeks.
+OUT00623,2025-05-07,Pune,Urban,Screening Camp,5,7.0,427,408.0,0,"₹31,755",6581848617,Screening Camp at PHC sector 6. 408 adults reached over 5 sessions. Follow-up in 4 weeks.
+OUT00836,20 Oct 2025,Pune,Tribal,Nutrition Program,8,14.0,477,307.0,0,Rs. 33488,81045 29644,Nutrition Program at PHC sector 4. 307 children reached over 8 sessions. Follow-up in 2 weeks.
+OUT00845,2025-10-05,Nagpur,Rural,Maternal Care Camp,8,14.0,581,554.0,0,"₹39,144",6627054959,Maternal Care Camp at PHC sector 1. 554 women reached over 8 sessions. Follow-up in 1 weeks.
+OUT00394,19 Oct 2024,Solapur,Tribal,Screening Camp,8,10.0,470,356.0,0,"₹57,448",64936 17258,Screening Camp at PHC sector 3. 356 adults reached over 8 sessions. Follow-up in 1 weeks.
+OUT00925,2025-12-24,Nashik,Urban,Immunization Drive,7,,1150,1575.0,867,Rs. 33061,92399 51192,"Immunization Drive at PHC sector 8. 1,575 children reached over 7 sessions. Follow-up in 4 weeks."
+OUT00108,2024-03-16,Aurangabad,Urban,Health Awareness,8,3.0,1036,770.0,0,"INR 36,648",+91 8147142529,Health Awareness at PHC sector 3. 770 people reached over 8 sessions. Follow-up in 4 weeks.
+OUT00931,2025-12-09,Nashik,Tribal,Nutrition Program,5,13.0,351,316.0,0,Rs. 25155,N/A,Nutrition Program at PHC sector 5. 316 children reached over 5 sessions. Follow-up in 4 weeks.
+OUT00525,2025-02-23,Nagpur,Urban,Screening Camp,8,,687,558.0,0,"INR 30,512",09113486158,Screening Camp at PHC sector 3. 558 adults reached over 8 sessions. Follow-up in 1 weeks.
+OUT00785,2025-08-22,Kolhapur,Tribal,Immunization Drive,3,7.0,318,224.0,169,Rs. 12672,+91-95367-21506,Immunization Drive at PHC sector 1. 224 children reached over 3 sessions. Follow-up in 2 weeks.
+OUT00048,15/02/2024,Pune,Rural,Immunization Drive,4,9.0,694,441.0,308,"INR 15,676",63996 63103,Immunization Drive at PHC sector 5. 441 children reached over 4 sessions. Follow-up in 4 weeks.
+OUT00204,2024-05-06,Solapur,Rural,Maternal Care Camp,4,7.0,277,200.0,0,16608,abcd,Maternal Care Camp at PHC sector 2. 200 women reached over 4 sessions. Follow-up in 4 weeks.
+OUT00913,2025-11-13,Solapur,Rural,Health Awareness,4,10.0,339,340.0,0,28120/-,+91-63466-94118,Health Awareness at PHC sector 2. 340 people reached over 4 sessions. Follow-up in 4 weeks.
+OUT00632,18 May 2025,Nashik,Urban,Screening Camp,4,8.0,264,236.0,0,Rs. 23344,6079833376,Screening Camp at PHC sector 1. 236 adults reached over 4 sessions. Follow-up in 4 weeks.
+OUT00022,2024-01-04,Nagpur,Tribal,Health Awareness,8,5.0,533,336.0,0,54384/-,73919 95112,Health Awareness at PHC sector 1. 336 people reached over 8 sessions. Follow-up in 2 weeks.
+OUT00403,2024-11-07,Nagpur,Urban,Health Awareness,7,5.0,908,876.0,0,"₹28,714",6353421952,Health Awareness at PHC sector 2. 876 people reached over 7 sessions. Follow-up in 1 weeks.
+OUT00084,2024-02-21,Solapur,Urban,Immunization Drive,8,6.0,1179,892.0,729,59736,+91 7576133973,Immunization Drive at PHC sector 7. 892 children reached over 8 sessions. Follow-up in 3 weeks.
+OUT00131,2024-04-06,Pune,Tribal,Health Awareness,6,11.0,454,425.0,0,21102/-,abcd,Health Awareness at PHC sector 7. 425 people reached over 6 sessions. Follow-up in 4 weeks.
+OUT00416,2024-11-21,Aurangabad,Tribal,Nutrition Program,2,5.0,137,89.0,0,"INR 11,342",+91 9261812431,Nutrition Program at PHC sector 8. 89 children reached over 2 sessions. Follow-up in 3 weeks.
+OUT00877,2025-11-18,Pune,Rural,Maternal Care Camp,7,4.0,441,395.0,0,"₹44,576",+91-73726-13569,Maternal Care Camp at PHC sector 7. 395 women reached over 7 sessions. Follow-up in 4 weeks.
+OUT00842,18 Oct 2025,Nagpur,Urban,Health Awareness,7,10.0,751,807.0,0,46088,6370917687,Health Awareness at PHC sector 7. 807 people reached over 7 sessions. Follow-up in 4 weeks.
+OUT00742,2025-07-22,Kolhapur,Tribal,Nutrition Program,3,6.0,199,141.0,0,20403/-,6235292364,Nutrition Program at PHC sector 2. 141 children reached over 3 sessions. Follow-up in 4 weeks.
+OUT00698,2025-06-01,Solapur,Urban,Health Awareness,5,11.0,628,552.0,0,"INR 18,030",7150059048,Health Awareness at PHC sector 2. 552 people reached over 5 sessions. Follow-up in 2 weeks.
+OUT00287,2024-08-21,Nashik,Rural,Screening Camp,4,10.0,287,149.0,0,"₹26,672",84573 98893,Screening Camp at PHC sector 3. 149 adults reached over 4 sessions. Follow-up in 1 weeks.
+OUT00124,2024-03-15,Solapur,Urban,Screening Camp,7,,472,339.0,0,49217/-,N/A,Screening Camp at PHC sector 2. 339 adults reached over 7 sessions. Follow-up in 2 weeks.
+OUT00034,2024-01-24,Kolhapur,Urban,Nutrition Program,7,11.0,608,554.0,0,"₹32,445",98016 90616,Nutrition Program at PHC sector 7. 554 children reached over 7 sessions. Follow-up in 1 weeks.
+OUT00961,2025-12-05,Solapur,Tribal,Immunization Drive,3,7.0,363,358.0,223,"INR 18,075",+91-71845-55478,Immunization Drive at PHC sector 5. 358 children reached over 3 sessions. Follow-up in 2 weeks.
+OUT00517,2025-02-20,Nashik,Rural,Nutrition Program,7,6.0,663,471.0,0,44520/-,+91 8205483287,Nutrition Program at PHC sector 5. 471 children reached over 7 sessions. Follow-up in 1 weeks.
+OUT00020,2024-01-22,Nagpur,Rural,Screening Camp,3,13.0,219,144.0,0,10713/-,8128274235,Screening Camp at PHC sector 8. 144 adults reached over 3 sessions. Follow-up in 3 weeks.
+OUT00914,2025-11-04,Solapur,Rural,  maternal care camp ,5,6.0,338,292.0,0,"INR 36,700",+91-90801-81315,Maternal Care Camp at PHC sector 7. 292 women reached over 5 sessions. Follow-up in 4 weeks.
+OUT00220,2024-06-25,Nagpur,Rural,Screening Camp,7,13.0,400,234.0,0,"INR 24,570",8215035254,Screening Camp at PHC sector 7. 234 adults reached over 7 sessions. Follow-up in 3 weeks.
+OUT00892,2025-11-12,Nagpur,Urban,Nutrition Program,4,11.0,430,374.0,0,27744/-,80868 69821,Nutrition Program at PHC sector 1. 374 children reached over 4 sessions. Follow-up in 4 weeks.
+ OUT00091 ,2024-03-06,Pune,Urban,Maternal Care Camp,6,14.0,510,479.0,0,"₹24,690",6446892960,Maternal Care Camp at PHC sector 1. 479 women reached over 6 sessions. Follow-up in 2 weeks.
+OUT00482,2025-01-24,Nashik,Urban,Immunization Drive,5,7.0,744,666.0,497,33155/-,6837979016,Immunization Drive at PHC sector 2. 666 children reached over 5 sessions. Follow-up in 4 weeks.
+OUT00357,2024-10-18,Pune,,Maternal Care Camp,7,13.0,696,714.0,0,Rs. 42987,75236 16530,Maternal Care Camp at PHC sector 1. 714 women reached over 7 sessions. Follow-up in 3 weeks.
+OUT00662,2025-05-20,Solapur,Tribal,Health Awareness,6,12.0,550,363.0,0,"₹29,382",98-76,Health Awareness at PHC sector 8. 363 people reached over 6 sessions. Follow-up in 3 weeks.
+OUT00225,2024-06-20,Aurangabad,Rural,Health Awareness,5,5.0,555,281.0,0,Rs. 37265,98055 68356,Health Awareness at PHC sector 4. 281 people reached over 5 sessions. Follow-up in 2 weeks.
+OUT00760,2025-08-27,Nashik,Rural,Immunization Drive,8,11.0,1016,617.0,406,"INR 45,504",+91-97639-79953,Immunization Drive at PHC sector 1. 617 children reached over 8 sessions. Follow-up in 2 weeks.
+OUT00093,20/03/2024,Pune,Rural,Immunization Drive,2,4.0,363,340.0,196,Rs. 14812,+91-73241-42036,Immunization Drive at PHC sector 8. 340 children reached over 2 sessions. Follow-up in 3 weeks.
+OUT00152,2024-04-06,Aurangabad,Rural,Immunization Drive,2,7.0,323,258.0,214,11228/-,8823942949,Immunization Drive at PHC sector 5. 258 children reached over 2 sessions. Follow-up in 2 weeks.
+OUT00312,27 Aug 2024,Kolhapur,Tribal,Nutrition Program,5,5.0,379,213.0,0,Rs. 18285,8908894251,Nutrition Program at PHC sector 8. 213 children reached over 5 sessions. Follow-up in 2 weeks.
+OUT00318,11 Aug 2024,SOLAPUR,Tribal,Health Awareness,3,7.0,276,132.0,0,"INR 14,286",8116929330,Health Awareness at PHC sector 8. 132 people reached over 3 sessions. Follow-up in 1 weeks.
+OUT00449,17 Dec 2024,Nagpur,Tribal,Immunization Drive,5,9.0,626,611.0,346,26080/-,+91 7760477296,Immunization Drive at PHC sector 8. 611 children reached over 5 sessions. Follow-up in 2 weeks.
+OUT00804,2025-09-08,Nashik,Tribal,Nutrition Program,8,9.0,590,519.0,0,"INR 51,200",+91 8192830952,Nutrition Program at PHC sector 1. 519 children reached over 8 sessions. Follow-up in 2 weeks.
+OUT00746,2025-07-07,Solapur,Rural,Immunization Drive,2,13.0,262,210.0,138,"INR 11,558",07074585953,Immunization Drive at PHC sector 6. 210 children reached over 2 sessions. Follow-up in 1 weeks.
+OUT00523,2025-02-03,Nagpur,Urban,Health Awareness,3,6.0,282,257.0,0,"INR 13,788",7937705451,Health Awareness at PHC sector 3. 257 people reached over 3 sessions. Follow-up in 1 weeks.
+OUT00280,01/08/2024,Pune,Rural,Maternal Care Camp,7,14.0,538,349.0,0,Rs. 48461,8631582777,Maternal Care Camp at PHC sector 2. 349 women reached over 7 sessions. Follow-up in 4 weeks.
+OUT00584,2025-03-08,Solapur,Tribal,Immunization Drive,8,4.0,1012,878.0,579,54520,+91 9156696600,Immunization Drive at PHC sector 1. 878 children reached over 8 sessions. Follow-up in 1 weeks.
+OUT00765,2025-08-26,Nashik,Tribal,Maternal Care Camp,2,6.0,125,87.0,0,Rs. 10950,N/A,Maternal Care Camp at PHC sector 3. 87 women reached over 2 sessions. Follow-up in 2 weeks.
+OUT00605,2025-04-27,Aurangabad,Tribal,Nutrition Program,8,4.0,590,510.0,0,"INR 48,800",6960230099,Nutrition Program at PHC sector 1. 510 children reached over 8 sessions. Follow-up in 2 weeks.
+OUT00350,2024-09-16,Solapur,Urban,Nutrition Program,8,8.0,697,587.0,0,32688,84028 14501,Nutrition Program at PHC sector 6. 587 children reached over 8 sessions. Follow-up in 4 weeks.
+OUT00928,2025-12-12,Nashik,Urban,Screening Camp,6,11.0,512,428.0,0,Rs. 41322,8376756332,Screening Camp at PHC sector 7. 428 adults reached over 6 sessions. Follow-up in 2 weeks.
+OUT00375,2024-10-03,Nagpur,Tribal,Screening Camp,6,,272,160.0,0,"INR 41,988",8990373779,Screening Camp at PHC sector 2. 160 adults reached over 6 sessions. Follow-up in 3 weeks.
+OUT00401,14/11/2024,Nashik,Tribal,Nutrition Program,7,8.0,455,318.0,0,"₹41,321",09459385846,Nutrition Program at PHC sector 2. 318 children reached over 7 sessions. Follow-up in 4 weeks.
+OUT00705,12/06/2025,Solapur,Tribal,Screening Camp,5,,273,151.0,0,21050/-,9271923725,Screening Camp at PHC sector 4. 151 adults reached over 5 sessions. Follow-up in 2 weeks.
+OUT00258,2024-07-21,Aurangabad,Urban,Health Awareness,8,6.0,940,568.0,0,"INR 39,352",+91-80820-38258,Health Awareness at PHC sector 7. 568 people reached over 8 sessions. Follow-up in 4 weeks.
+OUT00852,21 Oct 2025,Aurangabad,Rural,Immunization Drive,2,13.0,285,361.0,302,10888/-,08459559416,Immunization Drive at PHC sector 4. 361 children reached over 2 sessions. Follow-up in 1 weeks.
+OUT00073,2024-02-13,Aurangabad,Rural,Health Awareness,4,3.0,410,327.0,0,17144/-,+91-73337-13136,Health Awareness at PHC sector 4. 327 people reached over 4 sessions. Follow-up in 3 weeks.
+OUT00196,2024-05-19,Kolhapur,Tribal,Immunization Drive,7,13.0,987,694.0,395,42182/-,N/A,Immunization Drive at PHC sector 1. 694 children reached over 7 sessions. Follow-up in 1 weeks.
+OUT00484,2025-01-01,Nashik,Rural,Immunization Drive,3,13.0,439,340.0,199,Rs. 22428,7849127284,Immunization Drive at PHC sector 2. 340 children reached over 3 sessions. Follow-up in 2 weeks.
+OUT00856,2025-10-01,Aurangabad,,Maternal Care Camp,4,,257,188.0,0,"INR 16,876",8171678207,Maternal Care Camp at PHC sector 2. 188 women reached over 4 sessions. Follow-up in 4 weeks.
+OUT00138,2024-04-18,Nashik,Tribal,Screening Camp,7,10.0,434,259.0,0,"INR 37,765",6920546802,Screening Camp at PHC sector 8. 259 adults reached over 7 sessions. Follow-up in 2 weeks.
+OUT00495,2025-01-01,Aurangabad,Tribal,Immunization Drive,5,14.0,584,397.0,269,"INR 28,055",78666 10707,Immunization Drive at PHC sector 6. 397 children reached over 5 sessions. Follow-up in 1 weeks.
+OUT00773,09 Aug 2025,Aurangabad,Urban,Nutrition Program,8,6.0,947,700.0,0,48632/-,+91-70956-86672,Nutrition Program at PHC sector 7. 700 children reached over 8 sessions. Follow-up in 3 weeks.
+OUT00551,2025-03-11,Pune,Tribal,Health Awareness,8,4.0,532,414.0,0,"INR 53,656",89798 47276,Health Awareness at PHC sector 1. 414 people reached over 8 sessions. Follow-up in 2 weeks.
+OUT00463,27/12/2024,Kolhapur,Tribal,Maternal Care Camp,6,13.0,399,235.0,0,"INR 44,862",6418520788,Maternal Care Camp at PHC sector 5. 235 women reached over 6 sessions. Follow-up in 2 weeks.
+OUT00202,2024-05-24,Solapur,Urban,Maternal Care Camp,3,10.0,222,209.0,0,16764,95627 86410,Maternal Care Camp at PHC sector 4. 209 women reached over 3 sessions. Follow-up in 4 weeks.
+OUT00313,2024-08-17,Kolhapur,Tribal,Screening Camp,5,11.0,266,177.0,0,"₹23,720",64815 14178,Screening Camp at PHC sector 5. 177 adults reached over 5 sessions. Follow-up in 4 weeks.
+OUT00291,03/08/2024,Nagpur,Urban,Screening Camp,3,12.0,239,149.0,0,"₹22,080",+91-85744-53058,Screening Camp at PHC sector 6. 149 adults reached over 3 sessions. Follow-up in 1 weeks.
+OUT00190,2024-05-03,Aurangabad,Rural,Screening Camp,2,6.0,149,119.0,0,"₹7,190",9058724574,Screening Camp at PHC sector 1. 119 adults reached over 2 sessions. Follow-up in 1 weeks.
+OUT00764,2025-08-04,Nashik,Rural,Screening Camp,7,13.0,438,294.0,0,"INR 50,155",9680859095,Screening Camp at PHC sector 8. 294 adults reached over 7 sessions. Follow-up in 4 weeks.
+OUT00113,09 Mar 2024,AURANGABAD,,Health Awareness,5,9.0,329,223.0,0,"INR 35,555",+91-70397-89120,Health Awareness at PHC sector 8. 223 people reached over 5 sessions. Follow-up in 3 weeks.
+OUT00950,2025-12-27,KOLHAPUR,Urban,Screening Camp,2,13.0,135,156.0,0,Rs. 10730,+91-99190-49726,Screening Camp at PHC sector 5. 156 adults reached over 2 sessions. Follow-up in 3 weeks.
+OUT00184,2024-05-01,Nagpur,Tribal,Nutrition Program,5,,395,,0,"INR 28,620",82187 64401,Nutrition Program at PHC sector 7. 292 children reached over 5 sessions. Follow-up in 1 weeks.
+OUT00153,2024-04-15,Aurangabad,Rural,Health Awareness,6,3.0,544,459.0,0,34458/-,+91-65564-46783,Health Awareness at PHC sector 7. 459 people reached over 6 sessions. Follow-up in 3 weeks.
+OUT00825,2025-09-25,Solapur,Rural,Health Awareness,6,6.0,525,684.0,0,32976,+91-81130-75883,Health Awareness at PHC sector 2. 684 people reached over 6 sessions. Follow-up in 1 weeks.
+OUT00326,2024-09-22,Nashik,Rural,Health Awareness,7,10.0,714,589.0,0,32375,08689817346,Health Awareness at PHC sector 2. 589 people reached over 7 sessions. Follow-up in 1 weeks.
+OUT00704,2025-06-09,Solapur,Tribal,Nutrition Program,2,13.0,146,100.0,0,13550/-,+91-98281-35755,Nutrition Program at PHC sector 2. 100 children reached over 2 sessions. Follow-up in 2 weeks.
+OUT00045,2024-01-27,Solapur,Tribal,Nutrition Program,8,10.0,574,396.0,0,"INR 32,528",08483308704,Nutrition Program at PHC sector 8. 396 children reached over 8 sessions. Follow-up in 4 weeks.
+OUT00445,2024-12-19,Nagpur,Urban,Nutrition Program,3,6.0,281,232.0,0,"INR 12,291",7923612199,Nutrition Program at PHC sector 8. 232 children reached over 3 sessions. Follow-up in 2 weeks.
+OUT00788,2025-08-01,SOLAPUR,Urban,Maternal Care Camp,6,12.0,621,447.0,0,"₹21,126",+91-83087-89975,Maternal Care Camp at PHC sector 1. 447 women reached over 6 sessions. Follow-up in 1 weeks.
+OUT00007,2024-01-11,Nashik,Urban,  health awareness ,2,8.0,251,203.0,0,13512,+91-71301-07764,Health Awareness at PHC sector 5. 203 people reached over 2 sessions. Follow-up in 2 weeks.
+OUT00251,2024-07-05,Nashik,Urban,Screening Camp,6,12.0,447,331.0,0,37158/-,9292619383,Screening Camp at PHC sector 6. 331 adults reached over 6 sessions. Follow-up in 1 weeks.
+OUT00824,2025-09-04,Solapur,Urban,Screening Camp,7,4.0,503,434.0,0,"₹45,332",+91-64408-96628,Screening Camp at PHC sector 5. 434 adults reached over 7 sessions. Follow-up in 2 weeks.
+OUT00076,2024-02-15,Aurangabad,Tribal,Maternal Care Camp,6,8.0,320,182.0,0,"₹23,322",9876455102,Maternal Care Camp at PHC sector 1. 182 women reached over 6 sessions. Follow-up in 1 weeks.
+OUT00513,2025-02-06,Pune,,Health Awareness,6,8.0,424,326.0,0,21432,07754495591,Health Awareness at PHC sector 8. 326 people reached over 6 sessions. Follow-up in 1 weeks.
+OUT00941,22/12/2025,Nagpur,Tribal,Screening Camp,8,14.0,427,392.0,0,"INR 40,472",+91-87729-50174,Screening Camp at PHC sector 6. 392 adults reached over 8 sessions. Follow-up in 2 weeks.
+OUT00392,11 Oct 2024,Solapur,Rural,Health Awareness,2,10.0,169,138.0,0,14996,+91-72924-45266,Health Awareness at PHC sector 7. 138 people reached over 2 sessions. Follow-up in 4 weeks.
+OUT00896,2025-11-19,Nagpur,Tribal,Nutrition Program,5,10.0,294,200.0,0,20285/-,71327 78200,Nutrition Program at PHC sector 1. 200 children reached over 5 sessions. Follow-up in 3 weeks.
+OUT00433,2024-12-07,Pune,Urban,Screening Camp,4,9.0,287,219.0,0,"INR 27,088",N/A,Screening Camp at PHC sector 6. 219 adults reached over 4 sessions. Follow-up in 4 weeks.
+OUT00069,2024-02-27,Aurangabad,Urban,Health Awareness,5,4.0,583,,0,Rs. 25885,9590073544,Health Awareness at PHC sector 6. 496 people reached over 5 sessions. Follow-up in 3 weeks.
+OUT00168,2024-05-24,Pune,Urban,Immunization Drive,7,4.0,1452,1057.0,741,"INR 37,051",6248833599,"Immunization Drive at PHC sector 5. 1,057 children reached over 7 sessions. Follow-up in 3 weeks."
+OUT00905,2025-11-02,Kolhapur,Rural,Health Awareness,6,7.0,603,489.0,0,24276/-,+91-95662-03133,Health Awareness at PHC sector 8. 489 people reached over 6 sessions. Follow-up in 3 weeks.
+OUT00731,2025-07-12,Aurangabad,Urban,Maternal Care Camp,2,7.0,176,142.0,0,Rs. 13764,6115968866,Maternal Care Camp at PHC sector 3. 142 women reached over 2 sessions. Follow-up in 1 weeks.
+OUT00555,2025-03-20,Nashik,Urban,Screening Camp,2,14.0,178,146.0,0,Rs. 11590,07666070985,Screening Camp at PHC sector 3. 146 adults reached over 2 sessions. Follow-up in 2 weeks.
+OUT00367,2024-10-06,NASHIK,Rural,Maternal Care Camp,7,6.0,512,442.0,0,47495,90845 06667,Maternal Care Camp at PHC sector 2. 442 women reached over 7 sessions. Follow-up in 4 weeks.
+OUT00346,15/09/2024,Kolhapur,Tribal,Nutrition Program,2,3.0,135,103.0,0,11948,8082853007,Nutrition Program at PHC sector 7. 103 children reached over 2 sessions. Follow-up in 4 weeks.
+OUT00585,2025-03-24,Solapur,Tribal,Health Awareness,4,14.0,311,243.0,0,"₹21,632",7584008771,Health Awareness at PHC sector 6. 243 people reached over 4 sessions. Follow-up in 1 weeks.
+ OUT00536 ,2025-02-13,Kolhapur,Urban,Health Awareness,7,12.0,813,730.0,0,26145/-,+91-68883-40273,Health Awareness at PHC sector 8. 730 people reached over 7 sessions. Follow-up in 3 weeks.
+OUT00399,2024-11-01,Nashik,Rural,Health Awareness,5,7.0,570,368.0,0,"INR 34,595",07743653291,Health Awareness at PHC sector 2. 368 people reached over 5 sessions. Follow-up in 2 weeks.
+OUT00186,2024-05-26,AURANGABAD,Urban,Maternal Care Camp,6,6.0,435,382.0,0,"INR 39,156",64248 40375,Maternal Care Camp at PHC sector 1. 382 women reached over 6 sessions. Follow-up in 4 weeks.
+OUT00349,2024-09-26,Solapur,Urban,Maternal Care Camp,6,9.0,607,556.0,0,28530,8467727596,Maternal Care Camp at PHC sector 1. 556 women reached over 6 sessions. Follow-up in 4 weeks.
+OUT00616,2025-04-16,Solapur,Urban,Health Awareness,4,14.0,510,520.0,0,16560,6595960475,Health Awareness at PHC sector 3. 520 people reached over 4 sessions. Follow-up in 1 weeks.
+OUT00920,08/12/2025,Pune,Urban,Health Awareness,8,11.0,851,789.0,0,29616,7240478246,Health Awareness at PHC sector 7. 789 people reached over 8 sessions. Follow-up in 3 weeks.
+OUT00212,2024-06-03,Nashik,Rural,Maternal Care Camp,4,10.0,284,155.0,0,"₹21,944",9856651424,Maternal Care Camp at PHC sector 3. 155 women reached over 4 sessions. Follow-up in 4 weeks.
+OUT00580,2025-03-27,SOLAPUR,Rural,Immunization Drive,2,4.0,330,406.0,279,Rs. 14032,06187966555,Immunization Drive at PHC sector 3. 406 children reached over 2 sessions. Follow-up in 3 weeks.
+OUT00503,2025-01-11,Solapur,Urban,Immunization Drive,3,8.0,446,442.0,278,Rs. 11538,98157 52923,Immunization Drive at PHC sector 6. 442 children reached over 3 sessions. Follow-up in 4 weeks.
+OUT00538,2025-02-23,Kolhapur,Rural,Health Awareness,8,10.0,829,695.0,0,51672,07856348303,Health Awareness at PHC sector 3. 695 people reached over 8 sessions. Follow-up in 2 weeks.
+OUT00197,2024-05-12,Kolhapur,Tribal,Health Awareness,3,11.0,245,168.0,0,"₹19,572",12345,Health Awareness at PHC sector 8. 168 people reached over 3 sessions. Follow-up in 2 weeks.
+OUT00176,2024-05-23,Nagpur,Urban,Immunization Drive,8,4.0,1658,1489.0,1251,Rs. 32544,9551283532,"Immunization Drive at PHC sector 3. 1,489 children reached over 8 sessions. Follow-up in 3 weeks."
